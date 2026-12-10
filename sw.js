@@ -31,7 +31,8 @@ self.addEventListener('activate', function (e) {
   e.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (k) {
-        if (k !== CACHE) return caches.delete(k);
+        /* 같은 주소(github.io)의 다른 앱과 저장 공간을 같이 쓴다 — 내 것(gtw-…)의 옛 판만 지운다 */
+        if (k.indexOf('gtw-') === 0 && k !== CACHE) return caches.delete(k);
       }));
     }).then(function () { return self.clients.claim(); })
   );
