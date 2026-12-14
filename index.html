@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.02 · 2026.12.12)
+ T-Book 코드 계약서  ver.2  (v26.03 · 2026.12.15)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -40,12 +40,12 @@
       사라졌는데, 화면은 멀쩡히 그려져 computed style 대조를 통과했다.
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
- 현재 규모 (2026.12.12 실측)
-   330.5만자 / 29,822줄 · script 122개 · style 32개(전부 head) · !important 1122개
+ 현재 규모 (2026.12.15 실측)
+   330.6만자 / 29,828줄 · script 122개 · style 32개(전부 head) · !important 1122개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.02 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.03 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -156,7 +156,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.02 (2026 전국 공용판)</title>
+<title>T-Book v26.03 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -7058,7 +7058,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.02</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.03</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -11628,7 +11628,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.02 (2026 전국 공용판) · 2026.11 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.03 (2026 전국 공용판) · 2026.11 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -11669,7 +11669,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.02</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.03</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -12653,7 +12653,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.02';
+const APP_VERSION='v26.03';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -16548,7 +16548,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.02 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.03 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
@@ -20787,6 +20787,12 @@ window.tbClassCopy=function(btn){
    var el=document.createElement('div'); el.className='sx-hero'; el.setAttribute('data-k','hub'); el.setAttribute('role','group'); el.setAttribute('aria-label','사고 현장 도착부터 인계까지 여섯 단계 — '+lab.join(' · '));
    el.innerHTML='<div class="sx-tl"><span class="sx-line"><i></i></span>'+lab.map(function(t,i){ return '<button type="button" class="sx-nd" style="--i:'+i+'"><span>'+ic[i]+'</span><b>'+(i+1)+' '+t+'</b></button>'; }).join('')+'</div><em>현장 도착부터 인계까지 · 누르면 그 단계로</em>';
    [].forEach.call(el.querySelectorAll('.sx-nd'),function(b,i){ b.addEventListener('click',function(){ sxHit(st[i]); }); }); sxTop(pg,el); }
+ /* v26.03 — 피해 경찰관 구제 화면 맨 위에 다섯 단계 그림 한 장(그 칸 글의 ⓪~④ 제목 그대로 · 눌러 그 단계로) */
+ function sxCivil(){ var pg=document.getElementById('page-civil_remedy'); if(!pg||pg.querySelector('.sx-hero[data-k=civil]')) return; var st=pg.querySelectorAll('.report-step'), need=['현장','당일','주 내','재판 중','판결 후'], lab=['현장','당일','주 내','재판 중','판결 후'], ic=['\ud83d\udea8','\ud83c\udfe5','\ud83d\udcdd','\u2696\ufe0f','\ud83d\udcb0'];
+   if(st.length<5||!need.every(function(w,i){ var h=st[i].querySelector('h5'); return !!h&&h.textContent.indexOf(w)>=0; })) return;
+   var el=document.createElement('div'); el.className='sx-hero'; el.setAttribute('data-k','civil'); el.setAttribute('role','group'); el.setAttribute('aria-label','공무집행 피해 사건 순서 다섯 단계 — '+lab.join(' · '));
+   el.innerHTML='<div class="sx-tl"><span class="sx-line"><i></i></span>'+lab.map(function(t,i){ return '<button type="button" class="sx-nd" style="--i:'+i+'"><span>'+ic[i]+'</span><b>'+t+'</b></button>'; }).join('')+'</div><em>사건 발생부터 판결 후까지 · 누르면 그 단계로</em>';
+   [].forEach.call(el.querySelectorAll('.sx-nd'),function(b,i){ b.addEventListener('click',function(){ sxHit(pg.querySelectorAll('.report-step')[i]); }); }); sxTop(pg,el); }
  function sxMini(){ var pg=document.getElementById('page-sop_safety'); if(!pg) return; [].forEach.call(pg.querySelectorAll('details'),function(d){ var sm=d.querySelector(':scope>summary'), b=d.querySelector(':scope>div'); if(!sm||!b||b.querySelector('.sx-mini')) return; var t=sm.textContent||'', bt=b.textContent||'', h='', al='';
      if(t.indexOf('본선/갓길에 정차')>=0&&bt.indexOf('후방 30~50m에 비스듬히(약 15도)')>=0&&bt.indexOf('가드레일 옆 밀착 정차 금지')>=0){ h=SX_PARK; al='순찰차를 사고·작업 지점 후방 30~50미터에 약 15도 비스듬히 세워 방패로 — 가드레일 옆 밀착 정차는 금지'; }
      else if(t.indexOf('급출발/돌진')>=0&&bt.indexOf('정면·진행경로에 서지 않기')>=0){ h=SX_SIDE; al='차량 정면·진행경로에는 서지 않고 운전석 약간 뒤 측면에서 응대'; }
@@ -22363,8 +22369,8 @@ window.tbClassCopy=function(btn){
   put('㉲ 어디서 왔든 회복 네 걸음','st-4','회복 네 걸음 — 몸 먼저, 말로 꺼내기, 나눠 담기, 채우기',
    uaRaw(sxStepsHtml(['몸 먼저','말로 꺼내기','나눠 담기','채우기'],['🫁','🗣️','🧺','🌱'],false)+'<em>회복은 빼기만이 아니다</em>',['몸 먼저','말로 꺼내기','나눠 담기','채우기','회복은 빼기만이 아니다']));
  }
- function sxAll(){ try{ dmArt(); }catch(e){ __tbq(e,1439); } try{ lwEn(); }catch(e){ __tbq(e,1443); } try{ usArt(); }catch(e){ __tbq(e,1444); } try{ ilArt(); }catch(e){ __tbq(e,1445); } try{ fgArt(); }catch(e){ __tbq(e,1446); } try{ dcArt(); }catch(e){ __tbq(e,1447); } try{ stArt2(); }catch(e){ __tbq(e,1451); } try{ enArt(); }catch(e){ __tbq(e,1437); } try{ fdArt(); }catch(e){ __tbq(e,1436); } try{ atArt(); }catch(e){ __tbq(e,1435); } try{ fpArt(); }catch(e){ __tbq(e,1434); } try{ tfArt(); }catch(e){ __tbq(e,1433); } try{ osMore(); }catch(e){ __tbq(e,1432); } try{ eqArt(); }catch(e){ __tbq(e,1431); } try{ seArt(); }catch(e){ __tbq(e,1430); } try{ ckArt(); }catch(e){ __tbq(e,1428); } try{ niArt(); }catch(e){ __tbq(e,1427); } try{ shArt(); }catch(e){ __tbq(e,1426); } try{ pgArt(); }catch(e){ __tbq(e,1425); } try{ dkArt(); }catch(e){ __tbq(e,1424); } try{ ssArt(); }catch(e){ __tbq(e,1423); } try{ huArt(); if(!huT) huRun(); }catch(e){ __tbq(e,1421); } try{ scArt(); }catch(e){ __tbq(e,1420); } try{ dgArt(); }catch(e){ __tbq(e,1417); } try{ osArt(); }catch(e){ __tbq(e,1418); } try{ daArt(); }catch(e){ __tbq(e,1419); } try{ stArt(); }catch(e){ __tbq(e,1413); } try{ exArt(); }catch(e){ __tbq(e,1414); } try{ sfArt(); }catch(e){ __tbq(e,1415); } try{ cpArt(); }catch(e){ __tbq(e,1453); } try{ cpArt2(); }catch(e){ __tbq(e,1454); } try{ cpArt3(); }catch(e){ __tbq(e,1455); } try{ cpArt4(); }catch(e){ __tbq(e,1457); } try{ cpArt5(); }catch(e){ __tbq(e,1458); } try{ cpArt6(); }catch(e){ __tbq(e,1459); } try{ cpArt7(); }catch(e){ __tbq(e,1460); } try{ cpArt8(); }catch(e){ __tbq(e,1461); } try{ hsArt(); }catch(e){ __tbq(e,1416); } try{ sxDogma(); }catch(e){ __tbq(e,1408); } try{ sxTalk(); }catch(e){ __tbq(e,1411); } try{ sxHub(); }catch(e){ __tbq(e,1408); } try{ sxMini(); }catch(e){ __tbq(e,1408); } try{ sxExpr(); }catch(e){ __tbq(e,1408); } try{ sxTow(); }catch(e){ __tbq(e,1408); } try{ sxLaws(); }catch(e){ __tbq(e,1408); } try{ sxFlow(); }catch(e){ __tbq(e,1408); } }
- try{ window.tbSx=sxAll; if(typeof onReady==='function') onReady(sxAll); else sxAll(); if(typeof onPage==='function') ['sop_dogma','acc_hub','sop_safety','expr_dogma','laws','enforce','co_psych','co_stress','co_excuse','co_staff','sop_enforce','sop_daily','sop_seongmo','rep1','mynote','drunk','police_gen','shift_cal','noinsure','checklist','sop_season','traffic_fac','future_police','acc_types','doc_manual'].forEach(function(pid){ onPage(pid,sxAll); }); }catch(e){ __tbq(e,1408); }
+ function sxAll(){ try{ dmArt(); }catch(e){ __tbq(e,1439); } try{ lwEn(); }catch(e){ __tbq(e,1443); } try{ usArt(); }catch(e){ __tbq(e,1444); } try{ ilArt(); }catch(e){ __tbq(e,1445); } try{ fgArt(); }catch(e){ __tbq(e,1446); } try{ dcArt(); }catch(e){ __tbq(e,1447); } try{ stArt2(); }catch(e){ __tbq(e,1451); } try{ enArt(); }catch(e){ __tbq(e,1437); } try{ fdArt(); }catch(e){ __tbq(e,1436); } try{ atArt(); }catch(e){ __tbq(e,1435); } try{ fpArt(); }catch(e){ __tbq(e,1434); } try{ tfArt(); }catch(e){ __tbq(e,1433); } try{ osMore(); }catch(e){ __tbq(e,1432); } try{ eqArt(); }catch(e){ __tbq(e,1431); } try{ seArt(); }catch(e){ __tbq(e,1430); } try{ ckArt(); }catch(e){ __tbq(e,1428); } try{ niArt(); }catch(e){ __tbq(e,1427); } try{ shArt(); }catch(e){ __tbq(e,1426); } try{ pgArt(); }catch(e){ __tbq(e,1425); } try{ dkArt(); }catch(e){ __tbq(e,1424); } try{ ssArt(); }catch(e){ __tbq(e,1423); } try{ huArt(); if(!huT) huRun(); }catch(e){ __tbq(e,1421); } try{ scArt(); }catch(e){ __tbq(e,1420); } try{ dgArt(); }catch(e){ __tbq(e,1417); } try{ osArt(); }catch(e){ __tbq(e,1418); } try{ daArt(); }catch(e){ __tbq(e,1419); } try{ stArt(); }catch(e){ __tbq(e,1413); } try{ exArt(); }catch(e){ __tbq(e,1414); } try{ sfArt(); }catch(e){ __tbq(e,1415); } try{ cpArt(); }catch(e){ __tbq(e,1453); } try{ cpArt2(); }catch(e){ __tbq(e,1454); } try{ cpArt3(); }catch(e){ __tbq(e,1455); } try{ cpArt4(); }catch(e){ __tbq(e,1457); } try{ cpArt5(); }catch(e){ __tbq(e,1458); } try{ cpArt6(); }catch(e){ __tbq(e,1459); } try{ cpArt7(); }catch(e){ __tbq(e,1460); } try{ cpArt8(); }catch(e){ __tbq(e,1461); } try{ hsArt(); }catch(e){ __tbq(e,1416); } try{ sxDogma(); }catch(e){ __tbq(e,1408); } try{ sxTalk(); }catch(e){ __tbq(e,1411); } try{ sxHub(); }catch(e){ __tbq(e,1408); } try{ sxMini(); }catch(e){ __tbq(e,1408); } try{ sxExpr(); }catch(e){ __tbq(e,1408); } try{ sxTow(); }catch(e){ __tbq(e,1408); } try{ sxLaws(); }catch(e){ __tbq(e,1408); } try{ sxFlow(); }catch(e){ __tbq(e,1408); } try{ sxCivil(); }catch(e){ __tbq(e,1408); } }
+ try{ window.tbSx=sxAll; if(typeof onReady==='function') onReady(sxAll); else sxAll(); if(typeof onPage==='function') ['sop_dogma','acc_hub','sop_safety','expr_dogma','laws','enforce','co_psych','co_stress','co_excuse','co_staff','sop_enforce','sop_daily','sop_seongmo','rep1','mynote','drunk','police_gen','shift_cal','noinsure','checklist','sop_season','traffic_fac','future_police','acc_types','doc_manual','civil_remedy'].forEach(function(pid){ onPage(pid,sxAll); }); }catch(e){ __tbq(e,1408); }
  /* v24.86 — 현장심리 머리 그림: 이 화면의 칸 전부를 차례로(형님 「3초는 뜬금없다 · 내용들 모두를 돌아가며」). 목록은 화면에서 읽는다 — 보이는 맨 위 칸을 보이는 차례대로(이 화면은 CSS order 로 차례를 잡으므로 자리값으로 잰다). 칸은 60ms 뒤 접이로 바뀌며 새 요소가 되니 갈 때는 id 로 다시 찾는다 */
  var coRotT=null, coRotI=0, coRotL=[], coRotRM=false; try{ coRotRM=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches); }catch(e){}
  /* v25.07 — 칸 제목 맨 앞의 그림 글자(🧭 · 🇺🇸 · 🧑‍🤝‍🧑)를 떼어 큰 아이콘으로. 못 알아보는 기기는 떼지 않는다 */
