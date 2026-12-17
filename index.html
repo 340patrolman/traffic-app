@@ -42,7 +42,7 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.17 실측)
-   335.3만자 / 30,181줄 · script 122개 · style 32개(전부 head) · !important 1180개
+   335.2만자 / 30,181줄 · script 122개 · style 32개(전부 head) · !important 1180개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
@@ -7536,7 +7536,7 @@ window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbo
  <label style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;margin-top:8px"><input type="checkbox" id="ot_premium" style="width:22px;height:22px" onchange="calcOT()"> 🌙 야간수당 · 휴일근무수당 같이 계산</label>
  <div class="row" style="gap:6px"><div><label class="u-fs12">야간시간(h) <span style="font-size:10px;color:var(--text-dim)">· 비우면 자동</span></label><input id="ot_nightov" type="number" step="0.5" placeholder="자동(야간일×8h)" oninput="calcOT()" aria-label="야간시간 직접 입력"></div><div><label class="u-fs12">휴일근무(일) <span style="font-size:10px;color:var(--text-dim)">· 비우면 자동</span></label><input id="ot_holdov" type="number" step="1" placeholder="자동(휴일 근무일)" oninput="calcOT()" aria-label="휴일근무 일수 직접 입력"></div></div>
  <div class="ot-sec">👶 육아시간</div>
- <div style="font-size:11px;color:var(--text-dim);line-height:1.6;margin-bottom:4px">달력 날짜기록의 <b>육아 지각 · 육아 조퇴</b>에 시간을 넣으면 계산합니다. 평일은 법정근무시간에서도 같은 시간을 빼 시간외가 그대로이고, 휴일은 아래 시간이 비면 휴일근무수당이 없습니다.</div>
+ <div style="font-size:11px;color:var(--text-dim);line-height:1.6;margin-bottom:4px">달력 날짜기록의 <b>육아 지각 · 육아 조퇴</b>에 시간을 넣으면 계산합니다. 육아시간은 근무에 포함되어 시간외에서 빼지 않습니다. 휴일은 아래 시간이 비면 휴일근무수당이 없습니다.</div>
  <div class="row" style="gap:6px"><div><label class="u-fs12">휴일근무수당 인정 시작</label><input id="ot_holwin_s" type="time" value="09:00" oninput="calcOT()" aria-label="휴일근무수당 인정 시작 시각"></div><div><label class="u-fs12">인정 끝 <span style="font-size:10px;color:var(--text-dim)">· 수당규정 제17조① 9~18시</span></label><input id="ot_holwin_e" type="time" value="18:00" oninput="calcOT()" aria-label="휴일근무수당 인정 끝 시각"></div></div>
  <label style="display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;margin-top:6px"><input type="checkbox" id="ot_child_holot" checked style="width:20px;height:20px" onchange="calcOT()"> 휴일근무수당이 없는 날, 일한 시간을 시간외로 넣기 <span style="font-size:10px;color:var(--text-dim)">· 관서 확인 필요</span></label>
  <details style="margin:8px 0 0"><summary style="font-size:12.5px;font-weight:800;cursor:pointer;padding:4px 0">📋 교육·훈련·자원·연가는 어떻게 더해지나</summary><div class="info-box" style="font-size:11px;line-height:1.7">• 근무시간은 <b>「⏱️ 근무형태·근무시간 설정」</b>을 따릅니다 (4조2교대 기본: 주 06:30~18:00·야 17:30~07:00 / 5조3교대는 설정에서 조정)<br>• <b>달력 날짜기록에서 체크·시간입력 → 자동 가산</b>: 물리력·사격·직장훈련·교육·동원은 <b>근무시간과 안 겹치는 시간만</b>(주간일 낮 교육 제외, 야간·휴무일은 전부, 연가일 제외)<br>• 주간자원 +9h · 야간자원 +10h · 아침/저녁러시 각 +2h(체크 시 자동)<br>• <b>연가</b> 체크 → <b>8시간 유급 인정</b>: 근무예정이 8h를 넘는 만큼만 차감(주 −3.5 · 야 −5.5 · 8h 근무는 −0)<br>• <b>조퇴·지각·추가근무</b>는 계산기에 시간(h) 직접 입력</div></details><details style="margin:4px 0 0"><summary style="font-size:12.5px;font-weight:800;cursor:pointer;padding:4px 0">❓ 왜 어떤 달은 마이너스인가 (± 원리)</summary><div class="info-box" style="font-size:11px;line-height:1.7"><b>± 원리</b>: 현업은 <b>[실제 총 근무] − [평일수 × 8h]</b>. <b>기준시간은 그 달 평일수×8로 자동 계산</b>(공휴일 자동 반영)되며 매달 달라집니다. 평일 적은 달(설·추석)은 기준이 낮아 쉽게 <b>+</b>, 평일 꽉 찬 달은 기준이 높아 <b>−</b>. 주·야 순번이 많이 걸린 달은 +, 휴·비 많은 달·연가·교육은 −. 자원근무(주간·야간)는 모자란 시간을 메우는 데 쓰지 않고 시간외로 인정합니다(현장 기준 · 2026-12-05) — 마이너스 예상 달에도 자원근무분은 붙습니다. <b>참고치</b>이며 정확한 값은 급여명세서로 확인하세요.</div></details></details></details>
@@ -16249,7 +16249,7 @@ function openDayNote(key){
  /* v26.06 — 입력 칸 사이에 있던 안내 네 줄을 한곳에 모았다(글은 그대로). 칸을 펼쳐 두고도 한 화면에 들어오게. */
  h+='<details class="dn-help" style="margin-top:8px;border:1px solid var(--border);border-radius:10px;background:var(--panel-2)"><summary style="cursor:pointer;list-style:none;padding:8px 10px;font-size:12.5px;font-weight:800;color:var(--text-dim)">ⓘ 입력 안내</summary>'
    +'<div style="padding:0 10px 9px;font-size:11.5px;color:var(--text-dim);line-height:1.65">'
-   +'<div>· 지각 · 조퇴 · 육아시간 — 시간을 넣으면 그만큼 <b>월 합산에서 차감</b>되고 계산식에 표시됩니다. 비워두면 표시만 됩니다.</div>'
+   +'<div>· 지각 · 조퇴 — 시간을 넣으면 그만큼 <b>월 합산에서 차감</b>되고 계산식에 표시됩니다. 비워두면 표시만 됩니다. 육아시간은 근무에 포함되어 <b>차감하지 않습니다</b>(계산식에 표시만).</div>'
    +'<div>· 자원 · 러쉬 — 관서마다 인정시간이 다릅니다. 「⚙️ 관서 기본값으로 저장」을 한 번 누르면 다음부터 그 값이 들어갑니다.</div>'
    +'<div>· ⏱️ 교육 · 훈련 · 동원은 <b>시각으로 입력합니다.</b> 근무시간 <b>밖</b>의 시간만 초과로 가산되기 때문입니다.</div>'
    +'<div>· 📣 동원은 시간외 근무입니다. 법정근무시간에 <b>부족한 달</b>이면 먼저 그 부족분을 채우고, 넘어선 시간부터 수당이 붙습니다.</div>'
@@ -16638,7 +16638,7 @@ function calcOT(){
  
  f+='= 총 근무 <b>'+r.work.toFixed(1).replace(".0","")+'h</b><br>';
  f+='- 법정근무시간 <b>'+r.bs.toFixed(1).replace(".0","")+'h</b> <span style="font-size:11px;color:var(--text-dim)">'
-  +(r.legalAuto?('\uD83E\uDDEE 자동계산 — (평일 '+r.legalInfo.wd+'일 \u2212 휴가 '+r.legalInfo.lvd+'일) \u00D7 8h · 공휴일 '+r.legalInfo.holwd+'일 제외'+(r.chLegalCut?' − 평일 육아시간 '+(Math.round(r.chLegalCut*10)/10)+'h':'')+'. 인사포털 값과 대조 권장'):'(인사포털 월별초과근무내역서 기재값'+(r.chLegal?' · 평일 육아시간 '+(Math.round(r.chLegal*10)/10)+'h가 빠졌는지 확인':'')+')')+'</span><br>';
+  +(r.legalAuto?('\uD83E\uDDEE 자동계산 — (평일 '+r.legalInfo.wd+'일 \u2212 휴가 '+r.legalInfo.lvd+'일) \u00D7 8h · 공휴일 '+r.legalInfo.holwd+'일 제외'+(r.chLegalCut?' − 평일 육아시간 '+(Math.round(r.chLegalCut*10)/10)+'h':'')+'. 인사포털 값과 대조 권장'):'(인사포털 월별초과근무내역서 기재값)')+'</span><br>';
  if(r.volH>0&&r.shortH>0) f+='※ 자원근무 '+(Math.round(r.volH*10)/10)+'h 는 법정근무시간에 메우지 않습니다 — 자원을 뺀 총근무 '+(Math.round((r.work-r.volH)*10)/10)+'h 가 법정 '+(Math.round(r.bs*10)/10)+'h 에 못 미쳐, 시간외 = 자원근무분<br>';
  f+='─────<br>= <b style="color:#dc2626;font-size:15px">시간외 '+r.sigot.toFixed(0)+'h</b> <span style="font-size:11px;color:var(--text-dim)">(소수점 버림)</span><br>';
  f+='<span style="font-size:12px;color:var(--text-dim)">· 기준초과 '+r.gijun.toFixed(0)+'h = ⌊기본근무 '+r.baseWork.toFixed(1).replace(".0","")+'h − 법정 '+r.bs.toFixed(1).replace(".0","")+'h⌋ + 휴일주간 '+r.holDS+'일×8h</span><br>';
