@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.19 · 2026.12.17)
+ T-Book 코드 계약서  ver.2  (v26.20 · 2026.12.17)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -42,11 +42,11 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.17 실측)
-   337.2만자 / 30,258줄 · script 122개 · style 32개(전부 head) · !important 1182개
+   337.8만자 / 30,295줄 · script 122개 · style 32개(전부 head) · !important 1182개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.19 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.20 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -157,7 +157,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.19 (2026 전국 공용판)</title>
+<title>T-Book v26.20 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -5502,6 +5502,40 @@ html body .sc-pk-l>span.nw{background:none;color:var(--text)}
 html body .sc-1 .sc-q,html body .sc-cross,html body .sc-bal i,html body .sc-tired,html body .sc-now{animation:none}
 html body .sc-1 .sc-q.q2{translate:100px 0}
 }
+/* v26.20 — 설정 맨 위 「간편 사용법」 그림 카드(ug-*): 네 장면이 반복 재생(손가락이 누르는 모습) · 누르면 그 자리로 · 움직임 줄이기면 멈춘 그림 */
+html body .ug-g{margin:0 0 10px}
+#page-settings>#tb_ug{order:1}
+html body .ug-g .ug-h{display:block;margin-bottom:6px;font-size:14px;font-weight:900;text-align:center;color:var(--text)}
+html body .ug-r{appearance:none;-webkit-appearance:none;display:grid;grid-template-columns:86px minmax(0,1fr);align-items:center;gap:10px;width:100%;min-height:64px;margin:0 0 6px;padding:5px 8px 5px 5px;border:1.5px solid var(--hd-line);border-radius:12px;background:var(--hd-surf);font:inherit;color:var(--text);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+html body .ug-r b{display:block;font-size:13.5px;font-weight:900;line-height:1.35;letter-spacing:-.3px;word-break:keep-all}
+html body .ug-r small{display:block;margin-top:1px;font-size:12px;font-weight:700;line-height:1.35;color:var(--hd-ink2);word-break:keep-all}
+html body .ug-sc{position:relative;width:86px;height:56px;overflow:hidden;border-radius:9px;background:var(--hd-bluebg);border:1px solid var(--hd-line)}
+html body .ug-sc>i,html body .ug-sc>span{position:absolute;display:block;font-style:normal}
+html body .ug-fg{right:8px;bottom:3px;font-size:19px;line-height:1;z-index:2;--fx:-18px;--fy:-14px;animation:tbUgTap 3.2s ease-in-out infinite}
+html body .ug-t{width:30px;height:17px;border-radius:5px;background:var(--hd-surf);border:1.5px solid var(--hd-line)}
+html body .ug-t.a{left:9px;top:8px}html body .ug-t.b{right:9px;top:8px}html body .ug-t.c{left:9px;top:31px}html body .ug-t.d{right:9px;top:31px}
+html body .ug-t.b{animation:tbUgHit 3.2s ease-in-out infinite}
+html body .ug-bar{left:7px;right:7px;top:9px;height:18px;border-radius:9px;background:var(--hd-surf);border:1.5px solid var(--hd-line);font-size:12px;font-weight:900;line-height:15px;padding-left:9px;color:var(--text);white-space:nowrap;overflow:hidden}
+html body .ug-bar b{display:inline-block;overflow:hidden;vertical-align:top;max-width:0;font-size:12px;animation:tbUgType 3.2s steps(2,end) infinite}
+html body .ug-res{left:7px;right:7px;top:33px;height:14px;border-radius:5px;background:var(--hd-surf);border:1.5px solid var(--hd-line);animation:tbUgHit 3.2s ease-in-out infinite}
+html body .ug-red{left:9px;right:9px;top:14px;height:28px;border-radius:9px;background:#d92d3a;color:#fff;font-size:11px;font-weight:900;line-height:28px;text-align:center;animation:tbUgPulse 1.6s ease-in-out infinite}
+html body .ug-fd{left:9px;right:9px;height:13px;border-radius:5px;background:var(--hd-surf);border:1.5px solid var(--hd-line)}
+html body .ug-fd.a{top:8px}html body .ug-fd.b{top:28px}
+html body .ug-fd.a::after,html body .ug-fd.b::after{content:"";position:absolute;left:5px;top:3px;height:4px;border-radius:2px;background:var(--hd-ink2);width:0;animation:tbUgFill 3.2s ease-out infinite}
+html body .ug-fd.b::after{animation-delay:.5s}
+html body .ug-ok{right:9px;bottom:5px;font-size:13px;font-weight:900;color:#0f9d58;animation:tbUgOk 3.2s ease-out infinite}
+@keyframes tbUgTap{0%,12%{translate:10px 10px;scale:1}22%{translate:var(--fx) var(--fy);scale:1}30%{translate:var(--fx) calc(var(--fy) + 2px);scale:.82}38%,70%{translate:var(--fx) var(--fy);scale:1}100%{translate:10px 10px}}
+@keyframes tbUgHit{0%,28%{box-shadow:0 0 0 0 rgba(184,146,75,0)}34%{box-shadow:0 0 0 3px rgba(184,146,75,.7)}60%,100%{box-shadow:0 0 0 0 rgba(184,146,75,0)}}
+@keyframes tbUgType{0%,20%{max-width:0}60%,100%{max-width:40px}}
+@keyframes tbUgPulse{0%,100%{box-shadow:0 0 0 0 rgba(217,45,58,.0)}50%{box-shadow:0 0 0 4px rgba(217,45,58,.35)}}
+@keyframes tbUgFill{0%,10%{width:0}50%,100%{width:42px}}
+@keyframes tbUgOk{0%,55%{opacity:0;scale:.6}70%,100%{opacity:1;scale:1}}
+@media (prefers-reduced-motion: reduce){
+html body .ug-fg,html body .ug-t.b,html body .ug-res,html body .ug-red,html body .ug-ok{animation:none}
+html body .ug-bar b{animation:none;max-width:40px}
+html body .ug-fd.a::after,html body .ug-fd.b::after{animation:none;width:42px}
+html body .ug-fg{translate:var(--fx) var(--fy)}
+}
 /* v25.16 — 사용법 그림(hu-*): 최초보고 차례(하나씩 빛남 · 누르면 그 단추로) · 서식·메모 쓰는 법. 움직임 줄이기면 빛나는 차례 없음 */
 html body .hu-flow,html body .hu-mine{margin:2px 0 10px;background:linear-gradient(180deg,var(--hd-bluebg),var(--hd-surf))}
 html body .hu-h{display:block;margin-bottom:7px;font-size:14px;font-weight:900;color:var(--text);text-align:center}
@@ -7177,7 +7211,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.19</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.20</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -11535,6 +11569,7 @@ AI는 아는 척을 잘한다.<br>
 
 
 <div class="tset-h1">⚙️ 설정</div>
+<div class="sf-g ug-g" id="tb_ug" role="group" aria-label="간편 사용법 — 네 장면"><span class="ug-h">👆 간편 사용법 — 누르면 그 자리로</span><button type="button" class="ug-r" onclick="hdGo('home','home_dash')"><span class="ug-sc" aria-hidden="true"><i class="ug-t a"></i><i class="ug-t b"></i><i class="ug-t c"></i><i class="ug-t d"></i><span class="ug-fg">👆</span></span><span><b>① 홈에서 타일을 누른다</b><small>서류작성 · 교통관리 · 사고처리</small></span></button><button type="button" class="ug-r" onclick="hdGo('quick','quick_all')"><span class="ug-sc" aria-hidden="true"><i class="ug-bar">🔍 <b>채혈</b></i><i class="ug-res"></i><span class="ug-fg" style="--fx:-6px;--fy:0px">👆</span></span><span><b>② 모르면 찾기에 한 단어</b><small>「채혈」「꼬리물기」</small></span></button><button type="button" class="ug-r" onclick="try{wzOpen()}catch(e){__tbq(e,1500)}"><span class="ug-sc" aria-hidden="true"><i class="ug-red">현장 길잡이</i><span class="ug-fg" style="--fx:2px;--fy:2px">👆</span></span><span><b>③ 급하면 현장 길잡이</b><small>상황만 고르면 연락처·서류가 한 화면에</small></span></button><button type="button" class="ug-r" onclick="tbUgOfficer()"><span class="ug-sc" aria-hidden="true"><i class="ug-fd a"></i><i class="ug-fd b"></i><i class="ug-ok">✓</i></span><span><b>④ 보고자 정보는 한 번만</b><small>보고서 서명에 저절로 들어갑니다</small></span></button></div>
 <div class="btn-group" style="margin:0 0 10px"><button class="btn btn-outline u-flex1" onclick="tbHelpOpen()">❓ 사용법 · 도움말</button></div>
 <div class="card tfold" id="tb_officer_card" style="border:2px solid var(--accent)"> <div class="card-title" onclick="try{this.parentElement.classList.toggle('tfold')}catch(e){__tbq(e,921)}" style="cursor:pointer;display:flex;align-items:center;gap:6px">🪪 보고자 정보<span class="foldmark"></span></div> <div class="guide-box"><b>보고서에 그대로 찍히는 칸입니다.</b> 한 번 넣어 두면 최초전파·발생보고·언론예상보고에 자동으로 들어갑니다.<br><b>이 기기에만 저장됩니다</b> — 앱에 실려 올라가지 않고 다른 사람에게도 가지 않습니다.</div> <label>보고자 (계급·성명)</label> <input id="set_officer" placeholder="경사 홍길동" oninput="saveSettings(1)" aria-label="보고자 계급 성명"> <label class="u-mt12">관서 <small style="font-weight:700;color:var(--text-dim)">— 고르면 아래 칸과 GPS 대체 관서가 같이 채워집니다</small></label> <select id="set_ps_pick" onchange="tbSetPsPick(this)" aria-label="관서 고르기"><option value="">목록에서 고르기</option></select> <input id="set_station" class="u-mt12" placeholder="서울서초경찰서" oninput="saveSettings(1)" aria-label="관서"> <div class="u-fs13" style="color:var(--text-dim);margin-top:4px">PC 에는 GPS 가 없어 위치가 도심 한가운데로 잡힙니다. <b>여기서 관서를 골라 두시면</b> 위치를 못 믿을 때 그 관서를 씁니다.</div> <label class="u-mt12">부서</label> <input id="set_dept" placeholder="교통과 관리계" oninput="saveSettings(1)" aria-label="부서"> <label class="u-mt12">연락처 (선택)</label> <input id="set_phone" type="tel" placeholder="02-000-0000" oninput="saveSettings(1)" aria-label="연락처"> </div>
 <div class="tquick" id="tsetQUICK"><div class="tq-row"><span class="tq-l">🔠 글씨 크기</span><span class="tq-b"><button type="button" onclick="fontScaleStep(-1);tsetSyncFont()">➖ 작게</button><span class="tq-v" id="tqFsVal">120%</span><button type="button" onclick="fontScaleStep(1);tsetSyncFont()">➕ 크게</button></span></div><div class="tq-row"><span class="tq-l">📍 위치 · 날씨</span><span class="tq-b"><button type="button" id="tq_wx_1" onclick="try{tbWxOn()}catch(e){__tbq(e,918)}">켬</button><button type="button" id="tq_wx_0" onclick="try{tbWxOff()}catch(e){__tbq(e,920)}">끔</button></span></div><div class="tq-row"><span class="tq-l">🏍 싸이카 근무</span><span class="tq-b"><button type="button" id="tq_cyc_1" onclick="tbFxSet('cyc','1')" title="켜면 홈 날씨가 평균 바람 5m/s 부터 「🏍강풍위험」을 알린다(서울청 교통순찰대 현장 기준)">켬</button><button type="button" id="tq_cyc_0" onclick="tbFxSet('cyc','0')">끔</button></span></div><div class="tq-row"><span class="tq-l">☀️ 햇빛 모드</span><span class="tq-b"><button type="button" id="tq_sun_1" onclick="tbFxSet('sun','1')">켬</button><button type="button" id="tq_sun_0" onclick="tbFxSet('sun','0')">끔</button></span></div><div class="tq-row"><span class="tq-l">📲 앱처럼 쓰기</span><span class="tq-b"><button type="button" onclick="try{if(window.__tbInstallPrompt){window.__tbInstallPrompt.prompt();}else if(typeof showPwaGuide==='function'){showPwaGuide(true);}}catch(e){__tbq(e,919)}">홈 화면에 추가</button></span></div><div class="tq-n"><b>햇빛 모드</b> — 한낮 햇빛 아래에서 글씨가 안 보일 때. 흰 바탕·검은 글씨·진한 테두리로 바꾸고 글씨 획을 조금 굵게 합니다(밤 화면으로 바꾸면 쉽니다).<br>글씨는 누르는 대로 바로 바뀝니다. <b>위치를 켜면</b> 홈 카드에 날씨와 <b>지금 관내</b>가 저절로 뜹니다 — 밖으로 나가는 것은 <b>좌표 두 개뿐</b>입니다.<br><b>홈 화면에 추가</b>하면 아이콘이 생기고 주소창 없이 열립니다. <b>인터넷이 없어도 뜹니다.</b> ⚠ <b>아이폰은 사파리</b>, 안드로이드는 크롬에서 해야 합니다 — 카카오톡 안에서는 안 됩니다.</div></div><div class="tnav" id="tsetNAV"><button type="button" onclick="(function(i){try{var e=document.getElementById(i);if(e)e.scrollIntoView({block:'start',behavior:'smooth'});}catch(x){__tbq(x,917)}})('tgrpShare')">📤 공유</button><button type="button" onclick="(function(i){try{var e=document.getElementById(i);if(e)e.scrollIntoView({block:'start',behavior:'smooth'});}catch(x){__tbq(x,917)}})('tgrpMe')">🪪 내 정보</button><button type="button" onclick="(function(i){try{var e=document.getElementById(i);if(e)e.scrollIntoView({block:'start',behavior:'smooth'});}catch(x){__tbq(x,917)}})('tgrpView')">🔠 화면</button><button type="button" onclick="(function(i){try{var e=document.getElementById(i);if(e)e.scrollIntoView({block:'start',behavior:'smooth'});}catch(x){__tbq(x,917)}})('tgrpApp')">🔄 앱 관리</button><button type="button" onclick="(function(i){try{var e=document.getElementById(i);if(e)e.scrollIntoView({block:'start',behavior:'smooth'});}catch(x){__tbq(x,917)}})('tgrpInfo')">📘 이 앱</button></div><div class="tset-acc" id="tsetGUIDE"><button class="tset-head" onclick="tsetAcc('tsetGUIDE')"><span class="ico">📖</span><span class="t">처음 차리기 — 다섯 걸음<small>근무형태 · 근무시간 · 보고자 정보 · 위치 · 홈 화면에 추가</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="gwrap"><div class="gstep"><b>① 근무형태 · 계급을 정한다</b><p>교대근무표 달력 <b>바로 아래 ⚙️ 단추</b> → <b>선택 ▸</b>. 4조2교대 · 3조2교대 · 상시주간(내근형) 중에서 고르고 계급을 함께 정합니다.<br><b>시간외수당이 이 값으로 계산됩니다.</b> 이것부터 안 하면 달력의 주·야·휴가 다 어긋납니다.</p><button type="button" class="gbtn" onclick="showGroup('shift');showSubPage('shift_cal')">교대근무표 열기 ▸</button></div><div class="gstep"><b>② 근무시간을 확인한다</b><p>같은 자리 <b>⏱ 근무시간 설정</b>. 주간·야간이 몇 시에 시작하고 끝나는지입니다.<br><b>관서마다 다릅니다.</b> 기본값은 4조2교대 주간 06:30~18:00 · 야간 17:30~07:00이니, 우리 관서와 다르면 고쳐 두십시오.</p></div><div class="gstep"><b>③ 보고자 정보를 넣는다</b><p>아래 <b>🪪 내 정보 → 보고자 정보</b>. 계급·성명, 관서, 부서를 한 번만 넣습니다.<br><b>최초보고·발생보고에 그대로 찍힙니다.</b> 이 기기에만 저장되고 밖으로 나가지 않습니다.</p><button type="button" class="gbtn" onclick="(function(i){try{var e=document.getElementById(i);if(e){if(e.classList.contains('tfold'))e.classList.remove('tfold');e.scrollIntoView({block:'start',behavior:'smooth'});}}catch(x){__tbq(x,922)}})('tb_officer_card')">보고자 정보로 ▸</button></div><div class="gstep"><b>④ 위치를 켠다</b><p>맨 위 <b>빠른 설정 → 📍 위치 · 날씨 [켬]</b>.<br>홈 카드에 <b>지금 관내</b>와 체감온도·비 예보가 뜹니다. 밖으로 나가는 것은 <b>좌표 두 개뿐</b>입니다. 홈에서 언제든 <b>끄기</b>도 됩니다.</p><button type="button" class="gbtn" onclick="(function(i){try{var e=document.getElementById(i);if(e){if(e.classList.contains('tfold'))e.classList.remove('tfold');e.scrollIntoView({block:'start',behavior:'smooth'});}}catch(x){__tbq(x,922)}})('tsetQUICK')">빠른 설정으로 ▸</button></div><div class="gstep"><b>⑤ 홈 화면에 추가한다</b><p><b>빠른 설정 → 📲 홈 화면에 추가</b>. 아이콘이 생기고 주소창 없이 열리며 <b>인터넷이 없어도 뜹니다.</b><br>⚠ <b>아이폰은 사파리</b>, 안드로이드는 크롬에서 해야 합니다 — <b>카카오톡 안에서는 안 됩니다.</b></p></div><div class="gnote"><b>날마다 쓰는 법</b>은 맨 위 <b>「❓ 사용법 · 도움말」</b>에 있습니다 — 급할 때 누를 세 개, 홈 타일 8개가 무엇인지, 음주 단속 같은 현장 순서가 들어 있습니다.<br><b>잃어버리지 않으려면</b> <b>🔄 앱 관리 → 💾 백업 · 앱 점검</b>에서 백업하십시오. 기록은 <b>이 기기에만</b> 있습니다 — 앱을 지우거나 기기를 바꾸면 같이 사라집니다.</div></div></div></div></div><div class="tgrp tgrp-share" id="tgrpShare">📤 공유 — 동료에게 알려주기</div><div class="tgrp tgrp-me" id="tgrpMe">🪪 내 정보</div><div class="tgrp tgrp-view" id="tgrpView">🔠 화면 · 소리</div><div class="tgrp tgrp-app" id="tgrpApp">🔄 앱 관리</div><div class="tgrp tgrp-info" id="tgrpInfo">📘 이 앱</div><div class="tset-sub">항목을 눌러 펼치세요. 변경은 즉시 앱에 반영됩니다.</div>
@@ -11751,7 +11786,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.19 (2026 전국 공용판) · 2026.11 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.20 (2026 전국 공용판) · 2026.11 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -11792,7 +11827,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.19</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.20</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -12776,7 +12811,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.19';
+const APP_VERSION='v26.20';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -16953,7 +16988,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.19 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.20 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
@@ -18165,6 +18200,8 @@ window.__tbookBooted=true;
   if(forever){ var o=ld(); o.off=1; sv(o); }
  };
  /* v21.81 — 사용법·도움말 창(tb_help_modal). 홈 ❔ 단추가 연다. HTML은 처음부터 있고 여기서는 보이기만 바꾼다. */
+ /* v26.20 — 간편 사용법 ④: 보고자 정보 칸을 펴고 그 자리로 */
+ window.tbUgOfficer=function(){ try{ var c=document.getElementById('tb_officer_card'); if(!c) return; c.classList.remove('tfold'); c.scrollIntoView({block:'start',behavior:'smooth'}); }catch(e){ __tbq(e,1500); } };
  window.tbHelpOpen=function(){ var m=document.getElementById('tb_help_modal'); if(!m) return; m.style.display='flex'; try{ m.scrollTop=0; var x=m.querySelector('button'); if(x) x.focus(); }catch(e){ __tbq(e,905); } };
  window.tbHelpClose=function(){ var m=document.getElementById('tb_help_modal'); if(m) m.style.display='none'; };
  try{ document.addEventListener('keydown',function(ev){ if(ev.key==='Escape') tbHelpClose(); }); }catch(e){ __tbq(e,906); }
@@ -21009,7 +21046,7 @@ window.tbClassCopy=function(btn){
  function tvGoOf(S,f){ if(f&&f[3]&&document.getElementById('page-'+f[3])) return [(f[4]&&f[4].g)||S.g,f[3]]; if(!S.mn&&S.p) return [S.g,S.p]; return null; }
  function tvTick(){ clearTimeout(tvT); if(tvM!=='play') return; var c=tvEl(); if(!c||!c.open||document.body.getAttribute('data-page')!=='settings') return;
   tvT=setTimeout(function(){ tvF=(tvF+1)%tvList()[tvI].f.length; tvPaint(); tvTick(); },tvDwell()); }
- window.tbTourBuild=function(){ try{ var pg=document.getElementById('page-settings'); if(!pg||tvEl()) return; var bg=pg.querySelector('.tset-h1')||pg.querySelector('.btn-group'); if(!bg) return;   /* 설정은 order 로 차례를 세운다 — 제목과 같은 order 를 받아 제목 바로 밑에 선다 */
+ window.tbTourBuild=function(){ try{ var pg=document.getElementById('page-settings'); if(!pg||tvEl()) return; var bg=pg.querySelector('#tb_ug')||pg.querySelector('.tset-h1')||pg.querySelector('.btn-group'); if(!bg) return;   /* 설정은 order 로 차례를 세운다 — 제목과 같은 order 를 받아 제목 바로 밑에 선다 */
    var d=document.createElement('details'), op='1'; try{ op=localStorage.getItem('tb_tour_open'); }catch(e){ op='1'; }
    d.className='card'; d.id='tb_tour_card'; d.open=(op!=='0');
    d.innerHTML='<summary class="card-title">🎬 그림 사용설명서 — 이렇게 씁니다</summary><div class="tv-kind"></div><div class="tv-tabs"></div><div class="tv-modes"></div><div class="tv-st"></div><button type="button" class="btn btn-outline tv-go"></button><div class="tv-note">그림 속 숫자·이름은 예시입니다 · 움직임이 불편하면 「한 장씩」이나 「글로」</div><div class="tv-tipset"></div>';
