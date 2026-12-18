@@ -63,7 +63,9 @@ ok('인라인 script node --check', synErr === 0, `${blocks.length}블록`);
 (async () => {
   let chromium; try { chromium = require('playwright').chromium; } catch (e) { ok('헤드리스(playwright 없음 — 건너뜀)', true); return done(); }
   const dir = path.dirname(path.resolve(file)), fname = path.basename(file);
-  const srv = http.createServer((q, r) => { const u = q.url.split('?')[0]; const f = path.join(dir, u === '/' ? fname : u); if (fs.existsSync(f) && fs.statSync(f).isFile()) { r.setHeader('content-type', f.endsWith('.html') ? 'text/html; charset=utf-8' : 'application/octet-stream'); fs.createReadStream(f).pipe(r); } else { r.statusCode = 404; r.end(); } }).listen(0);
+  /* 임시 서버는 확장자에 맞는 형식으로 답한다(sw.js 가 octet-stream 이면 크로미움이 등록을 거부한다). */
+  const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.css': 'text/css; charset=utf-8', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.ico': 'image/x-icon', '.mp3': 'audio/mpeg', '.txt': 'text/plain; charset=utf-8' };
+  const srv = http.createServer((q, r) => { const u = q.url.split('?')[0]; const f = path.join(dir, u === '/' ? fname : u); if (fs.existsSync(f) && fs.statSync(f).isFile()) { r.setHeader('content-type', MIME[path.extname(f).toLowerCase()] || 'application/octet-stream'); fs.createReadStream(f).pipe(r); } else { r.statusCode = 404; r.end(); } }).listen(0);
   const port = srv.address().port; const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 390, height: 844 } });
   await ctx.addInitScript(() => { try { localStorage.setItem('entry_gate_ok', '1'); localStorage.setItem('lawrev_seen', '1'); } catch (e) {} });
   const pg = await ctx.newPage(); const errs = [];
