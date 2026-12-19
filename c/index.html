@@ -10,7 +10,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="🎄 메리 크리스마스 & 2027 새해 시네마 연하장" />
   <meta property="og:description" content="눈 내리는 성탄의 밤부터 2027년 첫 해돋이까지, 음악과 함께 펼쳐지는 한 편의 겨울 영화를 열어보세요." />
-  <meta property="og:url" content="https://340patrolman.github.io/traffic-app/cinema2027.html" />
+  <meta property="og:url" content="https://340patrolman.github.io/traffic-app/c/" />
   <meta property="og:image" content="https://340patrolman.github.io/traffic-app/og-cinema.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -1135,7 +1135,7 @@
 
     // ===== 공유 & 편집 =====
     function buildShareUrl() {
-      const u = new URL(window.location.href.split(/[?#]/)[0]);
+      const u = new URL(window.location.href.split(/[?#]/)[0].replace(/index\.html$/, ''));
       // 기본값과 같은 항목은 빼서 링크를 짧게 유지
       ['to', 'from', 'msg'].forEach((k) => { if (cardData[k] !== DEFAULTS[k]) u.searchParams.set(k, cardData[k]); });
       return u.toString();
@@ -1157,9 +1157,8 @@
     }
     async function shareCard() {
       const url = buildShareUrl();
-      const text = `🎄 ${cardData.to}\n메리 크리스마스 & 2027 새해 시네마 연하장이 도착했습니다.\n음악과 함께 한 편의 겨울 영화처럼 감상해 보세요!`;
       if (navigator.share) {
-        try { await navigator.share({ title: '메리 크리스마스 & 2027 새해 시네마 연하장', text, url }); return; }
+        try { await navigator.share({ url }); return; }
         catch (e) { if (e && e.name === 'AbortError') return; }
       }
       if (await copyText(url)) showToast('링크가 복사됐어요! 카톡 대화창에 붙여넣기 하세요 💬');
