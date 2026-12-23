@@ -1280,6 +1280,27 @@ html body .hd-duty[data-ice] .hd-wxb>.ask .hd-wxon{color:#f2f9ff;border-color:rg
 .hd-duty .tb-ice canvas{position:absolute;left:0;top:0;width:100%;height:100%;z-index:2}
 .hd-duty:has(>.tb-ice) .hd-dt,.hd-duty:has(>.tb-ice) .hd-wxb,.hd-duty:has(>.tb-ice) .hd-df{position:relative;z-index:7}
 .hd-wrap{position:relative;isolation:isolate}
+/* v26.54 — 눈 막대 · 얼음 막대(감성 홈만 — 심플에는 .hc-on 이 없어 닿지 않는다). 막대 크기 · 모양 · 글자 자리는 그대로, 위에 덧칠만 한다.
+   날짜 막대: 위끝에 소복한 눈(둥근 눈덩이 두 겹) + 흰 테. 해·달 막대: 영하는 서리 줄무늬 · 고드름(추울수록 길고 촘촘), 0~6°는 녹아 맺힌 물방울이 천천히 흘러내림.
+   양 끝 시각 글씨 밑그늘을 짙게(남색 .78→.7) 해 가장 밝은 얼음 위에서도 흰 글씨 대비 7:1 안팎 */
+.hd-duty[data-snow]:has(.hc-on) .hd-cal{box-shadow:inset 0 -1.5px 0 rgba(255,255,255,.4),0 0 0 1px rgba(255,255,255,.55)}
+.hd-duty[data-snow]:has(.hc-on) .hd-cal::after{content:'';position:absolute;left:0;right:0;top:0;height:6px;z-index:3;pointer-events:none;
+ background:radial-gradient(circle at 6px 0,#fff 3.3px,rgba(255,255,255,0) 3.8px) 0 0/12px 6px repeat-x,radial-gradient(circle at 3px 0,rgba(255,255,255,.9) 2.3px,rgba(255,255,255,0) 2.8px) 6px 0/12px 6px repeat-x,linear-gradient(#fff,#fff) 0 0/100% 1.6px no-repeat;
+ filter:drop-shadow(0 1px 0 rgba(110,140,180,.35))}
+.hd-duty[data-tf]:has(.hc-on) .hd-wxb .sn .sk::before{content:'';position:absolute;left:0;right:0;top:0;bottom:0;z-index:2;pointer-events:none;border-radius:inherit}
+.hd-duty[data-tf^="ice"]:has(.hc-on) .hd-wxb .sn .sk{box-shadow:0 0 0 1px rgba(214,238,255,.9),0 0 6px rgba(150,205,255,.45)}
+.hd-duty[data-tf="ice1"]:has(.hc-on) .hd-wxb .sn .sk::before{box-shadow:inset 0 0 0 1px rgba(255,255,255,.6),inset 0 1px 3px rgba(255,255,255,.7);
+ background:repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 9px,rgba(255,255,255,.3) 9px 10px),linear-gradient(180deg,rgba(236,247,255,.34),rgba(196,226,250,.16))}
+.hd-duty[data-tf="ice2"]:has(.hc-on) .hd-wxb .sn .sk::before{box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),inset 0 2px 4px rgba(255,255,255,.75);
+ background:conic-gradient(from 152deg at 50% 0,rgba(244,251,255,.95) 0 56deg,rgba(244,251,255,0) 56deg) 0 0/11px 7px repeat-x,repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 7px,rgba(255,255,255,.38) 7px 8px),linear-gradient(180deg,rgba(236,247,255,.46),rgba(190,224,250,.24))}
+.hd-duty[data-tf="ice3"]:has(.hc-on) .hd-wxb .sn .sk::before{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.85),inset 0 2px 5px rgba(255,255,255,.8);
+ background:conic-gradient(from 155deg at 50% 0,rgba(248,253,255,.98) 0 50deg,rgba(248,253,255,0) 50deg) 0 0/8px 11px repeat-x,conic-gradient(from 160deg at 50% 0,rgba(235,247,255,.9) 0 40deg,rgba(235,247,255,0) 40deg) 4px 0/8px 7px repeat-x,repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 5px,rgba(255,255,255,.42) 5px 6px),linear-gradient(180deg,rgba(240,249,255,.56),rgba(190,224,250,.3))}
+.hd-duty[data-tf="melt"]:has(.hc-on) .hd-wxb .sn .sk::before{box-shadow:inset 0 0 0 1px rgba(200,232,255,.5);
+ background:radial-gradient(circle at 4px 5px,rgba(255,255,255,.95) 0 1px,rgba(150,205,245,.7) 1.5px,rgba(150,205,245,0) 2.3px) 0 0/23px 21px,radial-gradient(circle at 15px 13px,rgba(255,255,255,.9) 0 .8px,rgba(150,205,245,.6) 1.3px,rgba(150,205,245,0) 2px) 0 0/31px 21px,linear-gradient(180deg,rgba(200,232,255,.14),rgba(110,170,230,.12))}
+.hd-duty[data-tf]:has(.hc-on) .hd-wxb .sn .sk .t1{background:linear-gradient(90deg,rgba(8,26,52,.78),rgba(8,26,52,.7) 72%,rgba(8,26,52,0))}
+.hd-duty[data-tf]:has(.hc-on) .hd-wxb .sn .sk .t2{background:linear-gradient(270deg,rgba(8,26,52,.78),rgba(8,26,52,.7) 72%,rgba(8,26,52,0))}
+@keyframes tb-drip{from{background-position:0 -21px,0 0,0 0}to{background-position:0 21px,0 21px,0 0}}
+@media (prefers-reduced-motion:no-preference){ .hd-duty[data-tf="melt"]:has(.hc-on) .hd-wxb .sn .sk::before{animation:tb-drip 9s linear infinite} }
 .hd-wrap>.tb-xfx{position:absolute;left:0;top:0;z-index:5;pointer-events:none;display:none}
 .hd-duty .tb-ice .ice-big{position:absolute;right:54px;top:7px;z-index:9;width:27px;height:27px;pointer-events:auto;border:1px solid rgba(200,232,255,.75);background:rgba(12,40,68,.82);color:#eaf6ff;font-family:inherit;font-size:15px;line-height:1;padding:0;border-radius:50%;cursor:pointer}
 .hd-duty .tb-ice .ice-big::after{content:'';position:absolute;left:-7px;right:-7px;top:-7px;bottom:-7px}
@@ -20413,8 +20434,16 @@ window.__tbookBooted=true;
  var _wxAsk=false;
  function wxHome(){ try{ return JSON.parse(localStorage.getItem('tb_wx_home')||'null'); }catch(e){ return null; } }
  window.tbWxKit={code:wxCode,sun:sunInfo,moon:moonIdx,get:wxGet,on:wxOn,ttl:WX_TTL,def:WX_DEF};   /* v26.33 얼음판이 날씨를 읽는 창구(읽기만) */
+ /* v26.54 — 형님 「막대기를 약간 눈 느낌, 그 밑 해와 달 일출 막대는 기온이 낮으면 얼음이 되고 영상이면 녹고, 형태는 유지, 기온의 표현을 이렇게」.
+    카드에 data-tf(ice3 -10° 이하 · ice2 -3° 이하 · ice1 0° 아래 · melt 0~6° 미만)와 data-snow(12~2월 또는 영하)만 단다. 그림은 CSS 가 그린다(감성 홈만).
+    날씨가 꺼졌거나 3시간 넘게 묵은 값이면 얼리거나 녹이지 않는다 — 모르는 기온을 아는 척하지 않는다. 6° 이상은 평소 막대. */
+ function tbBarTemp(){ try{ var d=document.getElementById('hd_duty'); if(!d) return; var w=wxOn()?wxGet():null, c=w&&w.cur, t=(c&&c.t!=null&&!isNaN(c.t)&&w.t&&(Date.now()-w.t)<=3*3600000)?+c.t:null, m=new Date().getMonth(), f='';
+   if(t!=null) f=t<=-10?'ice3':t<=-3?'ice2':t<0?'ice1':t<6?'melt':'';
+   if(f) d.setAttribute('data-tf',f); else d.removeAttribute('data-tf');
+   d.toggleAttribute('data-snow',m===11||m<2||(t!=null&&t<0)); }catch(e){ __tbq(e,2741); } }
  window.tbWxPaint=function(){
   var a=document.getElementById('hd_wx'), f=document.getElementById('hd_wxf'); if(!a||!f) return;
+  tbBarTemp();
   if(window.tbIceSync) setTimeout(tbIceSync,0);   /* v26.33 얼음판을 날씨에 맞춘다 */
   var b=document.getElementById('hd_wxb'), duty=document.getElementById('hd_duty');
   var bar=document.querySelector('#hd_duty .hd-cal i'); if(bar) bar.style.background='';
