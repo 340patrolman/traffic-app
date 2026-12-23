@@ -42,6 +42,12 @@ const head = s.match(/(\d+\.\d)만자 \/ ([\d,]+)줄 · script (\d+)개 · style
 ok('계약서 머리 「현재 규모」 = 실측', !!head && head[1] === man && head[2] === lines.toLocaleString('en-US') && +head[3] === scripts && +head[4] === styles && +head[5] === imp,
    `실측 ${man}만자/${lines.toLocaleString('en-US')}줄/script ${scripts}/style ${styles}/!important ${imp} · 머리 ${head ? head.slice(1).join('/') : '못 찾음'}`);
 
+/* ③-2 v26.47 — 법령 기준일 하나: README 「법령·범칙금 기준일: **…**」 = 화면 배지(data-tb-base) 전부. 카드별 날짜는 「이 항목 대조일」로 따로 */
+try { const rd = fs.readFileSync(path.join(path.dirname(path.resolve(file)), 'README.md'), 'utf8'); const rb = (rd.match(/법령·범칙금 기준일: \*\*([\d.]+)\*\*/) || [])[1];
+  const bs = [...s.matchAll(/data-tb-base="1">([\d.]+)</g)].map(m => m[1]);
+  ok('법령 기준일 배지 = README', !!rb && bs.length >= 6 && bs.every(v => v === rb), `README ${rb || '못 찾음'} · 배지 ${bs.length}곳 ${[...new Set(bs)].join('/')}`);
+} catch (e) { ok('법령 기준일 배지 = README', false, 'README 못 읽음'); }
+
 /* ④ 태그 균형(기준 대비) */
 if (base) {
   const b = fs.readFileSync(base, 'utf8'); const bad = [];
