@@ -63,7 +63,7 @@ ok('인라인 script node --check', synErr === 0, `${blocks.length}블록`);
 (async () => {
   let chromium; try { chromium = require('playwright').chromium; } catch (e) { ok('헤드리스(playwright 없음 — 건너뜀)', true); return done(); }
   const dir = path.dirname(path.resolve(file)), fname = path.basename(file);
-  const srv = http.createServer((q, r) => { const u = q.url.split('?')[0]; const f = path.join(dir, u === '/' ? fname : u); if (fs.existsSync(f) && fs.statSync(f).isFile()) { r.setHeader('content-type', f.endsWith('.html') ? 'text/html; charset=utf-8' : 'application/octet-stream'); fs.createReadStream(f).pipe(r); } else { r.statusCode = 404; r.end(); } }).listen(0);
+  const srv = http.createServer((q, r) => { const u = q.url.split('?')[0]; const f = path.join(dir, u === '/' ? fname : u); if (fs.existsSync(f) && fs.statSync(f).isFile()) { r.setHeader('content-type', f.endsWith('.html') ? 'text/html; charset=utf-8' : f.endsWith('.js') ? 'text/javascript; charset=utf-8' : 'application/octet-stream'); fs.createReadStream(f).pipe(r); } else { r.statusCode = 404; r.end(); } }).listen(0);
   const port = srv.address().port; const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 390, height: 844 } });
   await ctx.addInitScript(() => { try { localStorage.setItem('entry_gate_ok', '1'); localStorage.setItem('lawrev_seen', '1'); } catch (e) {} });
   const pg = await ctx.newPage(); const errs = [];
