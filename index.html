@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.67 · 2026.12.25)
+ T-Book 코드 계약서  ver.2  (v26.68 · 2026.12.26)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -41,12 +41,12 @@
       사라졌는데, 화면은 멀쩡히 그려져 computed style 대조를 통과했다.
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
- 현재 규모 (2026.12.25 실측)
-   384.4만자 / 32,781줄 · script 122개 · style 32개(전부 head) · !important 1192개
+ 현재 규모 (2026.12.26 실측)
+   384.9만자 / 32,803줄 · script 122개 · style 32개(전부 head) · !important 1192개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.67 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.68 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -157,7 +157,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.67 (2026 전국 공용판)</title>
+<title>T-Book v26.68 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -5251,6 +5251,25 @@ html body[data-theme=dark] .t3v-st button>i>b{background:#8fb0e6}
 html body[data-sun]:not([data-theme=dark]) .t3v-st button>i{background:#c3c9d1}
 @media (max-width:480px){html body .t3v:not(.dn) .t3l g{transform-box:fill-box;transform-origin:center;transform:scale(1.2)}html body .t3v-pp i{width:26px;height:26px}}
 html body .tv-in{margin:8px 0 10px}
+/* v26.68 — 영상 + 세 줄 설명(.sc-f) · 장면 사진 칸(.sc-p) */
+html body .sc-f{margin:4px 0 12px;text-align:left}
+html body .sc-f .tv-in{margin:0}
+html body .sc-h{display:block;margin:2px 0 6px;font-size:15px;font-weight:900;line-height:1.35;color:var(--text);word-break:keep-all}
+html body .sc-f.ng>.sc-h{color:#c81e2c}
+html body .sc-f.ok>.sc-h{color:#15803d}
+html body[data-theme=dark] .sc-f.ng>.sc-h{color:#ff7b86}
+html body[data-theme=dark] .sc-f.ok>.sc-h{color:#4ade80}
+html body .sc-tri{display:block;width:100%;max-width:640px;height:auto;margin:6px auto 0;border-radius:10px}
+html body .sc-3l{max-width:640px;margin:8px auto 0}
+html body .sc-3l>p{display:grid;grid-template-columns:78px minmax(0,1fr);gap:0 8px;margin:0;padding:6px 0;border-top:1px solid var(--hd-line);font-size:14px;line-height:1.55;color:var(--text);word-break:keep-all}
+html body .sc-3l>p:first-child{border-top:0}
+html body .sc-3l>p>b{font-size:13px;font-weight:900;line-height:1.7;color:var(--hd-ink2)}
+@media (max-width:480px){html body .sc-3l>p{grid-template-columns:1fr}html body .t3v-st button>span{white-space:normal;word-break:keep-all}}
+html body .sc-p{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));gap:10px 8px;margin:6px 0 8px;text-align:left}
+html body .sc-p>i{display:block;font-style:normal}
+html body .sc-p>i>span{display:block;aspect-ratio:16/9;border-radius:8px;background:#6b6f70 center/cover no-repeat}
+html body .sc-p>i>strong{display:block;margin-top:5px;font-size:13px;font-weight:900;line-height:1.35;color:var(--text);word-break:keep-all}
+html body .sc-p>i>small{display:block;margin-top:2px;font-size:12.5px;font-weight:600;line-height:1.4;color:var(--hd-ink2);word-break:keep-all}
 html body .ua-x .os-b b,html body .ua-x .ua-tm span{white-space:nowrap}
 html body .ua-x .ua-tm{flex-wrap:wrap}
 html body .t3v-st:has(button:nth-child(6)) button{flex:1 1 auto}
@@ -5942,25 +5961,9 @@ html body .en-gl .dg-flow>button.fo{width:100%;justify-content:center;min-height
 @media (prefers-reduced-motion: reduce){
 html body .da-beam,html body .da-3>i,html body .da-memo,html body .da-back{animation:none}
 }
-/* v25.15 — 교차로 관리 그림(sc-*): 진입 좁히기 · 교차로 안 비우기 · 유입=유출 · 수신호↔라바콘 · 세 수단 · 피크타임 띠 · 실행 3단. 움직임 줄이기면 그림만 */
-html body .sc-1 .sc-q{animation:tbScQ 4.8s linear infinite}
-html body .sc-1 .sc-q.q2{animation-delay:1.6s}
-html body .sc-1 .sc-q.q3{animation-delay:3.2s}
-@keyframes tbScQ{0%{translate:-30px 0;opacity:0}6%{opacity:1}40%{translate:100px 0}55%{translate:170px -12px}100%{translate:330px -12px;opacity:1}}
+/* v25.15 — 교차로 관리 그림(sc-*): 피크타임 띠. 원칙 장면은 영상(.sc-f, v26.68) */
 html body .sc-2r{grid-template-columns:1fr 1fr}
 html body .sc-2r .sx-svg{max-width:150px}
-html body .sx-svg .sc-box{fill:color-mix(in srgb,#16a34a 18%,transparent);stroke:#16a34a;stroke-width:1.5;stroke-dasharray:4 3}
-html body .sx-svg .sc-box.f{fill:color-mix(in srgb,#e11d2f 18%,transparent);stroke:#e11d2f}
-html body .sc-cross{animation:tbScX 2.8s linear infinite}
-@keyframes tbScX{from{translate:-30px 0}to{translate:150px 0}}
-html body .sc-bal{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
-html body .sc-bal>span{display:flex;flex-direction:column;gap:3px}
-html body .sc-bal small{font-size:12px;font-weight:900;color:var(--text);text-align:center}
-html body .sc-bal i{display:block;height:16px;border-radius:8px;background:repeating-linear-gradient(90deg,var(--hd-blue) 0 10px,color-mix(in srgb,var(--hd-blue) 40%,transparent) 10px 20px);background-size:40px 16px;animation:tbScFlow 1.2s linear infinite}
-html body .sc-bal i.out{animation-delay:.3s}
-@keyframes tbScFlow{from{background-position:0 0}to{background-position:40px 0}}
-html body .sc-bal>b{font-size:22px;font-weight:900;color:#16a34a}
-html body .sc-tired{display:block;font-size:24px;text-align:center;animation:tbDaBeam 2.4s ease-in-out infinite}
 html body .sc-pk-b{position:relative;height:16px;margin:6px 6px 0;border-radius:8px;background:var(--hd-line)}
 html body .sc-pk-b>i{position:absolute;top:0;bottom:0;border-radius:4px;background:#f59e0b}
 html body .sc-pk-b>i.w1{background:repeating-linear-gradient(90deg,#f59e0b 0 4px,color-mix(in srgb,#f59e0b 40%,transparent) 4px 8px)}
@@ -5976,8 +5979,7 @@ html body .sc-pk-l>span{padding:2px 8px;border-radius:999px;font-size:12px;font-
 html body .sc-pk-l>span.w2{background:#e11d2f}
 html body .sc-pk-l>span.nw{background:none;color:var(--text)}
 @media (prefers-reduced-motion: reduce){
-html body .sc-1 .sc-q,html body .sc-cross,html body .sc-bal i,html body .sc-tired,html body .sc-now{animation:none}
-html body .sc-1 .sc-q.q2{translate:100px 0}
+html body .sc-now{animation:none}
 }
 /* v26.20 — 설정 맨 위 「간편 사용법」 그림 카드(ug-*): 네 장면이 반복 재생(손가락이 누르는 모습) · 누르면 그 자리로 · 움직임 줄이기면 멈춘 그림 */
 html body .ug-g{margin:0 0 10px}
@@ -6095,7 +6097,6 @@ html body .bf-it.go>*{animation:none}
 }
 /* v25.18 — 교차로 나머지 칸 · 안전시뮬 카드 그림(s2-*). 움직임 줄이기면 그림만 */
 html body .s2-t>i>strong{font-size:12.5px;font-weight:900;color:var(--text);line-height:1.3;word-break:keep-all}
-html body .s2-gate{display:block;font-size:20px;text-align:center;letter-spacing:6px}
 html body .sx-svg .s2-ar{fill:none;stroke:#e11d2f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;animation:tbS2Ar 1.6s ease-in-out infinite}
 html body .sx-svg .s2-ar.a2{animation-delay:.4s}
 html body .sx-svg .s2-ar.a3{animation-delay:.8s}
@@ -6110,13 +6111,6 @@ html body .s2-cs-r>i>b{font-size:13px;font-weight:900;color:var(--text);word-bre
 html body .s2-cs-r>i>span{grid-column:1;font-size:12px;font-weight:800;color:var(--hd-ink2)}
 html body .s2-cs-r>i>small{grid-column:2;grid-row:1/3;align-self:center;padding:2px 7px;border-radius:999px;background:color-mix(in srgb,#16a34a 14%,var(--hd-surf));font-size:11.5px;font-weight:900;color:#15803d}
 html body[data-theme=dark] .s2-cs-r>i>small{color:#4ade80}
-html body .s2-ty-r{display:grid;gap:5px}
-html body .s2-ty-r>div{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:auto auto;align-items:center;gap:1px 6px;padding:6px 8px;border-radius:10px;background:var(--hd-surf);border:1px solid var(--hd-line);animation:tbExIn .32s ease-out backwards;animation-delay:calc(var(--i) * .2s + .05s)}
-html body .s2-ty-r>div>b{grid-column:1;font-size:12.5px;font-weight:900;color:var(--text);word-break:keep-all}
-html body .s2-ty-r>div>b>span{margin-right:4px}
-html body .s2-ty-r>div>small{grid-column:1;font-size:11.5px;font-weight:700;color:var(--hd-ink2)}
-html body .s2-ty-r>div>i{grid-column:2;grid-row:1/3;font-style:normal;font-weight:900;color:var(--hd-ink2)}
-html body .s2-ty-r>div>strong{grid-column:3;grid-row:1/3;padding:4px 8px;border-radius:9px;background:color-mix(in srgb,#16a34a 12%,var(--hd-surf));font-size:12.5px;font-weight:900;line-height:1.35;color:var(--text);word-break:keep-all}
 html body .s2-how{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px;margin-bottom:8px}
 html body .s2-how>i{padding:3px 8px;border-radius:999px;background:var(--hd-bluebg);font-style:normal;font-size:12px;font-weight:900;color:var(--text);animation:tbExIn .32s ease-out backwards;animation-delay:calc(var(--i) * .5s + .1s)}
 html body .s2-how>b{font-weight:900;color:var(--hd-ink2)}
@@ -6127,7 +6121,7 @@ html body .s2-lane button,html body .s2-wz button{appearance:none;-webkit-appear
 html body .s2-lane button>b,html body .s2-wz button>b{font-size:17px;font-weight:400}
 html body .s2-wz{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
 @media (prefers-reduced-motion: reduce){
-html body .sx-svg .s2-ar,html body .s2-div,html body .s2-cs-r>i,html body .s2-ty-r>div,html body .s2-how>i{animation:none}
+html body .sx-svg .s2-ar,html body .s2-div,html body .s2-cs-r>i,html body .s2-how>i{animation:none}
 }
 /* v25.19 — 음주 화면 그림(dk-*): 5요소 · 음용수 · 전력자 · NHTSA 단서. 흐름 띠·STEP 띠는 sx-hero 그대로. 움직임 줄이기면 그림만 */
 html body .dk-5r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
@@ -6361,46 +6355,11 @@ html body .se-jm-l>span>b{font-weight:900;font-variant-numeric:tabular-nums}
 html body .se-map-r>button,html body .se-hs-s>i,html body .se-sp-r i,html body .se-sn-b>i,html body .se-st-r>i,html body .se-jm-t>i.w{animation:none}
 }
 /* v25.26 — 교차로 움직이는 그림 둘(eq-* · sp-*): 꼬리끊기 = 통행량 조절 · 나누면 느려도 흐른다. 움직임 줄이기면 차는 쉬는 자리에 선다 */
-html body .eq-r{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:center;gap:6px;margin-bottom:5px}
-html body .eq-r>span{display:flex;align-items:center;gap:3px;font-size:12.5px;font-weight:900;color:var(--text);white-space:nowrap}
-html body .eq-r>span>b{font-size:15px;font-weight:400}
-html body .eq-t{position:relative;height:26px;border-radius:7px;background:repeating-linear-gradient(90deg,var(--hd-bluebg) 0 14px,color-mix(in srgb,var(--hd-ink2) 14%,var(--hd-bluebg)) 14px 18px);overflow:hidden}
-html body .eq-t>i{position:absolute;top:4px;font-style:normal;font-size:14px;line-height:1;transform:scaleX(-1)}
-html body .eq-t>i.p{animation:tbEqP 4s linear infinite;animation-delay:calc(var(--k) * 1s - 4s)}
-html body .eq-t>i.h{animation:tbEqH 4s ease-out infinite;animation-delay:calc(var(--k) * 1s - 4s)}
-@keyframes tbEqP{0%{left:-6%;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:80%;opacity:0}}
-@keyframes tbEqH{0%{left:-6%;opacity:0}8%{opacity:1}45%{left:var(--hx)}85%{left:var(--hx);opacity:1}100%{left:var(--hx);opacity:0}}
-html body .eq-g{position:absolute;top:0;bottom:0;left:53%;width:4px;border-radius:2px;z-index:1}
-html body .eq-g.g-s{background:#e11d2f}
-html body .eq-g.g-h{background:#2563eb}
-html body .eq-g.g-c{background:repeating-linear-gradient(180deg,#f97316 0 5px,#fff 5px 8px)}
-html body .eq-x{position:absolute;top:0;bottom:0;right:0;width:19%;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,#16a34a 22%,var(--hd-surf));border-left:2px dashed #16a34a;font-size:10.5px;font-weight:900;color:var(--text);white-space:nowrap;z-index:1}
 html body .eq-n{margin-top:7px}
-html body .sp-p{margin-bottom:7px;padding:6px 7px;border-radius:10px;border:1px solid color-mix(in srgb,#16a34a 40%,var(--hd-line));background:color-mix(in srgb,#16a34a 5%,var(--hd-surf))}
-html body .sp-p.ng{border-color:color-mix(in srgb,#e11d2f 40%,var(--hd-line));background:color-mix(in srgb,#e11d2f 5%,var(--hd-surf))}
-html body .sp-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:4px}
-html body .sp-h>b{font-size:13px;font-weight:900;color:var(--text)}
-html body .sp-h>small{font-size:12px;font-weight:900;color:var(--hd-ink2)}
-html body .sp-p.ng .sp-h>small{color:#c81e2c}
-html body .sp-p.ok .sp-h>small{color:#15803d}
-html body .sp-t{position:relative;height:26px;border-radius:7px;background:repeating-linear-gradient(90deg,var(--hd-bluebg) 0 14px,color-mix(in srgb,var(--hd-ink2) 14%,var(--hd-bluebg)) 14px 18px);overflow:hidden}
-html body .sp-t>i{position:absolute;top:4px;font-style:normal;font-size:14px;line-height:1;transform:scaleX(-1)}
-html body .sp-t.jam>i{animation:tbSpQ 5s ease-out infinite;animation-delay:calc(var(--k) * .35s)}
-@keyframes tbSpQ{0%{left:-8%;opacity:0}10%{opacity:1}45%,92%{left:var(--x);opacity:1}100%{left:var(--x);opacity:0}}
-html body .sp-t.run>i{animation:tbSpRun 9s linear infinite;animation-delay:calc(var(--k) * -1.8s)}
-@keyframes tbSpRun{0%{left:-6%}100%{left:100%}}
-html body .sp-k{position:absolute;top:0;bottom:0;width:6px;background:#e11d2f;border-radius:2px;z-index:1}
-html body .sp-c3{position:absolute;top:-1px;font-style:normal;font-size:10px;line-height:1;transform:translateX(-50%);z-index:1}
-html body .sp-c{margin-top:4px;font-size:12px;font-weight:800;text-align:center;color:var(--text)}
 html body .sp-f{display:flex;align-items:center;justify-content:center;gap:5px;margin-top:2px}
 html body .sp-f>span{padding:3px 9px;border-radius:999px;background:var(--hd-bluebg);font-size:12.5px;font-weight:900;color:var(--text)}
 html body .sp-f>span:first-child{background:#fde047;color:#111827}
 html body .sp-f>b{font-weight:900;color:var(--hd-ink2)}
-html body[data-theme=dark] .sp-p.ng .sp-h>small{color:#ff7b86}
-html body[data-theme=dark] .sp-p.ok .sp-h>small{color:#4ade80}
-@media (prefers-reduced-motion: reduce){
-html body .eq-t>i,html body .sp-t>i{animation:none}
-}
 /* v25.27 — 오피서 세이프티 그림 더(os-tc · os-13 · os-tv · os-25) + 여섯 오류 타일 한 줄. 움직임 줄이기면 그림만 */
 html body .os-6-r>i>small{display:block;margin-top:1px;font-size:11px;font-weight:700;line-height:1.25;color:var(--hd-ink2)}
 html body .os-tc-r{display:flex;align-items:center;justify-content:center;gap:8px}
@@ -7780,7 +7739,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.67</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.68</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -8609,17 +8568,21 @@ window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbo
 <div class="info-box u-mt8">
 <b>① 서울성모병원사거리 · 평일 15:30~19:00</b><br>
 원인 — 삼호가든·궁전사거리 학원가 16시 수업. 학원차·학부모 차량이 사평지하차도 대신 상부로 몰려 꼬리물기<br>
-조치 — 신호 유입 조절(직좌 동시신호 후 5초 뒤 좌회전만 · 평일 19시까지 · 사평대로 소화량 기준) → <b>많이 개선</b><br><br>
+조치 — 신호 유입 조절(직좌 동시신호 후 5초 뒤 좌회전만 · 평일 19시까지 · 사평대로 소화량 기준) → <b>많이 개선</b><br><div class="sc-f"><div class="tv-in" data-tv="fA" role="group" aria-label="서울성모병원사거리에서 이수교차로 쪽 지상 직진 차로를 라바콘으로 막아 유입을 줄이는 영상"></div><div class="sc-3l"><p><b>지금</b><span>이수교차로 쪽에서 온 차가 사평지하차도 대신 지상으로 직진하려고 꼬리를 물며 들어온다. 지상이 빠르다는 것을 알기 때문이다.</span></p><p><b>어디에 · 왜</b><span>정지선 앞에서 바깥 4차로를 라바콘으로 미리 막아 직진 차로 1개를 줄인다. 사선과 정지선 앞 가로 3개, 우회전 차로 쪽 라바콘이 아주 긴 직각삼각형을 이룬다.</span></p><p><b>그 뒤</b><span>들어가는 차가 줄어 교차로 안이 비고, 신호가 끝날 때 꼬리를 끊기도 안전하다.</span></p></div></div><br>
 <b>② 반포대로 외곽방향 서초경찰서 앞~공소청(옛 대검찰청) · 상시</b><br>
 원인 — 강남권 남북 주요 도로 중 반포대로만 중앙버스전용차로가 없어 일반 차량 쏠림<br>
-조치 — 상류 적색 선행(경찰서 앞 적색을 공소청(옛 대검찰청)보다 15초 먼저) → <b>많이 개선</b><br><br>
+조치 — 상류 적색 선행(경찰서 앞 적색을 공소청(옛 대검찰청)보다 15초 먼저) → <b>많이 개선</b><br><div class="sc-f"><div class="tv-in" data-tv="k9" role="group" aria-label="상류 신호를 먼저 적색으로 바꿔 사이 구간을 비우는 영상"></div><div class="sc-3l"><p><b>지금</b><span>반포대로만 중앙버스전용차로가 없어 일반 차량이 몰린다. 두 신호 사이가 차로 가득 찬다.</span></p><p><b>어디에 · 왜</b><span>상류인 경찰서 앞 신호를 공소청(옛 대검찰청) 앞보다 15초 먼저 적색으로 바꾼다. 더 들여보내지 않고 사이에 있던 차를 먼저 빼려는 것이다.</span></p><p><b>그 뒤</b><span>사이 구간이 비워진 뒤에 하류 신호가 바뀐다. 많이 개선됐다.</span></p></div></div><br>
 <b>③ 반포대교남단~서울성모병원사거리 · 토 19:00~21:00 (4~10월)</b><br>
 원인 — 한강공원 분수쇼 주차장 진입 대기<br>
-조치 — 라바콘 원거리 차로 축소 → <b>21시경 정상화</b><br><br>
+조치 — 라바콘 원거리 차로 축소 → <b>21시경 정상화</b><br><div class="sc-f"><div class="tv-in" data-tv="k10" role="group" aria-label="주차장 진입 대기 줄을 라바콘으로 먼 앞쪽 차로를 줄여 푸는 영상"></div><div class="sc-3l"><p><b>지금</b><span>한강공원 분수쇼를 보러 온 차가 주차장에 들어가려고 바깥 차로에 길게 서 있다.</span></p><p><b>어디에 · 왜</b><span>대기 줄에서 멀리 떨어진 앞쪽(상류)에 라바콘을 놓아 차로를 줄인다. 줄 뒤에 붙는 차를 미리 줄이려는 것이다.</span></p><p><b>그 뒤</b><span>대기 줄이 짧아지고 21시경 정상화된다.</span></p></div></div><br>
 <b>④ 삼호가든사거리 · 매시 정시·30분</b><br>
 원인 — 고속버스 정시·30분 출발(아래 분석 — 부분적으로 맞다)<br><br>
 <b>⑤ 신세계백화점 일대 · 17시~</b><br>
-원인 — 인근 주민이 각자 차를 몰고 와 모임·식사·쇼핑
+원인 — 인근 주민이 각자 차를 몰고 와 모임·식사·쇼핑<br><div class="sc-f"><div class="tv-in" data-tv="fC" role="group" aria-label="신세계백화점 앞에서 우회전 차량의 진입 공간을 라바콘으로 확보하는 영상"></div><div class="sc-3l"><p><b>지금</b><span>백화점으로 직진하는 줄과 우회전한 차가 바깥 차로에서 엉켜 서울성모병원·삼호가든·고속터미널까지 빙 둘러 밀린다.</span></p><p><b>어디에 · 왜</b><span>우회전한 차가 들어설 자리에 라바콘을 사선으로 놓아 백화점 대기 줄과 갈라 준다.</span></p><p><b>그 뒤</b><span>우회전 차가 엉키지 않고 앞 사거리로 빠져나가 둘레 정체가 풀린다.</span></p></div></div>
+</div>
+
+<div class="info-box u-mt8">
+<b>고속터미널사거리 — 고가 밑 좌회전 차단</b><br><div class="sc-f"><div class="tv-in" data-tv="fD" role="group" aria-label="고속터미널사거리에서 고가 밑 좌회전 2개 차로를 라바콘으로 차단하는 영상"></div><div class="sc-3l"><p><b>지금</b><span>반포대교에서 온 차가 정체로 사거리를 꽉 채운다.</span></p><p><b>어디에 · 왜</b><span>차량이 폭증하면 고가 밑 좌회전 2개 차로를 라바콘으로 차단해 유입량을 줄인다.</span></p><p><b>그 뒤</b><span>사거리 안이 비워져 다른 방향이 지나갈 수 있다.</span></p></div></div>
 </div>
 
 <div class="ok-box u-mt8">
@@ -12323,7 +12286,7 @@ AI는 아는 척을 잘한다.<br>
 
 
 
-</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
+</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.68</b> (2026.12.26) — <b>교차로 화면을 실제 간선도로 모습의 영상으로 다시 만들었습니다</b>(형님 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 교통관리 › 교차로의 그림이 모두 편도 4차로 도로에서 찍은 영상과 장면 사진으로 바뀌었고, 영상마다 지금 무슨 일인지 · 라바콘을 어디에 왜 놓는지 · 그 뒤 무엇이 달라지는지 세 줄이 붙었습니다. 라바콘은 정지선 5m 이상 앞에서 사선으로 바깥 직진차로 1개를 막고 우회전 전용차로는 열어 둔 모습입니다. 서울성모병원사거리 · 신세계백화점 앞 · 고속터미널사거리는 실제 차로 모양으로 만든 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
 
 <p class="u-fs13" style="line-height:1.95"><b>v26.66</b> (2026.12.25) — <b>설명 영상 다섯 장면을 새로, 글만 있던 칸에는 절차 그림과 도표를</b>(형님 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 우회전 일시정지 · 갓길 보행 금지와 가드레일 밖 대피 · 비언어 신호 세 가지를 새로 넣었습니다. 순찰차가 나오는 장면은 실제 순찰차(아이오닉 5 · 쏘나타) 모습으로 다시 찍어 다음 판에 넣습니다. 법령DB 카드도 해당하는 장면이 있으면 펼칠 때 함께 나옵니다.<br><b>글만 있던 칸 165곳에 절차 그림과 도표</b>가 붙었습니다(서류 · 지역경찰 · 계절대비 · 교통시설 · 교육 · 민원 · 배상청구 · 판례 · 실무노트 등). 그림 속 말은 <b>그 칸 본문에 있는 글만</b> 쓰고, 본문이 바뀌어 맞지 않으면 그림이 스스로 빠집니다.<br>판례 카드에서 굵은 글씨 표시가 「&lt;b&gt;」 글자로 보이던 것을 고쳤습니다. 본문 글은 그대로입니다.</p>
 <p class="u-fs13" style="line-height:1.95"><b>v26.65</b> (2026.12.25) — <b>설명 그림을 실제 도로 현장처럼 · 없던 곳에는 새로</b>(형님 「설명 해준 부분 영상과 이미지 모션으로 더 다듬어줘」 「내용을 설명하는 이미지 모션 리얼리스틱하게 개선」 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 아스팔트 · 차 칠 · 유리 · 풀과 나무 · 햇빛까지 실제처럼 찍은 영상으로 바꿉니다. <b>2차사고 현장 배치는 실제 거리 그대로</b> 사고 지점에서 뒤로 150m를 물러나며 순찰차 방패 → 50·100·150m 라바콘 → 2개 차로 → 밤의 불꽃신호기 → 가드레일 밖 차례로 보여 줍니다(라바콘은 알아보기 쉽게 조금 키웠습니다). 그림을 누르면 멈추고, 아래 칸이 있는 영상은 칸을 누르면 그 대목부터 나옵니다. <b>그림 속 글은 옛 그림의 글 그대로</b>이고, 새 장면의 글은 그 칸 본문에 있는 것만 씁니다. 화면에 보일 때만 받고(소리 없음), 통신이 끊긴 곳 · 움직임 줄이기 · 데이터 절약에서는 멈춘 그림이 나옵니다.<br><b>음주측정거부 기준을 지금 지침으로 맞췄습니다</b>(형님 「측정거부 문구 수정」). 화면마다 「10분 간격 3회 · 30분」과 「5분 간격 3회 · 15분」이 섞여 있던 것을 <b>5분 간격 3회 이상 · 최초 요구로부터 15분 이상</b>으로 모았습니다(같은 앱의 단속 요령 · 2019 실무노트 · 2017. 4. 11. 시행 보도와 대조). 현장에서 보통 5분 간격으로 4번, 25분쯤 걸린다는 것은 <b>실무 예</b>로 따로 적었습니다. 대법원 판결 원문에 적힌 10분 · 30분은 그때 지침이라 <b>원문 그대로 두고</b> 설명에 지금 기준을 붙였습니다.<br><b>「현장대응멘트」 이름을 「현장대응」으로 줄였습니다</b>(형님 「현장대응으로만 하자」). 탭 · 단추 · 안내 · 읽어 주기 목록의 이름만 바뀌고 멘트와 기능은 그대로입니다. 예전 이름으로 쳐도 찾아집니다.</p>
@@ -12356,7 +12319,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.67 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.68 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -12397,7 +12360,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.67</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.68</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -13381,7 +13344,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.67';
+const APP_VERSION='v26.68';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -17724,7 +17687,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.67 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.68 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
@@ -23366,12 +23329,6 @@ window.tbClassCopy=function(btn){
   pso:[312,[]],
   psx:[312,[]],
   side:[500,[['운전석 약간 뒤 측면 ○',445,73,'g',401],['정면·진행경로 ✕',769,453,'r',303]]],
-  sm1:[400,[['감독',724,313,'b',97]]],
-  sm2o:[733,[]],
-  sm2x:[733,[]],
-  sm4:[500,[['반포대로(남북)',672,89,'',267],['사평대로(동서)',140,376,'',267],['병원·고속터미널 유입',806,368,'r',375]]],
-  sm5o:[375,[]],
-  sm5x:[375,[]],
   tw1:[500,[['범퍼 마개 연 자리',481,147,'b',316],['견인고리(트렁크)',581,383,'y',303]]],
   tw2:[500,[['순찰차',841,106,'b',133],['고장차',406,106,'',133],['삼각대',73,147,'r',133],['서지 않는 자리',672,371,'r',267]]],
   xing:[500,[['측면 충돌 위험',670,153,'r',267],['서행 · 아이컨택',198,410,'b',280],['양보 확인 후 진입',836,321,'g',316]]],
@@ -23408,7 +23365,68 @@ window.tbClassCopy=function(btn){
   gr:{h:500,d:11,st:[[0,'갓길 보행'],[3.4,'가드레일 밖'],[7.4,'차 안 대기']],lb:[['✕','no',52,[0,90,75,34,90,75]],
    ['갓길 보행 절대 금지','r',334,[0,330,75,34,330,75]],
    ['전원 가드레일 외측으로 이동','g',469,[37,420,440,74,420,440]],
-   ['부상자 이동이 어려우면 차 안 대기 + 비상등 유지','b',774,[75,500,440,110,500,440]]]}};
+   ['부상자 이동이 어려우면 차 안 대기 + 비상등 유지','b',774,[75,500,440,110,500,440]]]},
+  k1:{h:560,d:13,st:[[0,'4개 차로로 밀려듦'],[3.6,'사선 라바콘'],[8.4,'3개 차로만 들어감']],lb:[['4개 차로가 한꺼번에 밀고 들어감','r',534,[2,460,50,36,460,50]],
+   ['정지선 5m 이상 앞부터 사선으로 바깥 직진차로 1개를 막음','y',931,[38,500,50,84,500,50]],
+   ['5m 이상','y',169,[72,687,283,96,687,283]],
+   ['라바콘이 끊고, 사람은 본다','g',446,[86,470,50,130,470,50]],
+   ['감독','g',103,[98,697,242,130,697,242]]]},
+  k2x:{h:620,d:9,st:[[0,'서로 밀고 들어감'],[3.6,'모두 멈춤']],lb:[['서로 가겠다고 밀고 들어감','b',435,[2,470,50,36,470,50]],
+   ['교차로 중앙이 점령되면 모든 방향이 동시에 멈춤','r',767,[38,500,50,90,500,50]]]},
+  k2o:{h:620,d:14,st:[[0,'안을 비워 둠'],[2.4,'한 방향이 지나감'],[8.8,'다음 방향이 지나감']],lb:[['정지선 앞에서 기다려 교차로 안을 비워 둠','g',665,[2,500,50,24,500,50]],
+   ['안이 비어 있어 한 방향이 지나감','g',521,[26,480,50,86,480,50]],
+   ['다 빠진 뒤 다음 방향이 지나감','g',487,[90,480,50,140,480,50]]]},
+  k3:{h:560,d:14,st:[[0,'빠지는 쪽이 밀림'],[3.4,'조인다'],[9,'빠지면 푼다']],lb:[['빠지는 쪽이 밀려 더 들어갈 자리가 없음','r',632,[2,480,50,34,480,50]],
+   ['조인다: 라바콘으로 차로를 줄여 유입을 줄임','y',703,[36,500,50,90,500,50]],
+   ['푼다: 빠지면 라바콘을 걷어 다시 들여보냄','g',669,[92,500,50,140,500,50]],
+   ['유입','',103,[106,339,405,140,339,405]],
+   ['유출','',103,[106,698,192,140,698,192]]]},
+  k4:{h:560,d:14,st:[[0,'수신호'],[4.6,'라바콘'],[9.4,'밤에도 그대로']],lb:[['수신호: 사람은 지치고 차 앞에 서야 한다','r',645,[2,480,50,46,480,50]],
+   ['라바콘: 지치지 않고, 항의받지 않는다','g',603,[48,368,50,94,368,50]],
+   ['순회 감독','b',180,[70,827,35,84,771,35,92,733,46]],
+   ['24시간 선다','g',225,[96,480,50,140,480,50]]]},
+  k5:{h:560,d:13.5,st:[[0,'신호'],[3.6,'수신호'],[7.2,'라바콘'],[10.8,'결과는 같다']],lb:[['신호로 끊든: 녹색을 짧게','b',414,[2,420,50,36,420,50]],
+   ['수신호로 끊든: 손으로 세움','b',448,[38,420,50,72,420,50]],
+   ['라바콘으로 막든: 차로를 좁힘','b',482,[74,430,50,108,430,50]],
+   ['교차로에 들어가는 차가 줄어드는 점은 셋이 같다','g',767,[110,500,50,135,500,50]]]},
+  k6o:{h:600,d:8.8,st:[[0,'분기점보다 앞에서'],[3.8,'스스로 빠짐']],lb:[['라바콘으로 분기점보다 앞에서 줄을 세움','y',647,[0,500,50,38,500,50]],
+   ['분기점','',137,[0,580,254,88,580,254]],
+   ['앞이 밀리는 것을 보고 우회할 차가 스스로 빠짐','g',742,[40,500,50,88,500,50]]]},
+  k6x:{h:600,d:9,st:[[0,'분기점보다 뒤에서'],[4.2,'빠질 길이 없음']],lb:[['마지막 분기점보다 뒤에서 막음','y',503,[2,460,50,42,460,50]],
+   ['분기점','',137,[2,387,331,90,387,331]],
+   ['이미 분기점을 지난 차는 아무도 빠져나가지 못함','r',767,[44,500,50,90,500,50]]]},
+  k7x:{h:520,d:8,st:[[0,'한 곳에 몰림'],[4,'멈춤']],lb:[['한 지점에서만 끊어 정체가 몰림','y',512,[2,470,46,40,470,46]],
+   ['멈춘 차는 한 대도 보내지 못한다','r',521,[42,490,46,80,490,46]]]},
+  k7o:{h:520,d:8,st:[[0,'여러 곳에서 조금씩'],[4,'계속 움직임']],lb:[['상류 여러 지점에서 조금씩 끊음','y',512,[2,470,46,40,470,46]],
+   ['느리게라도 계속 움직인다','g',426,[42,460,46,80,460,46]]]},
+  k8:{h:600,d:8,st:[[0,'네 방향이 몰림'],[4,'안이 막히면 전 방향 마비']],lb:[['4방향 동시 압력','r',280,[2,470,50,40,470,50]],
+   ['교차로 안이 막히면 즉시 전 방향 마비','r',598,[42,500,50,80,500,50]],
+   ['반포대로(남북)','',263,[4,164,221,80,164,221]],
+   ['사평대로(동서)','',263,[4,164,565,80,164,565]],
+   ['병원·고속터미널 유입','',365,[4,628,182,80,628,182]]]},
+  k9:{h:520,d:16,st:[[0,'차가 몰림'],[3.6,'상류부터 적색'],[12,'사이가 비워짐']],lb:[['일반 차량이 몰려 사이 구간이 가득 참','r',598,[2,480,46,36,480,46]],
+   ['상류 신호를 먼저 적색으로 바꿔 더 들여보내지 않음','y',810,[38,500,46,118,500,46]],
+   ['경찰서 앞(상류)','',273,[4,415,304,160,415,304]],
+   ['공소청 앞(하류)','',273,[4,638,168,160,638,168]],
+   ['사이가 비워진 뒤 하류가 적색으로 바뀜','g',622,[120,500,46,160,500,46]]]},
+  k10:{h:520,d:14,st:[[0,'주차장 진입 대기'],[4,'먼 앞쪽 차로 축소'],[9.4,'줄이 풀림']],lb:[['주차장에 들어가려는 줄이 차로를 막음','r',613,[2,480,46,40,480,46]],
+   ['라바콘으로 먼 앞쪽에서 차로를 줄임','y',579,[42,480,46,92,480,46]],
+   ['들어오는 차가 줄어 대기 줄이 풀림','g',555,[96,470,46,140,470,46]],
+   ['주차장 진입로','',248,[4,746,174,140,746,174]]]},
+  fA:{h:540,d:17,st:[[0,'꼬리물기'],[5.6,'사선 라바콘'],[11,'꼬리끊기']],lb:[['지상으로 온 직진차가 꼬리를 물고 들어옴','r',656,[2,480,52,56,480,52]],
+   ['정지선 5m 이상 앞부터 사선으로 1개 차로를 미리 막음','y',864,[58,500,52,110,500,52]],
+   ['5m 이상','y',169,[92,285,421,110,285,421]],
+   ['생긴 공간에서 안전하게 꼬리끊기','g',536,[112,420,52,170,420,52]]]},
+  fB:{h:540,d:16,st:[[0,'좌회전이 몰림'],[5,'양쪽 라바콘'],[10,'서행 유도']],lb:[['삼호가든 쪽 좌회전이 한꺼번에 몰림','r',579,[2,460,52,50,460,52]],
+   ['좌회전 2개 차로 양쪽을 살짝 좁게 막음','y',620,[52,480,52,100,480,52]],
+   ['속도가 줄어 조금씩 나누어 들어감','g',546,[102,440,52,160,440,52]]]},
+  fC:{h:560,d:17,st:[[0,'서로 엉킴'],[5.6,'사선 라바콘'],[11,'앞 사거리로 빠짐']],lb:[['우회전 차와 백화점 가는 직진 차가 서로 엉킴','r',708,[2,500,52,56,500,52]],
+   ['라바콘을 사선으로 놓아 우회전 자리를 확보','y',690,[58,500,52,110,500,52]],
+   ['우회전 차가 앞 사거리로 빠져나감','g',546,[112,460,52,170,460,52]]]},
+  fD:{h:560,d:18,st:[[0,'차량 폭증'],[4.4,'꽉 찬 사거리'],[9.2,'좌회전 2개 차로 차단'],[14,'빈 사거리']],lb:[['반포대교에서 온 차가 몰림','b',435,[2,420,52,44,420,52]],
+   ['빠져나갈 길이 막혀 사거리 안에 갇힘','r',589,[46,500,52,92,500,52]],
+   ['차량 폭증 때, 고가 밑 좌회전 2개 차로를 막음','g',717,[94,500,52,140,500,52]],
+   ['들어오는 양이 줄어 옆 방향이 지나감','g',589,[142,500,52,180,500,52]]]}};
  function t3vPos(p,t){ var n=p.length, i; if(p[0]>t||t>p[n-3]) return null; for(i=3;i<n;i+=3) if(p[i]>=t){ var u=(t-p[i-3])/((p[i]-p[i-3])||1); return [p[i-2]+(p[i+1]-p[i-2])*u, p[i-1]+(p[i+2]-p[i-1])*u]; } return [p[n-2],p[n-1]]; }
  function t3v(k,skip){ var V=T3V[k], f=V.f||36, hh=Math.round(f*1.44);
   return '<div class="t3 t3v'+(V.st?'':' lo')+(V.f?' dn':'')+'" data-t3v="'+k+'" style="aspect-ratio:1000/'+V.h+';background-image:url(dm/tv-'+k+'-p-v1.webp)"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" onerror="t3vOff(this.parentNode)"></video>'
@@ -24184,29 +24202,34 @@ window.tbClassCopy=function(btn){
      '<div class="dg-flow"><i class="ng" style="--i:0"><span aria-hidden="true">✕</span>무리한 추격</i><b aria-hidden="true">→</b><i style="--i:1"><span aria-hidden="true">📹</span>채증·인상착의·방향·번호</i><b aria-hidden="true">→</b><i style="--i:2"><span aria-hidden="true">📡</span>수배·공조</i></div><em>본인·시민 안전이 검거보다 앞선다</em>'),b.firstChild); }); }
  }
  /* v25.15 — 교차로 관리 그림(형님 2026-11-24 「교차로 … 이미지 모션으로 충분히 설명」). 그림 속 글·숫자는 그 칸 글에 있는 것만(need) · 새 형제 요소만 */
- function scBox(full){ return t3(full?'sm2x':'sm2o'); }
+ /* v26.68 — 교차로 화면: 편도 4차로 간선 영상(형님 2026-12-25 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 영상 아래 세 줄 = 지금 · 어디에 왜 · 그 뒤 */
+ function sc3(L){ return '<div class="sc-3l">'+L.map(function(x){ return '<p><b>'+x[0]+'</b><span>'+x[1]+'</span></p>'; }).join('')+'</div>'; }
+ function scF(k,L,h,c){ return '<div class="sc-f'+(c?' '+c:'')+'">'+(h?'<b class="sc-h">'+h+'</b>':'')+t3(k)+sc3(L)+'</div>'; }
+ function scTri(){ return '<svg class="sc-tri" viewBox="0 0 692 330" role="img" aria-label="라바콘 놓는 모양을 위에서 본 그림. 사선, 정지선 앞 가로 3개, 우회전 차로 쪽 선 안쪽 3개, 경찰관 왼쪽 차선 위 1개가 아주 긴 직각삼각형을 이룬다"><rect width="692" height="330" rx="10" fill="#5c6066"/><path d="M0 78.0H599.8M0 196.8H599.8M0 315.6H599.8" stroke="#fff" stroke-width="4"/><path d="M599.8 0V315.6" stroke="#fff" stroke-width="10"/><path d="M633.8 12h60M633.8 54h60M633.8 96h60M633.8 138h60M633.8 180h60M633.8 222h60M633.8 264h60M633.8 306h60" stroke="#e3e5e8" stroke-width="22"/><path d="M42.5 196.8L431.3 81.6H566.1V196.8Z" fill="#2f7d50"/><path d="M304.3 144.6h70m0 -13l28 13l-28 13z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M304.3 247.2h66v24" fill="none" stroke="#fff" stroke-width="9"/><path d="M354.3 269.2h32l-16 24z" fill="#fff"/><g fill="#ee622c" stroke="#fff" stroke-width="3"><circle cx="42.5" cy="184.2" r="9"/><circle cx="85.7" cy="172.8" r="9"/><circle cx="128.9" cy="161.4" r="9"/><circle cx="172.1" cy="150.0" r="9"/><circle cx="215.3" cy="138.6" r="9"/><circle cx="258.5" cy="127.2" r="9"/><circle cx="301.7" cy="115.8" r="9"/><circle cx="344.9" cy="104.4" r="9"/><circle cx="388.1" cy="93.0" r="9"/><circle cx="431.3" cy="81.6" r="9"/><circle cx="498.7" cy="81.6" r="9"/><circle cx="566.1" cy="174.5" r="9"/><circle cx="566.1" cy="137.4" r="9"/><circle cx="566.1" cy="100.3" r="9"/><circle cx="173.4" cy="183.8" r="9"/><circle cx="304.3" cy="183.8" r="9"/><circle cx="435.2" cy="183.8" r="9"/></g><circle cx="485.7" cy="128.4" r="10" fill="#20409a" stroke="#fff" stroke-width="3"/><g fill="#fff" font-size="21" font-weight="700"><text x="94.4" y="44">사선</text><text x="527.7" y="44" text-anchor="end">경찰관 왼쪽 차선 위 1개</text><text x="485.7" y="159.4" text-anchor="middle" font-size="18">경찰관</text><text x="16" y="233.2">우회전 차로 쪽 3개</text><text x="16" y="283.2">우회전 차로는 열어 둠</text><text x="585.8" y="233.2" text-anchor="end">정지선 앞 3개</text></g></svg>'; }
+ function scP(T){ return '<div class="sc-p">'+T.map(function(x){ return '<i><span style="background-image:url(dm/st-'+x[0]+'-v1.webp)"></span><strong>'+x[1]+'</strong>'+(x[2]?'<small>'+x[2]+'</small>':'')+'</i>'; }).join('')+'</div>'; }
  var SC=[
   {k:'① 막지 말고 줄여라',n:['진입로 폭 자체를 라바콘으로 좁히면','라바콘이 끊고, 사람은 본다','감독'],c:'sc-1',al:'진입로 폭을 라바콘으로 좁혀 유입을 줄인다 — 라바콘이 끊고, 사람은 본다',
-   h:''+t3('sm1')+'<em>라바콘이 끊고, 사람은 본다</em>'},
+   h:scF('k1',[['지금','우회전 차로를 뺀 4개 차로가 한꺼번에 밀고 들어와 교차로 안에 꼬리가 남는다.'],['어디에 · 왜','정지선 5m 이상 앞부터 라바콘을 사선으로 놓고 정지선 앞에 가로로 3개를 놓아, 바깥 직진차로 1개를 아주 긴 직각삼각형 모양으로 막는다. 슬쩍 넘어가려는 차들이 있어서 중간에도 놓는다. 우회전 전용차로는 열어 둔다. 진입로 폭이 좁아지면 도로가 스스로 유입률을 제한한다.'],['그 뒤','좌회전과 직진은 3개 차로로만 들어가고, 우회전 차는 제 차로로 그대로 빠져나간다. 라바콘 앞에 생긴 빈 공간에서 더 안전하게 꼬리를 끊고, 경찰관은 차단이 아니라 감독을 한다.']])+'<div class="sc-f"><b class="sc-h">라바콘 놓는 모양 · 위에서 본 그림</b>'+scTri()+'</div><em>라바콘이 끊고, 사람은 본다</em>'},
   {k:'② 교차로 통행공간을 확보하라',n:['모든 방향이 동시에 죽는다','한 칸이라도 비워두면 순환이 산다','교차로 안 배치 절대 금지'],c:'sc-2',al:'교차로 중앙이 점령되면 모든 방향이 동시에 죽는다 · 한 칸이라도 비워두면 순환이 산다',
-   h:'<div class="dg-two sc-2r"><div class="ng"><b>✕ 모든 방향이 동시에 죽는다</b>'+scBox(1)+'</div><div><b>○ 한 칸이라도 비워두면 순환이 산다</b>'+scBox(0)+'</div></div><em>교차로 안 배치 절대 금지</em>'},
+   h:scF('k2x',[['지금','서로 가겠다고 밀고 들어가 교차로 중앙이 꼬리무는 차에 점령당했다.'],['왜','빠져나갈 쪽이 막힌 차가 안에 남아 옆 방향의 길까지 막는다.'],['그 뒤','녹색이 켜져도 지나갈 자리가 없어 모든 방향이 함께 멈춘다.']],'✕ 모든 방향이 동시에 죽는다','ng')
+    +scF('k2o',[['지금','교차로 안이 비어 있고, 방향마다 정지선 앞에서 기다린다.'],['어디에 · 왜','유입을 줄이는 라바콘은 정지선 전방과 진입부에만 놓는다. 교차로 안은 지나가는 차를 위해 비워 둔다.'],['그 뒤','한 방향이 다 빠지면 다음 방향이 바로 지나간다. 순환이 산다.']],'○ 한 칸이라도 비워두면 순환이 산다','ok')+'<em>교차로 안 배치 절대 금지</em>'},
   {k:'③ 소화량만큼만',n:['들여보낸 만큼만 빠진다','유입과 유출이 균형','과다설치 금지'],c:'sc-3',al:'들여보낸 만큼만 빠진다 — 유입과 유출이 균형',
-   h:'<div class="sc-bal"><span><small>유입</small><i class="in"></i></span><b aria-hidden="true">=</b><span><small>유출</small><i class="out"></i></span></div><em>들여보낸 만큼만 빠진다 · 유입과 유출이 균형</em>'},
+   h:scF('k3',[['지금','빠져나갈 쪽이 밀려 있다. 이대로 더 들여보내면 교차로 안에 차가 쌓인다.'],['어디에 · 왜','진입부에 라바콘을 놓아 조인다. 개수와 간격은 앞이 받아 줄 수 있는 만큼에 맞춘다.'],['그 뒤','앞이 빠지기 시작하면 라바콘을 걷어 푼다. 빠지는 속도를 보며 조이고 풀기를 되풀이하고, 지나치게 많이 놓지 않는다.']])+'<em>들여보낸 만큼만 빠진다 · 유입과 유출이 균형</em>'},
   {k:'④ 사람보다 시설',n:['라바콘은 지치지 않고, 항의받지 않고, 24시간 선다','수신호','결과는 같되 지속가능'],c:'sc-4',al:'수신호와 라바콘 — 결과는 같되 라바콘은 지치지 않고, 항의받지 않고, 24시간 선다',
-   h:'<div class="dg-two"><div class="ng"><b>✋ 수신호</b><span class="sc-tired" aria-hidden="true">😓</span></div><div><b>🔶 라바콘은 지치지 않고, 항의받지 않고, 24시간 선다</b></div></div><em>결과는 같되 지속가능</em>'},
+   h:scF('k4',[['수신호','경찰관이 정지선 앞에 서서 손으로 세운다. 사람은 지치고, 차 앞에 서야 한다.'],['라바콘','바깥 직진차로에 라바콘을 긴 직각삼각형으로 놓으면 사람 없이도 들어가는 양이 줄어든다. 지치지 않고, 항의받지 않는다.'],['그 뒤','밤에도 라바콘은 그대로 서 있다. 경찰관은 순회하며 감독하고, 남는 인력은 상류 우회 유도로 보낸다.']])+'<em>라바콘은 지치지 않고, 항의받지 않고, 24시간 선다 · 결과는 같되 지속가능</em>'},
   {k:'⑤ 끊는 것과 막는 것은 같다',n:['신호','수신호','라바콘','통행량 감축이라는 결과는 동일','차이는 오직 비용(인력·위험·시간)'],c:'sc-5',al:'신호 · 수신호 · 라바콘 — 통행량 감축이라는 결과는 동일 · 차이는 오직 비용(인력·위험·시간)',
-   h:'<div class="dg-flow">'+[['🚦','신호'],['✋','수신호'],['🔶','라바콘']].map(function(x,i){ return '<i style="--i:'+i+'"><span aria-hidden="true">'+x[0]+'</span>'+x[1]+'</i>'; }).join('')+'<b aria-hidden="true">→</b><i style="--i:3">통행량 감축이라는 결과는 동일</i></div><em>차이는 오직 비용(인력·위험·시간)</em>'}];
+   h:scF('k5',[['신호 · 수신호','신호는 녹색을 짧게 주어서, 수신호는 손으로 세워서 끊는다.'],['라바콘','차로를 좁혀서 끊는다. 방법은 달라도 통행량 감축이라는 결과는 동일하다.'],['무엇을 쓰나','인력에 여유가 있으면 수신호, 인력이 부족하거나 오래 버텨야 하면 라바콘이다.']])+'<em>통행량 감축이라는 결과는 동일 · 차이는 오직 비용(인력·위험·시간)</em>'}];
  function scArt(){ var pg=document.getElementById('page-sop_seongmo'); if(!pg) return;
   SC.forEach(function(x){ var tt=[].filter.call(pg.querySelectorAll('.excuse-card>.card-title'),function(t){ return (t.textContent||'').indexOf(x.k)===0; })[0], host=tt?tt.parentNode:null;
-   if(!host||host.querySelector(':scope>.'+x.c)||!stHas(host,x.n)) return; var el=document.createElement('div'); el.className=x.c+' sf-g'; el.setAttribute('role','img'); el.setAttribute('aria-label',x.al); el.innerHTML=x.h; host.insertBefore(el,tt.nextSibling); });
+   if(!host||host.querySelector(':scope>.'+x.c)||!stHas(host,x.n)) return; var el=document.createElement('div'); el.className=x.c+' sf-g'; el.setAttribute('role','group'); el.setAttribute('aria-label',x.al); el.innerHTML=x.h; host.insertBefore(el,tt.nextSibling); });
   var pk=[].filter.call(pg.querySelectorAll('.info-box'),function(b){ var f=b.querySelector('b'); return !!f&&(f.textContent||'').indexOf('📖 피크타임')===0; })[0];
   if(pk&&!pg.querySelector('.sc-pk')&&stHas(pk,['07~10시','17~20시','15:30~'])){ var W=[[7,10,'07~10시'],[15.5,17,'15:30~'],[17,20,'17~20시']], now=new Date(), nh=now.getHours()+now.getMinutes()/60;
    var e=document.createElement('div'); e.className='sc-pk sf-g'; e.setAttribute('role','img'); e.setAttribute('aria-label','피크타임 — 07~10시 · 15:30~ · 17~20시');
    e.innerHTML='<div class="sc-pk-b">'+W.map(function(w,i){ return '<i class="w'+i+'" style="left:'+(w[0]/24*100).toFixed(2)+'%;width:'+((w[1]-w[0])/24*100).toFixed(2)+'%"></i>'; }).join('')+'<b class="sc-now" style="left:'+(nh/24*100).toFixed(2)+'%"></b></div><div class="sc-pk-t"><span style="left:0">0</span><span style="left:25%">6</span><span style="left:50%">12</span><span style="left:75%">18</span><span style="left:100%">24</span></div>'
     +'<div class="sc-pk-l">'+W.map(function(w,i){ return '<span class="w'+i+'">'+w[2]+'</span>'; }).join('')+'<span class="nw">▼ 지금</span></div>'; pk.parentNode.insertBefore(e,pk.nextSibling); }
-  [].forEach.call(pg.querySelectorAll('details>summary'),function(sm){ var b=sm.parentNode.querySelector(':scope>div'); if((sm.textContent||'').indexOf('⚙️ 실행 3단')<0||!b||b.querySelector('.sx-hero')) return;
-   if(!stHas(b,['① 사전(신호)','라바콘 유입조절','③ 통행공간 확보'])) return; var h=document.createElement('div'); h.className='sx-hero sx-in'; h.setAttribute('data-k','sc3'); h.setAttribute('role','img'); h.setAttribute('aria-label','실행 3단 — 사전(신호), 라바콘 유입조절, 통행공간 확보');
-   h.innerHTML=sxStepsHtml(['사전(신호)','라바콘 유입조절','통행공간 확보'],['🚦','🔶','⬜'],false); b.insertBefore(h,b.firstChild); });
+  [].forEach.call(pg.querySelectorAll('details>summary'),function(sm){ var b=sm.parentNode.querySelector(':scope>div'); if((sm.textContent||'').indexOf('⚙️ 실행 3단')<0||!b||b.querySelector('.sc-st')) return;
+   if(!stHas(b,['① 사전(신호)','라바콘 유입조절','③ 통행공간 확보'])) return; var h=document.createElement('div'); h.className='sc-st sf-g'; h.setAttribute('role','img'); h.setAttribute('aria-label','실행 3단 — 사전(신호), 라바콘 유입조절, 통행공간 확보');
+   h.innerHTML=scP([['sig','1 사전(신호)','신호주기를 피크타임에 맞춰 단축'],['cone','2 라바콘 유입조절','빠지는 만큼만 들여보냄'],['box','3 통행공간 확보','교차로 안을 비움']]); b.insertBefore(h,b.firstChild); });
  }
  /* v25.16 — 사용법 그림(형님 2026-11-24 「서식 메모 입력과 활용 · 보고서 작성 시 활용 방법도 이미지 모션으로」). 단계 이름은 화면에 실제로 있는 단추·칸 글 그대로 — 없으면 그 단계는 안 그린다 */
  function huFind(pg,lab){ var L=String(lab).replace(/\s+/g,''); return [].filter.call(pg.querySelectorAll('button, label, summary, .card-title, b'),function(e){ return e.offsetParent!==undefined&&String(e.textContent||'').replace(/\s+/g,'').indexOf(L)===0; })[0]||null; }
@@ -24290,33 +24313,34 @@ window.tbClassCopy=function(btn){
   if(pg){
    var t0=[].filter.call(pg.querySelectorAll('.excuse-card>.card-title'),function(t){ return (t.textContent||'').indexOf('🟠 라바콘의 활용')===0; })[0];
    if(t0&&stHas(t0.parentNode,['정지선에 서서 일일이 꼬리를 끊는 것은','막는 대신 진입을 줄여','라바콘은 지치지 않는 무인 게이트다'])) s2Put(t0.parentNode,t0.nextSibling,'s2-pre','정지선에 서서 일일이 꼬리를 끊는 것 대신 막는 대신 진입을 줄여 — 라바콘은 지치지 않는 무인 게이트다',
-    '<div class="dg-two sc-2r"><div class="ng"><b>✕ 정지선에 서서 일일이 꼬리를 끊는 것</b><span class="sc-tired" aria-hidden="true">👮😓</span></div><div><b>○ 막는 대신 진입을 줄여</b><span class="s2-gate" aria-hidden="true">🔶🔶🔶</span></div></div><em>라바콘은 지치지 않는 무인 게이트다</em>');
+    scP([['hand','✕ 정지선에 서서 일일이 꼬리를 끊는 것','인력·위험·지속성 모두에서 비효율'],['gate','○ 막는 대신 진입을 줄여','도로가 소화량만큼만 받아들인다']])+'<em>라바콘은 지치지 않는 무인 게이트다</em>');
    var th=s2Det(pg,'📚 이론'), tb=th?th.querySelector(':scope>div'):null;
    if(tb&&stHas(tb,['미터링/게이팅','상류에서 끊어 하류를 보호','교차로 박스 보호','교차로 내부를 빈 채로','수요 > 용량','정체를 옮길 뿐','노동 절감 통제','시설(라바콘)이 인력을 대체'])) s2Put(tb,tb.firstChild,'s2-th','교통공학 원리 넷 — 미터링/게이팅, 교차로 박스 보호, 수요 > 용량, 노동 절감 통제',
-    s2Tiles([['🚥','미터링/게이팅','상류에서 끊어 하류를 보호'],['⬜','교차로 박스 보호','교차로 내부를 빈 채로'],['⚖️','수요 > 용량','정체를 옮길 뿐'],['🔶','노동 절감 통제','시설(라바콘)이 인력을 대체']]));
+    scP([['up','미터링/게이팅','상류에서 끊어 하류를 보호'],['box','교차로 박스 보호','교차로 내부를 빈 채로'],['jam','수요 &gt; 용량','정체를 옮길 뿐'],['gate','노동 절감 통제','시설(라바콘)이 인력을 대체']]));
    var ov=s2Box(pg,'📍 지점 개요');
    if(ov&&stHas(ov,['반포대로(남북)','사평대로(동서)','병원·고속터미널 유입','4방향 동시 압력'])) s2Put(ov.parentNode,ov.nextSibling,'s2-ov','반포대로(남북) × 사평대로(동서) — 병원·고속터미널 유입으로 4방향 동시 압력',
-    ''+t3('sm4')+'<em>4방향 동시 압력</em>');
+    scF('k8',[['지금','반포대로(남북)와 사평대로(동서)에 병원·고속터미널 유입까지 겹쳐 네 방향이 한꺼번에 밀린다.'],['왜 위험한가','교차로 안이 막히면 즉시 전 방향이 마비된다.'],['그래서','통행공간을 비워 두는 것이 1순위이고, 들여보내는 양은 빠지는 양까지만이다.']])+'<em>4방향 동시 압력</em>');
    var sp=s2Box(pg,'🟠 라바콘 활용 (지점 특화)');
    if(sp&&stHas(sp,['길이 조절 = 통행량 조절','차로폭 좁히기 = 유입 조절','우선 제한 2방향','피크타임 10~15분 주기 재배치'])) s2Put(sp.parentNode,sp.nextSibling,'s2-sp','지점 특화 — 길이 조절 = 통행량 조절, 차로폭 좁히기 = 유입 조절, 우선 제한 2방향, 피크타임 10~15분 주기 재배치',
-    s2Tiles([['📏','길이 조절 = 통행량 조절',''],['↔️','차로폭 좁히기 = 유입 조절',''],['2️⃣','우선 제한 2방향',''],['🔄','피크타임 10~15분 주기 재배치','']]));
+    scP([['more','길이 조절 = 통행량 조절'],['cone','차로폭 좁히기 = 유입 조절'],['four','우선 제한 2방향'],['open','피크타임 10~15분 주기 재배치']])
+    +scF('fB',[['지금','반포대교 쪽에서 온 차가 터미널고가를 내려와 삼호가든 쪽 좌회전으로 몰린다.'],['어디에 · 왜','좌회전 2개 차로 양쪽에 라바콘을 놓아 기존 차로보다 살짝 좁게 만든다. 막는 것이 아니라 서행하게 하는 것이다.'],['그 뒤','차가 천천히 들어와 유입량이 줄어든다. 흐름은 가늘어질 뿐 끊기지 않는다.']],'차로폭 좁히기 — 터미널고가에서 삼호가든 쪽으로'));
    var mw=s2Det(pg,'🗣️ 민원 대응 문구'), mb=mw?mw.querySelector(':scope>div'):null;
    if(mb&&!mb.querySelector('.sx-talk')&&stHas(mb,['모든 방향을 동시에 통행시킬 공간이 물리적으로 없습니다.','이곳에서 가능한 유일한 방법','전체가 마비되는 것을 막기 위한 조치'])){ var tk=document.createElement('div'); tk.className='sx-talk'; tk.setAttribute('role','img'); tk.setAttribute('aria-label','민원 — 모든 방향을 동시에 통행시킬 공간이 물리적으로 없습니다');
     tk.innerHTML='<div class="sx-tk a q"><i>상대</i><span>(민원)</span></div><div class="sx-tk b"><i>나</i><span>“모든 방향을 동시에 통행시킬 공간이 물리적으로 없습니다.”</span></div><div class="sx-tk-n">이곳에서 가능한 유일한 방법 · 전체가 마비되는 것을 막기 위한 조치</div>'; mb.insertBefore(tk,mb.firstChild); }
    var cl=s2Det(pg,'✅ 피크타임 체크리스트'), cb=cl?cl.querySelector(':scope>div'):null;
-   if(cb&&!cb.querySelector('.sx-hero')&&stHas(cb,['신호주기 단축 확인','정지선 전방 배치','2방향 우선 제한','유입 조절 시작','10~15분 주기'])){ var h=document.createElement('div'); h.className='sx-hero sx-in'; h.setAttribute('data-k','pkc'); h.setAttribute('role','img'); h.setAttribute('aria-label','피크타임 체크 다섯 — 신호주기 단축 확인, 정지선 전방 배치, 2방향 우선 제한, 유입 조절 시작, 10~15분 주기');
-    h.innerHTML=sxStepsHtml(['신호주기 단축 확인','정지선 전방 배치','2방향 우선 제한','유입 조절 시작','10~15분 주기'],['🚦','🔶','2️⃣','⬜','🔄'],false); cb.insertBefore(h,cb.firstChild); }
+   if(cb&&!cb.querySelector('.sc-st')&&stHas(cb,['신호주기 단축 확인','정지선 전방 배치','2방향 우선 제한','유입 조절 시작','10~15분 주기'])){ var h=document.createElement('div'); h.className='sc-st sf-g'; h.setAttribute('role','img'); h.setAttribute('aria-label','피크타임 체크 다섯 — 신호주기 단축 확인, 정지선 전방 배치, 2방향 우선 제한, 유입 조절 시작, 10~15분 주기');
+    h.innerHTML=scP([['sig','1 신호주기 단축 확인'],['cone','2 정지선 전방 배치'],['four','3 2방향 우선 제한'],['box','4 유입 조절 시작'],['open','5 10~15분 주기']]); cb.insertBefore(h,cb.firstChild); }
    var on=document.getElementById('seongmo_onto'), oi=on?on.querySelector(':scope>.info-box'):null;
    if(oi&&stHas(oi,['상류에서 먼저 끊는다','분기점보다 앞에서','우회 가능한 차량이 스스로 빠진다','마지막 분기점보다 뒤에서 막으면 아무도 빠져나가지 못한다'])) s2Put(on,oi.nextSibling,'s2-up','상류에서 먼저 끊는다 — 분기점보다 앞에서 시작시키면 우회 가능한 차량이 스스로 빠진다 · 마지막 분기점보다 뒤에서 막으면 아무도 빠져나가지 못한다',
-    '<div class="dg-two"><div><b>○ 분기점보다 앞에서 — 우회 가능한 차량이 스스로 빠진다</b>'+t3('sm5o')+'</div>'
-     +'<div class="ng"><b>✕ 마지막 분기점보다 뒤에서 막으면 아무도 빠져나가지 못한다</b>'+t3('sm5x')+'</div></div><em>상류에서 먼저 끊는다</em>');
+    scF('k6o',[['지금','앞쪽(하류)이 더 받아 줄 수 없다.'],['어디에 · 왜','우회로가 갈라지는 분기점보다 앞에 라바콘을 놓아 줄이 그 앞에서 시작하게 한다.'],['그 뒤','앞이 밀리는 것을 본 운전자 중 우회할 수 있는 차가 분기점에서 스스로 빠진다.']],'○ 분기점보다 앞에서 — 우회 가능한 차량이 스스로 빠진다','ok')
+     +scF('k6x',[['지금','마지막 분기점을 지난 곳에서 막았다.'],['왜','줄에 선 차는 이미 분기점을 지나 우회로로 갈 길이 없다.'],['그 뒤','아무도 빠져나가지 못하고, 줄은 분기점을 넘어 뒤로 계속 길어진다.']],'✕ 마지막 분기점보다 뒤에서 막으면 아무도 빠져나가지 못한다','ng')+'<em>상류에서 먼저 끊는다</em>');
    var cs=[].filter.call(pg.querySelectorAll('#seongmo_onto .info-box'),function(b){ var f=b.querySelector('b'); return !!f&&/^①/.test(f.textContent||''); })[0];
    if(cs&&!on.querySelector('.s2-cs')){ var bs=[].filter.call(cs.querySelectorAll(':scope>b'),function(e){ return /^[①-⑤]/.test(e.textContent||''); }), txt=cs.textContent||'';
     if(bs.length===5) s2Put(on,cs,'s2-cs','현장 판단 다섯 — '+bs.map(function(e){ return e.textContent; }).join(' / '),'<div class="s2-cs-r">'+bs.map(function(e,i){ var t=e.textContent.replace(/\s+/g,' ').trim(), m=t.split(' · '), seg=txt.slice(txt.indexOf(t)), nx=i<4?seg.indexOf(bs[i+1].textContent):-1, part=nx>0?seg.slice(0,nx):seg, ok=/많이 개선|정상화/.exec(part);
       return '<i style="--i:'+i+'"><b>'+stE(m[0])+'</b><span>⏰ '+stE(m.slice(1).join(' · '))+'</span>'+(ok?'<small>✅ '+ok[0]+'</small>':'')+'</i>'; }).join('')+'</div>'); }
    var ty=s2Box(pg,'원인 유형 4 → 대응 방향');
-   if(ty&&!on.querySelector('.s2-ty')){ var ls=(ty.innerText||ty.textContent||'').split(/\n/).map(function(x){ return x.trim(); }).filter(function(x){ return /^[①-④]/.test(x)&&x.indexOf(' → ')>0&&x.indexOf(' — ')>0; }), IC=['🚌','⏰','🛍️','🛣️'];
-    if(ls.length===4) s2Put(ty.parentNode,ty.nextSibling,'s2-ty','원인 유형 넷과 대응 방향','<div class="s2-ty-r">'+ls.map(function(x,i){ var a=x.split(' — '), b=a[1].split(' → '); return '<div style="--i:'+i+'"><b><span aria-hidden="true">'+IC[i]+'</span>'+stE(a[0].replace(/^[①-④]\s*/,''))+'</b><small>'+stE(b[0])+'</small><i aria-hidden="true">→</i><strong>'+stE(b.slice(1).join(' → '))+'</strong></div>'; }).join('')+'</div>'); }
+   if(ty&&!on.querySelector('.s2-ty')){ var ls=(ty.innerText||ty.textContent||'').split(/\n/).map(function(x){ return x.trim(); }).filter(function(x){ return /^[①-④]/.test(x)&&x.indexOf(' → ')>0&&x.indexOf(' — ')>0; }), IC=['bus','event','shop','road'];
+    if(ls.length===4) s2Put(ty.parentNode,ty.nextSibling,'s2-ty','원인 유형 넷과 대응 방향',scP(ls.map(function(x,i){ var a=x.split(' — '), b=a[1].split(' → '); return [IC[i],stE(a[0].replace(/^[①-④]\s*/,'')),stE(b[0])+' → <b>'+stE(b.slice(1).join(' → '))+'</b>']; }))); }
   }
   var sf=document.getElementById('page-sop_safety');
   if(sf){ var c0=[].filter.call(sf.querySelectorAll('.card'),function(c){ var t=c.querySelector(':scope>.card-title'); return !!t&&(t.textContent||'').indexOf('🦺 안전 근무 시뮬레이션')===0; })[0], gb=c0?c0.querySelector(':scope>.guide-box'):null;
@@ -24482,16 +24506,14 @@ window.tbClassCopy=function(btn){
  function eqArt(){ var pg=document.getElementById('page-sop_seongmo'); if(!pg) return;
   var b1=eqBox(pg,'구체적으로:');
   if(b1&&!pg.querySelector('.sc-eq')&&stHas(b1,['녹색을 짧게 주든(신호)','손으로 세우든(수신호)','차로를 좁히든(라바콘)','교차로에 들어가는 차가 줄어든다','꼬리끊기가 곧 통행량 조절','누가 얼마나 오래 버티느냐','라바콘은 24시간 선다'])){
-   var R=[['🚦','신호','g-s'],['✋','수신호','g-h'],['🔶','라바콘','g-c']], car=function(){ return [0,1,2,3].map(function(k){ return '<i class="'+(k%2?'h':'p')+'" style="--k:'+k+';--hx:'+(k===3?33:43)+'%;left:'+[74,43,60,33][k]+'%" aria-hidden="true">🚗</i>'; }).join(''); };
    var e=document.createElement('div'); e.className='sc-eq sf-g'; e.setAttribute('role','img'); e.setAttribute('aria-label','꼬리끊기가 곧 통행량 조절 — 신호(녹색을 짧게) · 수신호(손으로 세우기) · 라바콘(차로를 좁히기) 모두 교차로에 들어가는 차가 줄어든다 · 다른 것은 누가 얼마나 오래 버티느냐');
-   e.innerHTML='<div class="sh-24-h">✂️ 꼬리끊기 = 통행량 조절</div>'+R.map(function(r,i){ return '<div class="eq-r" style="--i:'+i+'"><span><b aria-hidden="true">'+r[0]+'</b>'+r[1]+'</span><div class="eq-t"><em class="eq-g '+r[2]+'" aria-hidden="true"></em>'+car()+'<strong class="eq-x">교차로</strong></div></div>'; }).join('')+'<div class="dk-no eq-n">교차로에 들어가는 차가 줄어든다 — 셋은 같은 일</div><em>다른 것은 누가 얼마나 오래 버티느냐 · 라바콘은 24시간 선다</em>';
+   e.innerHTML='<div class="sh-24-h">✂️ 꼬리끊기 = 통행량 조절</div>'+scP([['sig','신호','녹색을 짧게'],['hand','수신호','손으로 세우기'],['cone','라바콘','차로를 좁히기']])+'<div class="dk-no eq-n">교차로에 들어가는 차가 줄어든다 — 셋은 같은 일</div><em>다른 것은 누가 얼마나 오래 버티느냐 · 라바콘은 24시간 선다</em>';
    b1.parentNode.insertBefore(e,b1.nextSibling); }
   var b2=eqBox(pg,'한 곳에 몰지 말고 나눠라');
   if(b2&&!pg.querySelector('.sc-sp')&&stHas(b2,['멈춘 차는 한 대도 보내지 못한다','느리게라도 계속 움직인다','속도 × 밀도','속도가 0이면 0대','멈추지 않게 하는 것'])){
-   var q=[0,1,2,3,4].map(function(k){ return '<i style="--k:'+k+';--x:'+(78-k*9)+'%;left:'+(78-k*9)+'%" aria-hidden="true">🚗</i>'; }).join(''), f=[0,1,2,3,4].map(function(k){ return '<i style="--k:'+k+';left:'+(4+k*19)+'%" aria-hidden="true">🚗</i>'; }).join('');
-   var e2=document.createElement('div'); e2.className='sc-sp sf-g'; e2.setAttribute('role','img'); e2.setAttribute('aria-label','한 곳에 몰면 멈춘다 — 멈춘 차는 한 대도 보내지 못한다 · 상류 여러 지점에 나눠 두면 느리게라도 계속 움직인다 · 교통량 = 속도 × 밀도 · 속도가 0이면 0대 · 목표는 멈추지 않게 하는 것');
-   e2.innerHTML='<div class="sp-p ng"><div class="sp-h"><b>✕ 한 곳에 몰면</b><small>속도 0 → 0대</small></div><div class="sp-t jam"><em class="sp-k" style="left:84%" aria-hidden="true"></em>'+q+'</div><div class="sp-c">멈춘 차는 한 대도 보내지 못한다</div></div>'
-    +'<div class="sp-p ok"><div class="sp-h"><b>○ 나눠 두면</b><small>느려도 계속</small></div><div class="sp-t run">'+[22,50,78].map(function(x){ return '<em class="sp-c3" style="left:'+x+'%" aria-hidden="true">🔶</em>'; }).join('')+f+'</div><div class="sp-c">느리게라도 계속 움직인다</div></div>'
+   var e2=document.createElement('div'); e2.className='sc-sp sf-g'; e2.setAttribute('role','group'); e2.setAttribute('aria-label','한 곳에 몰면 멈춘다 — 멈춘 차는 한 대도 보내지 못한다 · 상류 여러 지점에 나눠 두면 느리게라도 계속 움직인다 · 교통량 = 속도 × 밀도 · 속도가 0이면 0대 · 목표는 멈추지 않게 하는 것');
+   e2.innerHTML=scF('k7x',[['지금','한 지점에서만 끊어 정체가 그곳에 몰렸다.'],['왜','줄이 빽빽하게 쌓여 그 지점의 속도가 0이 된다.'],['그 뒤','속도가 0이면 지나가는 차도 0대다. 멈춘 차는 한 대도 보내지 못한다.']],'✕ 한 곳에 몰면 — 속도 0 → 0대','ng')
+    +scF('k7o',[['지금','같은 양의 차를 상류 여러 지점에서 조금씩 끊는다.'],['어디에 · 왜','지점마다 바깥 차로에 라바콘을 사선으로 짧게 놓아 줄을 나눈다. 한 곳에 몰리지 않게 하려는 것이다.'],['그 뒤','각 지점은 느리게라도 계속 움직인다. 느리게 움직이는 줄이 멈춰 선 줄보다 더 많이 보낸다.']],'○ 나눠 두면 — 느려도 계속','ok')
     +'<div class="sp-f"><span>교통량</span><b aria-hidden="true">=</b><span>속도</span><b aria-hidden="true">×</b><span>밀도</span></div><em>속도가 0이면 0대 — 목표는 멈추지 않게 하는 것</em>';
    b2.parentNode.insertBefore(e2,b2.nextSibling); }
  }
