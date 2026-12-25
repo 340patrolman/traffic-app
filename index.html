@@ -21437,7 +21437,7 @@ window.tbClassCopy=function(btn){
     ② 1일→오늘(go)은 몸은 감속 곡선으로 가는데 다리는 일정 박자라 빠를 때 미끄럼 · 느릴 때 헛걸음 ③ 다리가 무릎 없는 막대 하나라 가위처럼 벌어지고 신발이 같이 기울었다
     ④ 몸 들썩임이 걸음과 따로 놀았다 ⑤ 돌아설 때 한 프레임에 확 뒤집혔다.
     새 걸음: 몸이 실제로 간 거리로 걸음 위상을 돌린다(반걸음 8px) → 발이 바닥에 붙는다. 허벅지 · 무릎 · 발목을 따로 굽히고, 발을 내디딜 때 몸이 가장 낮고 다리가 곧을 때 가장 높다.
-    출발 · 멈춤은 매끈한 가감속(최소 저크), 돌아설 땐 몸이 얇아졌다 반대로(0.36초). 걷는 동안 경광봉을 들고 3초쯤마다 호루라기를 분다(소리 없음 — 앱에 효과음 규칙이 없어 소리는 내지 않는다).
+    출발 · 멈춤은 매끈한 가감속(최소 저크), 돌아설 땐 몸을 절반쯤 좁혔다가 휙 반대로(0.36초). 걷는 동안 경광봉을 들고 3초쯤마다 호루라기를 분다(소리 없음 — 앱에 효과음 규칙이 없어 소리는 내지 않는다).
     누르면: 멈춰 호루라기 · 경광봉 흔들기 뒤 예전처럼 다음 장면. 끌면: 들려서 다리를 버둥거리며 손가락을 따라 막대 위를 옮겨 다니고, 놓으면 떨어져 무릎 굽혀 착지한 뒤 제자리로 걸어간다.
     움직임 줄이기면 장치를 쓰지 않는다(멈춘 한 장). 그리는 동안만 돌고(초당 30번 남짓), 홈을 떠나거나 화면이 꺼지면 멈춘다. */
  var RG={w:null,E:null,raf:0,last:0,mode:'',x:0,px:0,v:0,dir:1,fs:1,ph:0,amp:0,lift:0,vy:0,t0:0,plan:null,drag:null,tap:0,back:'',wd:0,st:null,r1:0,r2:0};
@@ -21503,7 +21503,7 @@ window.tbClassCopy=function(btn){
   if(RG.mode==='drag'){ ik=0; var k=S(t*9); th1=12*k; th2=-12*k; kn1=26+14*S(t*9+1); kn2=26-14*S(t*9+1); ar1=-150+12*k; ar2=-150-12*k; bob=0; }
   else if(RG.mode==='fall'){ ik=0; th1=8; th2=-8; kn1=kn2=18; ar1=ar2=-120; }
   else if(RG.mode==='land'){ ik=0; var q=(now-RG.t0)/260, sq=Math.sin(Math.min(1,q)*Math.PI); squash=' scale('+(1+.1*sq).toFixed(3)+','+(1-.14*sq).toFixed(3)+')'; kn1=kn2=30*sq; th1=th2=-12*sq; }
-  else if(RG.mode==='turn'){ var q2=(now-RG.t0)/360; fs=RG.dir*Math.cos(Math.PI*Math.min(1,q2)); if(Math.abs(fs)<.18) fs=fs<0?-.18:.18; lift=1.6*Math.sin(Math.PI*Math.min(1,q2)); }
+  else if(RG.mode==='turn'){ var q2=(now-RG.t0)/360; fs=RG.dir*Math.cos(Math.PI*Math.min(1,q2)); if(Math.abs(fs)<.5) fs=(q2<.5?RG.dir:-RG.dir)*.5;   /* 종잇장처럼 얇아지지 않게 절반 너비에서 휙 돈다 */ lift=1.6*Math.sin(Math.PI*Math.min(1,q2)); }
   else if(RG.mode==='tap'){ var q3=(now-RG.t0)/1050; ar2=-128+18*S(t*16); tw=1; lift=q3<.18?5*S(q3/.18*Math.PI):0; }
   else if((RG.mode==='idle'||RG.mode==='pause')&&!RG.st){ bob=.35*S(t*2.2); }
   /* 걷는 동안 경광봉 · 3.2초마다 호루라기 0.7초 */
