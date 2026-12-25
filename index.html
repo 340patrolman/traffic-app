@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.57 · 2026.12.25)
+ T-Book 코드 계약서  ver.2  (v26.59 · 2026.12.25)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -42,11 +42,11 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.25 실측)
-   370.4만자 / 32,135줄 · script 122개 · style 32개(전부 head) · !important 1182개
+   375.6만자 / 32,191줄 · script 122개 · style 32개(전부 head) · !important 1191개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.57 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.59 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -157,7 +157,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.57 (2026 전국 공용판)</title>
+<title>T-Book v26.59 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -7665,7 +7665,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.57</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.59</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -12211,7 +12211,9 @@ AI는 아는 척을 잘한다.<br>
 
 
 
-</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.55 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.57</b> (2026.12.25) — <b>사계절 큰 장면</b>(형님 「겨울과 사계절 물론 온도와 날씨에 맞춘 감성도 잘 챙겨줘」): 12월이 지나도 그날 홈을 처음 열 때 한 번, 봄 그네 · 시냇가 · 원두막 · 단풍길 · 황금 들녘 · 군고구마 · 까치밥 가운데 그 계절 것이 나옵니다. 비 오는 처마는 지금 비가 올 때만, 눈사람은 지금 눈이 올 때만. 날씨를 켜 두면 지금 기온 한마디를 함께 적습니다. 설날 · 추석 · 크리스마스 · 새해 장면은 그대로 먼저이고, 끄기는 설정 「홈 그림」입니다. 옷차림 안내의 「목도리」는 「넥워머」로 바꿨습니다.</p>
+</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.55 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.59</b> (2026.12.25) — <b>홈 단추를 입체로</b>(형님 「홈화면에 있는 버튼들을 너의 관점으로 3d로 바꿔줘」): 장갑 낀 손으로도 누르고 싶은 두툼한 키캡에, 그 일을 바로 떠올리게 하는 3D 모형(달력 · 서류와 연필 · 말풍선 · 신호등 · 사고차 · 무전기 · 서류철 · 저울 · 달과 해 · 톱니)을 올렸습니다. 누르면 두께만큼 내려갑니다. 자리 · 크기 · 글 · 누르면 가는 곳은 그대로입니다. 어두운 화면 · 햇빛 모드에도 맞췄고, 아래 탭과 「자주」 · 「서류」 줄도 같은 모양입니다. 예전 평면 단추는 설정 「홈 화면」에서 「심플」을 고르면 그대로 나옵니다.</p>
+
+<p class="u-fs13" style="line-height:1.95"><b>v26.57</b> (2026.12.25) — <b>사계절 큰 장면</b>(형님 「겨울과 사계절 물론 온도와 날씨에 맞춘 감성도 잘 챙겨줘」): 12월이 지나도 그날 홈을 처음 열 때 한 번, 봄 그네 · 시냇가 · 원두막 · 단풍길 · 황금 들녘 · 군고구마 · 까치밥 가운데 그 계절 것이 나옵니다. 비 오는 처마는 지금 비가 올 때만, 눈사람은 지금 눈이 올 때만. 날씨를 켜 두면 지금 기온 한마디를 함께 적습니다. 설날 · 추석 · 크리스마스 · 새해 장면은 그대로 먼저이고, 끄기는 설정 「홈 그림」입니다. 옷차림 안내의 「목도리」는 「넥워머」로 바꿨습니다.</p>
 <p class="u-fs13" style="line-height:1.95"><b>v26.56</b> (2026.12.25) — <b>1분 영상 「밤길 후방 안전조치」</b>: 「2차사고 방지 철칙」 맨 위. 도착부터 사람을 차 흐름 바깥으로 피하게 하기까지 아홉 장면을 차례로 보여 줍니다. 재생을 눌러야 받고(약 5.1MB) 소리는 없습니다. 아래 글과 카드는 그대로입니다.</p>
 <p class="u-fs13" style="line-height:1.95"><b>v26.55</b> (2026.12.24) — 형님 「하단부 기차가 지나가는 곳에 아이들과 크리스마스트리들이 전면에 보였다가 기차가 지나갈 때쯤 이동」 「옆에서 보면 앞면 동그라미는 타원으로 보여야」: 크리스마스 이틀만 카드 맨 아래에 글자 없는 눈밭 띠 40px를 두고 그 위에 아이 둘과 작은 트리 셋을 늘 앞에 세움(날씨·글자 길이·화면 폭과 상관없이), 기차도 그 띠의 철길로 달려 증기만 막대 앞으로 오르고, 기차가 지날 때 아이들은 양 끝으로 걸어 비켜서서 손을 흔들고 트리는 작아지며 물러났다가 지나가면 제자리로 · 증기기관차를 옆모습으로 — 연기실 앞판·화환·전조등 렌즈는 납작한 타원, 보일러는 옆에서 본 원통, 굴뚝은 연기실 위, 전조등 불빛은 앞으로(큰 장면도 같은 그림) · 시험 화면에서 찾은 것: 해·달 막대 맨 끝의 최저·최고 체감 꼬리표가 막대 밖으로 밀려 -14°가 4°로 잘려 보이던 것을 늘 막대 안에 두게, 크리스마스 카드의 달이 「시간외 h」 글자를 덮던 것을 빈 하늘로 옮김, 산타 썰매는 하늘 위쪽으로 높여 날짜 막대 위 경찰관과 덜 겹치게</p>
 <p class="u-fs13" style="line-height:1.95"><b>v26.54</b> (2026.12.24) — 형님 「막대기를 약간 눈 느낌, 그 밑 해와 달 일출 막대는 기온이 낮으면 얼음이 되고 영상이면 녹고, 형태는 유지」: 감성 홈 날짜 막대 위끝에 소복한 눈(12~2월 또는 영하) · 해·달 막대는 지금 기온대로 영하 서리(0° 아래)·고드름(-3° 이하)·긴 고드름(-10° 이하), 0~6° 미만은 녹아 맺힌 물방울이 천천히 흐름, 6° 이상은 평소 막대 · 날씨가 꺼졌거나 3시간 넘게 묵은 값이면 얼리지도 녹이지도 않음 · 양 끝 시각 글씨 밑그늘을 짙게 해 얼음 위에서도 대비 7:1 안팎 · 막대 크기·모양·글자 자리 그대로, 심플 모드는 그대로</p>
@@ -12231,7 +12233,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.57 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.59 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -12272,7 +12274,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.57</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.59</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -13256,7 +13258,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.57';
+const APP_VERSION='v26.59';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -17490,7 +17492,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.57 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.59 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
