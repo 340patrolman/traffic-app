@@ -1675,14 +1675,16 @@ body[data-theme='dark'] .hd-duty:has(.hc-on) .hd-df{background:linear-gradient(9
 .hd-duty[data-ice]:has(.tb-xmas) .hd-wxb:not(:has(>.ask)){background:rgba(255,255,255,.6)}
 body[data-theme='dark'] .hd-duty[data-ice]:has(.tb-xmas) .hd-wxb:not(:has(>.ask)){background:rgba(12,22,40,.68)}
 .hd-duty[data-ice]:has(.tb-xmas):has(.hc-on) .hd-df{background:linear-gradient(90deg,rgba(6,22,42,.7),rgba(6,22,42,.68))}
-.hc-on .hc-cop{position:absolute;left:var(--hcx);bottom:-3px;width:30px;height:42px;transform:translateX(-50%);z-index:3;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hc-on .hc-cop{position:absolute;left:var(--hcx);bottom:-3px;width:30px;height:42px;transform:translateX(-50%);z-index:3;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:none}   /* v26.63 끌어 옮기기 — 경찰관 위에서만 화면이 밀리지 않는다 */
+.hc-on .hc-wst{opacity:0}
+.hc-on[data-sc="sign"] .hc-wst{animation:hc-whi 1.8s steps(2) infinite}
 .hc-on .hc-cop svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 1px 0 rgba(15,23,42,.25))}
-.hc-on .hc-car{position:absolute;bottom:1px;left:105%;width:24px;height:11px;z-index:2;display:none;pointer-events:none}
+.hc-on .hc-car{position:absolute;bottom:1px;left:105%;width:30px;height:14px;z-index:2;display:none;pointer-events:none}
 .hc-on .hc-car svg{display:block;width:100%;height:100%}
 /* v26.49 — 형님 「걸어다니는 경찰관 순찰차도 타고 걷기도 하고 교통정리도 하게 · 움직임은 부드럽게」.
    drive = 순찰차가 1일에서 오늘 자리까지 미끄러지듯 달려와(천천히 출발 · 천천히 섬) 서고, 경찰관이 내려 선 뒤 차는 앞으로 빠진다.
    sign(교통정리) = 오른쪽에서 오던 차가 경찰관 수신호에 천천히 멈췄다가 다시 지나간다. 움직임 줄이기면 둘 다 안 나온다 */
-.hc-on .hc-pc{position:absolute;bottom:-1px;left:-40px;width:32px;height:14px;z-index:2;display:none;pointer-events:none;transform:translateX(-50%)}
+.hc-on .hc-pc{position:absolute;bottom:-1px;left:-40px;width:44px;height:19px;z-index:2;display:none;pointer-events:none;transform:translateX(-50%)}
 .hc-on .hc-pc svg{display:block;width:100%;height:100%;overflow:visible}
 .hc-on[data-sc="drive"] .hc-pc{display:block;animation:hc-drv 12.8s linear forwards}
 .hc-on[data-sc="drive"] .hc-pc .hc-wh{transform-box:fill-box;transform-origin:center;animation:hc-whs 12.8s linear forwards}
@@ -21246,26 +21248,16 @@ window.tbClassCopy=function(btn){
   var hr=kid?11:(cool?7.6:10.2), hy=kid?17:(cool?11.5:15.6), bt=kid?27.5:(cool?19.6:25.4), hip=kid?42.5:(cool?38:41), ft=53.2, c=20;
   var SK='#ffd9b8', NV='#1f2d5c', SH='#6b9be0', VS=st.rain?'#d4ff2e':'#c6f23a', PT='#26325f', HA=vet?'#c3c7cf':(kid?'#4a2c18':'#2b1d14');
   var o='', ln=(hip-bt), al=ln-1.5, sx1=c-3.6, sx2=c+2.4, sy=bt+2.6;
-  function leg(cls,x){ return '<g class="'+cls+'" style="transform-origin:'+(x+2)+'px '+hip+'px">'
-   +'<rect x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+(ft-hip-.6)+'" rx="1.6" fill="'+PT+'"/>'
-   +(st.rain?'<rect class="hc-wear" x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+(ft-hip-.6)+'" rx="1.6" fill="#d4ff2e"/>':'')
-   +'<ellipse cx="'+(x+3)+'" cy="'+(ft-.4)+'" rx="3.3" ry="1.7" fill="#111827"/></g>'; }
-  function arm(cls,x,front){ var pr='';
-   if(front){
-    pr+='<g class="hc-bat"><rect x="'+(x+.4)+'" y="'+(sy+al-1)+'" width="2.4" height="9.5" rx="1.1" fill="#ff7a1a"/>'
-      +'<rect x="'+(x+.4)+'" y="'+(sy+al+4.6)+'" width="2.4" height="4" rx="1.1" fill="#fff2b3" class="hc-glow"/></g>'
-      +'<g class="hc-pad"><rect x="'+(x+2.2)+'" y="'+(sy+al-3.4)+'" width="5" height="6.4" rx=".8" fill="#fff" stroke="#94a3b8" stroke-width=".5"/>'
-      +'<path d="M'+(x+3.2)+' '+(sy+al-1.8)+'h3M'+(x+3.2)+' '+(sy+al-.4)+'h3M'+(x+3.2)+' '+(sy+al+1)+'h2" stroke="#64748b" stroke-width=".5"/></g>'
-      +'<g class="hc-cup"><rect x="'+(x+1.6)+'" y="'+(sy+al-3)+'" width="4.4" height="5" rx="1" fill="#f8fafc" stroke="#cbd5e1" stroke-width=".5"/>'
-      +'<rect x="'+(x+1.6)+'" y="'+(sy+al-1.4)+'" width="4.4" height="1.6" fill="#b45309"/></g>';
-   }
-   return '<g class="'+cls+'" style="transform-origin:'+(x+1.7)+'px '+sy+'px">'
-    +'<rect x="'+x+'" y="'+(sy-1)+'" width="3.5" height="'+(al)+'" rx="1.7" fill="'+SH+'"/>'
-    +(st.rain?'<rect class="hc-wear" x="'+x+'" y="'+(sy-1)+'" width="3.5" height="'+(al)+'" rx="1.7" fill="#d4ff2e"/>':'')
-    +(st.hot?'<rect x="'+x+'" y="'+(sy+al*.45)+'" width="3.5" height="'+(al*.55)+'" rx="1.7" fill="'+SK+'"/>':'')
-    +(st.chill?'<g class="hc-wear"><rect x="'+(x-.3)+'" y="'+(sy-1.2)+'" width="4.1" height="'+(al*.86)+'" rx="2" fill="#22305e"/><path d="M'+(x-.2)+' '+(sy+al*.3)+'h3.9M'+(x-.2)+' '+(sy+al*.58)+'h3.9" stroke="#3b4d86" stroke-width=".6"/></g>':'')
-    +'<circle cx="'+(x+1.75)+'" cy="'+(sy+al-.6)+'" r="2.1" fill="'+SK+'"/>'
-    +(st.cold?'<circle class="hc-wear hc-w2" cx="'+(x+1.75)+'" cy="'+(sy+al-.6)+'" r="2.2" fill="#1f2937"/>':'')+pr+'</g>'; }
+  /* v26.63 — 형님 「걷는 모습이 이상해, 대충 만들었어」: 다리를 허벅지 · 정강이(무릎) · 신발(발목) 세 마디로. 걷기 장치(hcRig)가 걸은 거리만큼 마디를 굽혀 발이 미끄러지지 않는다. 다른 장면은 예전처럼 다리 전체가 돈다 */
+  function leg(cls,x){ var kn=hip+(ft-hip)*.5, cx=x+2.1, th=kn-hip+1.6, sh=ft-kn-.4;
+   return '<g class="'+cls+'" style="transform-origin:'+cx+'px '+hip+'px">'
+   +'<rect x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+th+'" rx="1.7" fill="'+PT+'"/>'
+   +(st.rain?'<rect class="hc-wear" x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+th+'" rx="1.7" fill="#d4ff2e"/>':'')
+   +'<g class="hc-sh" style="transform-origin:'+cx+'px '+kn+'px">'
+   +'<rect x="'+(x+.2)+'" y="'+(kn-.9)+'" width="3.8" height="'+sh+'" rx="1.6" fill="'+PT+'"/>'
+   +(st.rain?'<rect class="hc-wear" x="'+(x+.2)+'" y="'+(kn-.9)+'" width="3.8" height="'+sh+'" rx="1.6" fill="#d4ff2e"/>':'')
+   +'<g class="hc-ft" style="transform-origin:'+cx+'px '+(ft-1.2)+'px"><ellipse cx="'+(x+3)+'" cy="'+(ft-.4)+'" rx="3.3" ry="1.7" fill="#111827"/><ellipse cx="'+(x+3.6)+'" cy="'+(ft-1)+'" rx="1.4" ry=".45" fill="#475569" opacity=".8"/></g>'
+   +'</g></g>'; }
   /* 뒤 다리 · 뒤 팔 */
   o+=leg('hc-l1',c-4.6)+arm('hc-a1',sx1,0);
   /* 몸통 — 셔츠 · (패딩) · 형광 조끼 · 반사띠 · 허리띠 · (우의) · (넥워머). v26.45 — 패딩 · 우의 · 넥워머는 hc-wear 묶음이라 날씨 칸에서 「입는」 움직임이 붙는다 */
@@ -21311,6 +21303,7 @@ window.tbClassCopy=function(btn){
   if(st.rain) o+='<g class="hc-spl" style="transform-origin:'+c+'px '+ft+'px"><circle cx="'+(c-5)+'" cy="'+(ft-1.4)+'" r=".9" fill="#60a5fa"/><circle cx="'+(c+5)+'" cy="'+(ft-1.8)+'" r=".8" fill="#93c5fd"/><circle cx="'+(c-2)+'" cy="'+(ft-2.6)+'" r=".6" fill="#93c5fd"/></g>';
   o+='<g class="hc-spk" style="transform-origin:'+c+'px '+(hy-hr)+'px"><path d="M'+(c+hr*.9)+' '+(hy-hr*1.3)+'l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z" fill="#fbbf24"/><path d="M'+(c-hr*1.1)+' '+(hy-hr*1.05)+'l.5 1.1 1.1.5-1.1.5-.5 1.1-.5-1.1-1.1-.5 1.1-.5z" fill="#fde68a"/><circle cx="'+(c+hr*.1)+'" cy="'+(hy-hr*1.6)+'" r=".9" fill="#fff7cc"/></g>';
   /* 덤 — 호루라기 입김 · 추위 입김 · 땀 · 김 */
+  o+='<g class="hc-wst"><rect x="'+(c+hr*.62)+'" y="'+(ey+hr*.3)+'" width="3.6" height="1.9" rx=".9" fill="#cbd5e1" stroke="#64748b" stroke-width=".4"/><circle cx="'+(c+hr*.62+3.2)+'" cy="'+(ey+hr*.3+1.5)+'" r="1.25" fill="#e2e8f0" stroke="#64748b" stroke-width=".4"/><path d="M'+(c+hr*.62)+' '+(ey+hr*.3+1)+'q-2 1.2-3.4 3.4" stroke="#ef4444" stroke-width=".5" fill="none"/></g>';   /* v26.63 — 호루라기 */
   o+='<g class="hc-whi"><path d="M'+(c+hr+.6)+' '+(ey+1)+'l3.2-1.6M'+(c+hr+.9)+' '+(ey+2.4)+'h3.4M'+(c+hr+.6)+' '+(ey+3.8)+'l3.2 1.6" stroke="#f59e0b" stroke-width="1" stroke-linecap="round"/></g>';
   if(st.cold) o+='<g class="hc-brz"><circle cx="'+(c+hr+2)+'" cy="'+(ey+2.4)+'" r="1.6" fill="#fff" opacity=".85"/><circle cx="'+(c+hr+4.4)+'" cy="'+(ey+1.4)+'" r="1.2" fill="#fff" opacity=".7"/></g>';
   if(st.hot) o+='<path class="hc-swt" d="M'+(c-hr*.55)+' '+(hy-hr*.25)+'q-1.2 1.8 0 2.6q1.2-.8 0-2.6z" fill="#7dd3fc"/>';
@@ -21385,7 +21378,7 @@ window.tbClassCopy=function(btn){
   var key=[now.getFullYear(),now.getMonth(),now.getDate(),feel,st.gale?'g':'',st.night?'n':'',st.sc.join(','),who,look].join('|');
   return {open:'<div class="hd-calw hc-on" data-sc="'+(rm?st.sc[0]:'wait')+'" data-feel="'+feel+'" data-k="'+key+'" data-si="0" data-x="'+w+'" data-sea="'+st.sea+'" data-scs="'+st.sc.join(',')+'"'+(st.night?' data-night="1"':'')+(st.off?' data-off="1"':'')+(st.gale?' data-wx="wind"':(st.snow?' data-wx="snow"':(st.rain?' data-wx="rain"':'')))+' style="--hcx:'+x+'">',
    scene:hcSceneSvg(st)+'<b class="hc-trail"></b>'+(st.off?'':'<b class="hc-car">'+hcCarSvg()+'</b><b class="hc-pc">'+hcPcSvg()+'</b>'),
-   cop:'<span class="hc-cop" onclick="event.stopPropagation();hcNext(1)" title="'+HC_WHO[who]+' — 누르면 다음 장면 · 설정에서 바꿈">'+(tag?'<i class="hc-tag" aria-hidden="true">'+tag+'</i>':'')+'<b class="hc-fl"><b class="hc-ln">'+hcCopSvg(who,look,st)+'</b></b></span>'};
+   cop:'<span class="hc-cop" onclick="event.stopPropagation();hcTap()" title="'+HC_WHO[who]+' — 누르면 호루라기 · 끌면 옮기기 · 설정에서 바꿈">'+(tag?'<i class="hc-tag" aria-hidden="true">'+tag+'</i>':'')+'<b class="hc-fl"><b class="hc-ln">'+hcCopSvg(who,look,st)+'</b></b></span>'};
  };
  /* 장면 돌리기 — 7초마다. 홈 카드가 화면에 있고 창이 앞에 있을 때만 */
  /* v26.45 — 날씨 칸에서 옷 입기(dress) → 1일부터 걸어오기(go). 형님 말씀 — 「그 밑에칸 시간대의 온도에 맞게 옷을 입고 날씨 기온을 느끼고 윗칸으로 올라가면 재미는 있겠다」.
@@ -21402,6 +21395,7 @@ window.tbClassCopy=function(btn){
  function hcPhase(w,sc,from){
   try{ if(from) w.setAttribute('data-from',from); else w.removeAttribute('data-from');
    w.setAttribute('data-sc',sc); clearTimeout(window.__hcT); window.__hcT=setTimeout(hcTick,HC_DUR[sc]||14000); }catch(e){ __tbq(e,2715); }
+  try{ hcRigScene(w,sc,from); }catch(e){ __tbq(e,2743); }
  }
  function hcAfter(w,cur,tap){
   var L=String(w.getAttribute('data-scs')||'walk').split(','), si=+w.getAttribute('data-si')||0, dr=!!w.getAttribute('data-dress');
@@ -21420,6 +21414,85 @@ window.tbClassCopy=function(btn){
    if(cur!=='go'&&cur!=='drive'&&cur!=='dress'&&cur!=='visit'&&nx!=='go'&&nx!=='drive'&&nx!=='visit') hcHop(w);   /* 장면끼리 바뀔 때 폴짝 한 번 */
   }catch(e){ __tbq(e,2713); }
  }
+
+ /* ═══ v26.63 — 걷기 장치(hcRig). 형님 「걷는 모습이 이상해 · 대충 만들었어 · 보다 정교하고 세련되게 · 인터랙티브하게」 「호루라기도 불고 플래시봉도 들고」.
+    예전 걸음이 어색했던 까닭(코드로 짚음): ① 순찰(walk·night)은 12초에 ±6px 만 움직이는데 다리는 0.76초마다 휘둘러 제자리에서 미끄러졌다(문워크)
+    ② 1일→오늘(go)은 몸은 감속 곡선으로 가는데 다리는 일정 박자라 빠를 때 미끄럼 · 느릴 때 헛걸음 ③ 다리가 무릎 없는 막대 하나라 가위처럼 벌어지고 신발이 같이 기울었다
+    ④ 몸 들썩임이 걸음과 따로 놀았다 ⑤ 돌아설 때 한 프레임에 확 뒤집혔다.
+    새 걸음: 몸이 실제로 간 거리로 걸음 위상을 돌린다(보폭 7px) → 발이 바닥에 붙는다. 허벅지 · 무릎 · 발목을 따로 굽히고, 발을 내디딜 때 몸이 가장 낮고 다리가 곧을 때 가장 높다.
+    출발 · 멈춤은 매끈한 가감속(최소 저크), 돌아설 땐 몸이 얇아졌다 반대로(0.36초). 걷는 동안 경광봉을 들고 3초쯤마다 호루라기를 분다(소리 없음 — 앱에 효과음 규칙이 없어 소리는 내지 않는다).
+    누르면: 멈춰 호루라기 · 경광봉 흔들기 뒤 예전처럼 다음 장면. 끌면: 들려서 다리를 버둥거리며 손가락을 따라 막대 위를 옮겨 다니고, 놓으면 떨어져 무릎 굽혀 착지한 뒤 제자리로 걸어간다.
+    움직임 줄이기면 장치를 쓰지 않는다(멈춘 한 장). 그리는 동안만 돌고(초당 30번 남짓), 홈을 떠나거나 화면이 꺼지면 멈춘다. */
+ var RG={w:null,E:null,raf:0,last:0,mode:'',x:0,px:0,v:0,dir:1,fs:1,ph:0,amp:0,lift:0,vy:0,t0:0,plan:null,drag:null,tap:0,back:''};
+ function rgStill(){ try{ return window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){ return false; } }
+ function rgHcx(w){ var v=parseFloat(getComputedStyle(w).getPropertyValue('--hcx')); return isNaN(v)?17:v; }
+ function rgBarW(w){ var b=w.querySelector('.hd-cal'); return (b&&b.offsetWidth)||300; }
+ function rgEls(w){ var c=w.querySelector('.hc-cop'); if(!c) return null; var q=function(s){ return c.querySelector(s); };
+  return {c:c,fl:q('.hc-fl'),svg:q('svg'),l1:q('.hc-l1'),l2:q('.hc-l2'),s1:q('.hc-l1 .hc-sh'),s2:q('.hc-l2 .hc-sh'),f1:q('.hc-l1 .hc-ft'),f2:q('.hc-l2 .hc-ft'),a1:q('.hc-a1'),a2:q('.hc-a2'),bat:q('.hc-bat'),glow:q('.hc-glow'),whi:q('.hc-whi'),wst:q('.hc-wst'),tr:w.querySelector('.hc-trail')}; }
+ function rgAll(E){ return [E.c,E.svg,E.fl,E.l1,E.l2,E.s1,E.s2,E.f1,E.f2,E.a1,E.a2,E.bat,E.glow,E.whi,E.wst,E.tr]; }
+ function rgOn(w){ if(RG.w===w&&RG.E&&RG.E.c.isConnected) return true; rgOff(); var E=rgEls(w); if(!E||!E.l1||!E.s1) return false;
+  RG.w=w; RG.E=E; w.setAttribute('data-rig',''); rgAll(E).forEach(function(e){ if(e) e.style.animation='none'; });
+  var l=parseFloat(getComputedStyle(E.c).left); RG.x=RG.px=isNaN(l)?rgHcx(w):l; RG.v=0; RG.lift=0; RG.vy=0; RG.amp=0; return true; }
+ function rgOff(){ cancelAnimationFrame(RG.raf); RG.raf=0; var w=RG.w, E=RG.E; RG.mode=''; RG.plan=null; RG.drag=null; RG.w=null; RG.E=null; if(!w||!E) return;
+  w.removeAttribute('data-rig'); rgAll(E).forEach(function(e){ if(e){ e.style.animation=''; e.style.transform=''; e.style.opacity=''; } }); E.c.style.left=''; if(E.tr) E.tr.style.width=''; }
+ function rgGo(){ if(!RG.raf) RG.raf=requestAnimationFrame(rgFrame); }
+ var mj=function(u){ u=u<0?0:u>1?1:u; return u*u*u*(10-15*u+6*u*u); };   /* 최소 저크 — 출발 · 멈춤이 매끈 */
+ function rgMove(x1,v,then){ var d=Math.abs(x1-RG.x); RG.plan={x0:RG.x,x1:x1,t0:performance.now(),D:Math.max(.6,d/v)*1000,then:then}; }
+ /* 장면이 바뀔 때(hcPhase) — 걷는 장면만 장치가 맡고, 나머지는 예전 CSS 그대로 */
+ window.hcRigScene=function(w,sc,from){ if(rgStill()) return; if(RG.mode==='drag'||RG.mode==='fall'||RG.mode==='tap') return;
+  if(sc==='go'){ if(!rgOn(w)) return; RG.x=RG.px=17; RG.dir=1; RG.fs=1; RG.mode='go'; var x1=rgHcx(w), d=x1-17; RG.plan={x0:17,x1:x1,t0:performance.now(),D:Math.max(2.5,Math.min(9.5,d/22))*1000,then:'idle'}; rgGo(); return; }
+  if(sc==='walk'||sc==='night'){ if(!rgOn(w)) return; RG.mode='pace'; RG.pace={k:0,wait:0}; rgPaceNext(); rgGo(); return; }
+  if(RG.w) rgOff(); };
+ function rgPaceNext(){ var w=RG.w, c=rgHcx(w), W=rgBarW(w), R=Math.min(16,Math.max(8,W*.04)), side=RG.pace.k%2?-1:1, x1=Math.max(14,Math.min(W-14,c+side*R));
+  if((x1-RG.x)*RG.dir<0){ RG.mode='turn'; RG.t0=performance.now(); RG.back='pace'; return; } RG.mode='pace'; rgMove(x1,12,'pause'); RG.pace.k++; }
+ function rgFrame(ts){ RG.raf=0; var w=RG.w, E=RG.E; if(!w||!E||!E.c.isConnected){ RG.w=null; RG.E=null; return; } if(document.hidden||!w.offsetParent){ return; }
+  if(ts-RG.last<28){ rgGo(); return; } var dt=Math.min(.1,(ts-(RG.last||ts))/1000)||.033, now=performance.now(), t=now/1000; RG.last=ts;
+  var P=RG.plan, ox=RG.x, target='';
+  if(RG.mode==='drag'&&RG.drag){ var dx=RG.drag.tx-RG.x; RG.x+=dx*Math.min(1,dt*14); RG.lift+=(9-RG.lift)*Math.min(1,dt*12); }
+  else if(RG.mode==='fall'){ RG.vy+=520*dt; RG.lift-=RG.vy*dt; if(RG.lift<=0){ RG.lift=0; RG.vy=0; RG.mode='land'; RG.t0=now; } }
+  else if(RG.mode==='land'){ if(now-RG.t0>260){ var hx=rgHcx(w); if(RG.back==='pace'){ RG.pace={k:0}; rgPaceNext(); clearTimeout(window.__hcT); window.__hcT=setTimeout(hcTick,14000); } else if(Math.abs(hx-RG.x)>2){ RG.mode='home'; rgMove(hx,20,'done'); } else { rgDone(); return; } } }
+  else if(RG.mode==='turn'){ if(now-RG.t0>360){ RG.dir=-RG.dir; RG.fs=RG.dir; if(RG.back==='pace'){ RG.mode='pace'; rgPaceNext(); } else RG.mode='idle'; } }
+  else if(RG.mode==='pause'){ if(now-RG.t0>1500) rgPaceNext(); }
+  else if(RG.mode==='tap'){ if(now-RG.t0>1050){ rgOff(); try{ hcNext(1); }catch(e){ __tbq(e,2744); } return; } }   /* 호루라기 뒤 예전처럼 다음 장면 */
+  if(P&&(RG.mode==='go'||RG.mode==='pace'||RG.mode==='home')){ var u=(now-P.t0)/P.D; RG.x=P.x0+(P.x1-P.x0)*mj(u); if(Math.abs(P.x1-P.x0)>.5){ var nd=P.x1>P.x0?1:-1; if(nd!==RG.dir&&RG.mode!=='go'){ RG.dir=nd; } RG.fs=RG.dir; }
+   if(u>=1){ RG.plan=null; if(P.then==='pause'){ RG.mode='pause'; RG.t0=now; } else if(P.then==='done'){ rgDone(); return; } else RG.mode='idle'; } }
+  /* 걸음 위상 = 간 거리 ÷ 보폭 — 미끄럼 없음 */
+  var mv=RG.x-ox; RG.v=RG.v+(mv/dt-RG.v)*Math.min(1,dt*10); var sp=Math.abs(RG.v), walking=RG.mode!=='drag'&&RG.mode!=='fall'&&RG.lift<.5;
+  if(walking) RG.ph+=Math.abs(mv)/7*Math.PI; var ka=walking?Math.min(1,sp/14):0; RG.amp+=(ka-RG.amp)*Math.min(1,dt*8);
+  var A=RG.amp, ph=RG.ph, S=Math.sin, C=Math.cos, th1=-26*A*S(ph), th2=-26*A*S(ph+Math.PI), sw1=Math.max(0,C(ph)), sw2=Math.max(0,C(ph+Math.PI));
+  var kn1=52*A*Math.pow(sw1,1.5)+6*A, kn2=52*A*Math.pow(sw2,1.5)+6*A, bob=-1.5*A*(.5+.5*C(2*ph)), ar1=-24*A*S(ph+Math.PI), ar2=-24*A*S(ph), lean=Math.max(-5,Math.min(5,RG.v*.12))*(RG.mode==='go'||RG.mode==='pace'||RG.mode==='home'?1:0);
+  var lift=RG.lift, fs=RG.fs, squash='', tw=0;
+  if(RG.mode==='drag'){ var k=S(t*9); th1=12*k; th2=-12*k; kn1=26+14*S(t*9+1); kn2=26-14*S(t*9+1); ar1=-150+12*k; ar2=-150-12*k; bob=0; }
+  else if(RG.mode==='fall'){ th1=8; th2=-8; kn1=kn2=18; ar1=ar2=-120; }
+  else if(RG.mode==='land'){ var q=(now-RG.t0)/260, sq=Math.sin(Math.min(1,q)*Math.PI); squash=' scale('+(1+.1*sq).toFixed(3)+','+(1-.14*sq).toFixed(3)+')'; kn1=kn2=30*sq; th1=th2=-12*sq; }
+  else if(RG.mode==='turn'){ var q2=(now-RG.t0)/360; fs=RG.dir*Math.cos(Math.PI*Math.min(1,q2)); if(Math.abs(fs)<.18) fs=fs<0?-.18:.18; lift=1.6*Math.sin(Math.PI*Math.min(1,q2)); }
+  else if(RG.mode==='tap'){ var q3=(now-RG.t0)/1050; ar2=-128+18*S(t*16); tw=1; lift=q3<.18?5*S(q3/.18*Math.PI):0; }
+  else if(RG.mode==='idle'||RG.mode==='pause'){ bob=.35*S(t*2.2); }
+  /* 걷는 동안 경광봉 · 3.2초마다 호루라기 0.7초 */
+  var walkish=RG.mode==='go'||RG.mode==='pace'||RG.mode==='pause'||RG.mode==='home'||RG.mode==='turn'||RG.mode==='tap', blow=tw||(walkish&&((t%3.2)<.7));
+  var ft1=-(th1+kn1)*.9, ft2=-(th2+kn2)*.9;
+  E.c.style.left=RG.x.toFixed(2)+'px'; E.c.style.transform='translateX(-50%) translateY('+(-lift).toFixed(2)+'px) rotate('+(lean*fs).toFixed(2)+'deg)'+squash;
+  E.fl.style.transform='scaleX('+fs.toFixed(3)+')'; E.svg.style.transform='translateY('+bob.toFixed(2)+'px)';
+  E.l1.style.transform='rotate('+th1.toFixed(1)+'deg)'; E.l2.style.transform='rotate('+th2.toFixed(1)+'deg)'; E.s1.style.transform='rotate('+kn1.toFixed(1)+'deg)'; E.s2.style.transform='rotate('+kn2.toFixed(1)+'deg)';
+  if(E.f1) E.f1.style.transform='rotate('+ft1.toFixed(1)+'deg)'; if(E.f2) E.f2.style.transform='rotate('+ft2.toFixed(1)+'deg)';
+  if(E.a1) E.a1.style.transform='rotate('+ar1.toFixed(1)+'deg)'; if(E.a2) E.a2.style.transform='rotate('+ar2.toFixed(1)+'deg)';
+  if(E.bat){ E.bat.style.opacity=walkish||RG.mode==='idle'?'1':''; } if(E.glow) E.glow.style.opacity=(.55+.45*S(t*3)).toFixed(2);
+  if(E.whi) E.whi.style.opacity=blow&&(t*6%1)<.6?'1':'0'; if(E.wst) E.wst.style.opacity=blow?'1':'0';
+  if(E.tr&&RG.w.getAttribute('data-sc')==='go') E.tr.style.width=Math.max(0,RG.x-14).toFixed(1)+'px';
+  rgGo(); }
+ function rgDone(){ var w=RG.w; rgOff(); if(w&&w.isConnected){ try{ hcPhase(w,w.getAttribute('data-sc')||'walk',''); }catch(e){ __tbq(e,2745); } } }
+ /* 누르기 · 끌기 */
+ window.hcTap=function(){ try{ if(Date.now()-RG.tap<450) return; var w=document.querySelector('#hd_duty .hc-on'); if(!w||rgStill()){ hcNext(1); return; }
+   var sc=w.getAttribute('data-sc'); if(/^(wait|dress|drive|visit)$/.test(sc)){ hcNext(1); return; } var was=RG.w===w?RG.mode:''; if(!rgOn(w)){ hcNext(1); return; }
+   RG.back=(was==='pace'||was==='pause'||was==='turn')?'pace':(was?'idle':''); RG.plan=null; RG.mode='tap'; RG.t0=performance.now(); clearTimeout(window.__hcT); rgGo(); }catch(e){ __tbq(e,2746); hcNext(1); } };
+ function rgBind(w){ var c=w.querySelector('.hc-cop'); if(!c||c.__rg) return; c.__rg=1;
+  c.addEventListener('pointerdown',function(ev){ if(rgStill()||ev.button>0) return; RG.down={x:ev.clientX,y:ev.clientY,id:ev.pointerId}; },{passive:true});
+  c.addEventListener('pointermove',function(ev){ var D=RG.down; if(!D||D.id!==ev.pointerId) return; var cr=w.getBoundingClientRect(), k=(w.offsetWidth||1)/(cr.width||1), W=rgBarW(w);
+   if(RG.mode!=='drag'){ if(Math.abs(ev.clientX-D.x)+Math.abs(ev.clientY-D.y)<7) return; var sc=w.getAttribute('data-sc'); if(/^(wait|dress|drive|visit)$/.test(sc)) return; var was=RG.w===w?RG.mode:'';
+    if(!rgOn(w)) return; RG.back=(was==='pace'||was==='pause'||was==='turn'||sc==='walk'||sc==='night')?'pace':''; RG.plan=null; RG.mode='drag'; RG.drag={tx:RG.x}; clearTimeout(window.__hcT); try{ c.setPointerCapture(ev.pointerId); }catch(e){} rgGo(); }
+   RG.drag.tx=Math.max(10,Math.min(W-10,(ev.clientX-cr.left)*k)); var nd=RG.drag.tx>RG.x+1?1:RG.drag.tx<RG.x-1?-1:0; if(nd) { RG.dir=nd; RG.fs=nd; } ev.preventDefault(); });
+  var up=function(ev){ var D=RG.down; RG.down=null; if(!D||RG.mode!=='drag') return; RG.mode='fall'; RG.vy=0; RG.tap=Date.now(); try{ c.releasePointerCapture(ev.pointerId); }catch(e){} ev.preventDefault(); ev.stopPropagation(); };
+  c.addEventListener('pointerup',up); c.addEventListener('pointercancel',up); }
  window.hcNext=function(tap){
   try{
    var w=document.querySelector('#hd_duty .hc-on'); if(!w) return;
@@ -21433,7 +21506,7 @@ window.tbClassCopy=function(btn){
     ③ 처음이면 차례를 시작한다. 움직임 줄이기면 ③ 은 하지 않는다(멈춘 한 장) */
  window.hcFit=function(){
   try{
-   var w=document.querySelector('#hd_duty .hc-on'), bar=w&&w.querySelector('.hd-cal'); if(!bar) return;
+   var w=document.querySelector('#hd_duty .hc-on'), bar=w&&w.querySelector('.hd-cal'); if(!bar) return; try{ rgBind(w); }catch(e){ __tbq(e,2747); }
    var br=bar.getBoundingClientRect(), W=bar.offsetWidth;
    if(!br.width||!W){ clearTimeout(window.__hcF); window.__hcF=setTimeout(function(){ if(w.isConnected) hcFit(); },1500); return; }   /* 홈이 아직 안 보이면 보일 때 다시 잰다 */
    var k=W/br.width, half=21;
