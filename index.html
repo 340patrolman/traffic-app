@@ -21435,7 +21435,7 @@ window.tbClassCopy=function(btn){
     예전 걸음이 어색했던 까닭(코드로 짚음): ① 순찰(walk·night)은 12초에 ±6px 만 움직이는데 다리는 0.76초마다 휘둘러 제자리에서 미끄러졌다(문워크)
     ② 1일→오늘(go)은 몸은 감속 곡선으로 가는데 다리는 일정 박자라 빠를 때 미끄럼 · 느릴 때 헛걸음 ③ 다리가 무릎 없는 막대 하나라 가위처럼 벌어지고 신발이 같이 기울었다
     ④ 몸 들썩임이 걸음과 따로 놀았다 ⑤ 돌아설 때 한 프레임에 확 뒤집혔다.
-    새 걸음: 몸이 실제로 간 거리로 걸음 위상을 돌린다(보폭 7px) → 발이 바닥에 붙는다. 허벅지 · 무릎 · 발목을 따로 굽히고, 발을 내디딜 때 몸이 가장 낮고 다리가 곧을 때 가장 높다.
+    새 걸음: 몸이 실제로 간 거리로 걸음 위상을 돌린다(반걸음 8px) → 발이 바닥에 붙는다. 허벅지 · 무릎 · 발목을 따로 굽히고, 발을 내디딜 때 몸이 가장 낮고 다리가 곧을 때 가장 높다.
     출발 · 멈춤은 매끈한 가감속(최소 저크), 돌아설 땐 몸이 얇아졌다 반대로(0.36초). 걷는 동안 경광봉을 들고 3초쯤마다 호루라기를 분다(소리 없음 — 앱에 효과음 규칙이 없어 소리는 내지 않는다).
     누르면: 멈춰 호루라기 · 경광봉 흔들기 뒤 예전처럼 다음 장면. 끌면: 들려서 다리를 버둥거리며 손가락을 따라 막대 위를 옮겨 다니고, 놓으면 떨어져 무릎 굽혀 착지한 뒤 제자리로 걸어간다.
     움직임 줄이기면 장치를 쓰지 않는다(멈춘 한 장). 그리는 동안만 돌고(초당 30번 남짓), 홈을 떠나거나 화면이 꺼지면 멈춘다. */
@@ -21461,10 +21461,12 @@ window.tbClassCopy=function(btn){
   w.removeAttribute('data-rig'); rgAll(E).forEach(function(e){ if(e){ e.style.animation=''; e.style.transform=''; e.style.opacity=''; } }); E.c.style.left=''; if(E.tr) E.tr.style.width=''; }
  function rgGo(){ if(!RG.raf) RG.raf=requestAnimationFrame(rgFrame); }
  var mj=function(u){ u=u<0?0:u>1?1:u; return u*u*u*(10-15*u+6*u*u); };   /* 최소 저크 — 출발 · 멈춤이 매끈 */
+ /* 먼 길(1일 → 오늘)은 0.9초 동안 부드럽게 빨라졌다가 일정하게 걷고 0.9초 동안 늦춘다 — 최소 저크는 한가운데서 너무 빨라 종종걸음이 된다 */
+ var tz=function(u,r){ u=u<0?0:u>1?1:u; if(r<=0) return u; var P=Math.PI, f=function(x){ return x<r?(x/2-r/(2*P)*Math.sin(P*x/r)):(r/2+(x-r)); }; return (u<=1-r?f(u):(1-r)-f(1-u))/(1-r); };
  function rgMove(x1,v,then){ var d=Math.abs(x1-RG.x); RG.plan={x0:RG.x,x1:x1,t0:performance.now(),D:Math.max(.6,d/v)*1000,then:then}; }
  /* 장면이 바뀔 때(hcPhase) — 걷는 장면만 장치가 맡고, 나머지는 예전 CSS 그대로 */
  window.hcRigScene=function(w,sc,from){ if(rgStill()) return; if(RG.mode==='drag'||RG.mode==='fall'||RG.mode==='tap') return;
-  if(sc==='go'){ if(!rgOn(w)) return; RG.x=RG.px=17; RG.dir=1; RG.fs=1; RG.mode='go'; var x1=rgHcx(w), d=x1-17; RG.plan={x0:17,x1:x1,t0:performance.now(),D:Math.max(2.5,Math.min(9.5,d/22))*1000,then:'idle'}; rgGo(); return; }
+  if(sc==='go'){ if(!rgOn(w)) return; RG.x=RG.px=17; RG.dir=1; RG.fs=1; RG.mode='go'; var x1=rgHcx(w), d=x1-17; var D=Math.max(2.5,Math.min(9.5,d/22))*1000; RG.plan={x0:17,x1:x1,t0:performance.now(),D:D,r:Math.min(.25,900/D),then:'idle'}; rgGo(); return; }
   if(sc==='walk'||sc==='night'){ if(!rgOn(w)) return; RG.mode='pace'; RG.pace={k:0,wait:0}; rgPaceNext(); rgGo(); return; }
   if(RG.w) rgOff(); };
  function rgPaceNext(){ var w=RG.w, c=rgHcx(w), W=rgBarW(w), R=Math.min(16,Math.max(8,W*.04)), side=RG.pace.k%2?-1:1, x1=Math.max(14,Math.min(W-14,c+side*R));
@@ -21478,11 +21480,11 @@ window.tbClassCopy=function(btn){
   else if(RG.mode==='turn'){ if(now-RG.t0>360){ RG.dir=-RG.dir; RG.fs=RG.dir; if(RG.back==='pace'){ RG.mode='pace'; rgPaceNext(); } else RG.mode='idle'; } }
   else if(RG.mode==='pause'){ if(now-RG.t0>1500) rgPaceNext(); }
   else if(RG.mode==='tap'){ if(now-RG.t0>1050){ rgOff(); try{ hcNext(1); }catch(e){ __tbq(e,2744); } return; } }   /* 호루라기 뒤 예전처럼 다음 장면 */
-  if(P&&(RG.mode==='go'||RG.mode==='pace'||RG.mode==='home')){ var u=(now-P.t0)/P.D; RG.x=P.x0+(P.x1-P.x0)*mj(u); if(Math.abs(P.x1-P.x0)>.5){ var nd=P.x1>P.x0?1:-1; if(nd!==RG.dir&&RG.mode!=='go'){ RG.dir=nd; } RG.fs=RG.dir; }
+  if(P&&(RG.mode==='go'||RG.mode==='pace'||RG.mode==='home')){ var u=(now-P.t0)/P.D; RG.x=P.x0+(P.x1-P.x0)*(P.r?tz(u,P.r):mj(u)); if(Math.abs(P.x1-P.x0)>.5){ var nd=P.x1>P.x0?1:-1; if(nd!==RG.dir&&RG.mode!=='go'){ RG.dir=nd; } RG.fs=RG.dir; }
    if(u>=1){ RG.plan=null; rgSettle(now); if(P.then==='pause'){ RG.mode='pause'; RG.t0=now; } else if(P.then==='done'){ rgDone(); return; } else RG.mode='idle'; } }
-  /* 걸음 — 몸이 실제로 간 거리로 위상을 돌린다(반걸음 7px). 디딘 발은 그 자리에 박아 두고(몸이 간 만큼 뒤로) 든 발만 앞으로 옮긴다 → 미끄럼 0.
+  /* 걸음 — 몸이 실제로 간 거리로 위상을 돌린다(반걸음 8px). 디딘 발은 그 자리에 박아 두고(몸이 간 만큼 뒤로) 든 발만 앞으로 옮긴다 → 미끄럼 0.
      발목 자리를 먼저 정하고 허벅지 · 무릎 각도는 역운동학으로 푼다. 다리가 앞뒤로 벌어질 때 몸이 내려앉고 디딘 발 위를 지날 때 올라온다(따로 들썩이지 않음) */
-  var G=E.G, kk=G.k, ST=7, hh=ST/2/kk, LH=1.9, mv=RG.x-ox, S=Math.sin, C=Math.cos, PI=Math.PI;
+  var G=E.G, kk=G.k, ST=8, hh=ST/2/kk, LH=1.9, mv=RG.x-ox, S=Math.sin, C=Math.cos, PI=Math.PI;
   RG.v=RG.v+(mv/dt-RG.v)*Math.min(1,dt*10);
   var walking=(RG.mode==='go'||RG.mode==='pace'||RG.mode==='home')&&!!P&&RG.lift<.5;
   if(walking){ if(!RG.wd){ RG.ph=0; } RG.wd+=Math.abs(mv); RG.ph+=Math.abs(mv)/ST*PI; } else if(!RG.st){ RG.wd=0; }
