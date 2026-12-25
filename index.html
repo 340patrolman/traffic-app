@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.63 · 2026.12.25)
+ T-Book 코드 계약서  ver.2  (v26.65 · 2026.12.25)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -42,11 +42,11 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.25 실측)
-   374.4만자 / 32,292줄 · script 122개 · style 32개(전부 head) · !important 1192개
+   376.0만자 / 32,402줄 · script 122개 · style 32개(전부 head) · !important 1192개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.63 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.65 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -157,7 +157,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.63 (2026 전국 공용판)</title>
+<title>T-Book v26.65 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -1675,14 +1675,16 @@ body[data-theme='dark'] .hd-duty:has(.hc-on) .hd-df{background:linear-gradient(9
 .hd-duty[data-ice]:has(.tb-xmas) .hd-wxb:not(:has(>.ask)){background:rgba(255,255,255,.6)}
 body[data-theme='dark'] .hd-duty[data-ice]:has(.tb-xmas) .hd-wxb:not(:has(>.ask)){background:rgba(12,22,40,.68)}
 .hd-duty[data-ice]:has(.tb-xmas):has(.hc-on) .hd-df{background:linear-gradient(90deg,rgba(6,22,42,.7),rgba(6,22,42,.68))}
-.hc-on .hc-cop{position:absolute;left:var(--hcx);bottom:-3px;width:30px;height:42px;transform:translateX(-50%);z-index:3;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hc-on .hc-cop{position:absolute;left:var(--hcx);bottom:-3px;width:30px;height:42px;transform:translateX(-50%);z-index:3;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:none}   /* v26.64 끌어 옮기기 — 경찰관 위에서만 화면이 밀리지 않는다 */
+.hc-on .hc-wst{opacity:0}
+.hc-on[data-sc="sign"] .hc-wst{animation:hc-whi 1.8s steps(2) infinite}
 .hc-on .hc-cop svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 1px 0 rgba(15,23,42,.25))}
-.hc-on .hc-car{position:absolute;bottom:1px;left:105%;width:24px;height:11px;z-index:2;display:none;pointer-events:none}
+.hc-on .hc-car{position:absolute;bottom:1px;left:105%;width:30px;height:14px;z-index:2;display:none;pointer-events:none}
 .hc-on .hc-car svg{display:block;width:100%;height:100%}
 /* v26.49 — 형님 「걸어다니는 경찰관 순찰차도 타고 걷기도 하고 교통정리도 하게 · 움직임은 부드럽게」.
    drive = 순찰차가 1일에서 오늘 자리까지 미끄러지듯 달려와(천천히 출발 · 천천히 섬) 서고, 경찰관이 내려 선 뒤 차는 앞으로 빠진다.
    sign(교통정리) = 오른쪽에서 오던 차가 경찰관 수신호에 천천히 멈췄다가 다시 지나간다. 움직임 줄이기면 둘 다 안 나온다 */
-.hc-on .hc-pc{position:absolute;bottom:-1px;left:-40px;width:32px;height:14px;z-index:2;display:none;pointer-events:none;transform:translateX(-50%)}
+.hc-on .hc-pc{position:absolute;bottom:-1px;left:-40px;width:44px;height:19px;z-index:2;display:none;pointer-events:none;transform:translateX(-50%)}
 .hc-on .hc-pc svg{display:block;width:100%;height:100%;overflow:visible}
 .hc-on[data-sc="drive"] .hc-pc{display:block;animation:hc-drv 12.8s linear forwards}
 .hc-on[data-sc="drive"] .hc-pc .hc-wh{transform-box:fill-box;transform-origin:center;animation:hc-whs 12.8s linear forwards}
@@ -1738,6 +1740,7 @@ body[data-theme='dark'] .hd-duty[data-ice]:has(.tb-xmas) .hd-wxb:not(:has(>.ask)
 .hc-on[data-sc="visit"] .hc-cop{z-index:9;transform-origin:50% 100%;animation:hc-visit 15s ease-in-out forwards}
 .hc-on[data-sc="visit"] .hc-a2{animation:hc-vsal 15s ease-in-out forwards}
 .hc-on[data-sc="visit"] .hc-h{animation:hc-nod 9.6s ease-in-out 5.6s infinite}
+.hc-on .hc-cop::before{content:'';position:absolute;inset:-6px -8px -2px}   /* v26.64 — 누르고 끌 자리를 사방 몇 px 넓힘(보이지 않음). 막대 위 칩 · 날짜 글씨는 경찰관보다 위라 그대로 눌린다 */
 .hc-on .hc-cop::after{content:'';position:absolute;left:50%;bottom:-1px;width:20px;height:4px;margin-left:-10px;border-radius:50%;background:rgba(15,23,42,.3);opacity:0;pointer-events:none}
 .hc-on[data-sc="visit"] .hc-cop::after{animation:hc-vsh 15s ease-in-out forwards}
 @keyframes hc-visit{0%{left:var(--hcx);bottom:-3px;transform:translateX(-50%) scale(1,1)}
@@ -5174,14 +5177,18 @@ html body .t3 .t3-y rect{stroke:#a86400}
 html body .t3 .t3-y .sx-t{fill:#7d4a00}
 @media (min-width:700px){html body .t3 .t3l g{transform-box:fill-box;transform-origin:center;transform:scale(.74)}}
 html body[data-theme=dark] .t3 img{filter:brightness(.86)}
-/* v26.63 — 설명 영상(.t3v): 홈 단추와 같은 결 — 바탕은 옅은 회색, 색은 뜻이 있는 것에만. 이름표 칸은 검은 테 없이 흰 바탕 · 아래 대목 칸은 진행 막대를 겸한다 */
-html body .t3v{background-color:#d3d9de;cursor:pointer}
+/* v26.65 — 설명 영상(.t3v): 실제 도로 현장처럼 찍은 장면. 색 표시는 뜻이 있는 것에만. 이름표 칸은 검은 테 없이 흰 바탕 · 아래 대목 칸은 진행 막대를 겸한다 */
+html body .t3v{background-color:#6b6f70;cursor:pointer}
 html body .t3v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 html body .t3v .t3l{pointer-events:none}
 html body .t3v .t3l .t3v-l{opacity:0;transition:opacity .22s}
 html body .t3v .t3l .t3v-l.on{opacity:1}
 html body .t3v .t3l rect{stroke:#c3c9d1;stroke-width:1.5;fill-opacity:.96}
-html body .t3v.off .t3l,html body .t3v.off video{display:none}
+html body .t3v.off:not(.lo) .t3l,html body .t3v.off video{display:none}
+html body .t3v .t3l .t3-no rect{fill:#c8102e;stroke:#fff}
+html body .t3v .t3l .t3-ok rect{fill:#0f8a45;stroke:#fff}
+html body .t3v .t3l .t3-no text,html body .t3v .t3l .t3-ok text{fill:#fff}
+html body .t3v.lo.run .t3v-pp,html body .t3v.lo.off .t3v-pp{display:none}
 html body .t3v-pp{position:absolute;right:0;bottom:0;width:48px;height:48px;padding:0;border:0;background:none;display:flex;align-items:center;justify-content:center;cursor:pointer}
 html body [data-t3v='cc'] .t3v-pp{right:auto;left:0}
 html body .t3v-pp i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.88) center/14px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M4 2l8 5-8 5z' fill='%231f2937'/%3E%3C/svg%3E");box-shadow:0 1px 3px rgba(15,23,42,.25)}
@@ -5195,7 +5202,8 @@ html body .t3v-st button.cur>span{color:var(--text);font-weight:900}
 html body[data-theme=dark] .t3v video{filter:brightness(.9)}
 html body[data-theme=dark] .t3v-st button>i>b{background:#8fb0e6}
 html body[data-sun]:not([data-theme=dark]) .t3v-st button>i{background:#c3c9d1}
-@media (max-width:480px){html body .t3v .t3l g{transform-box:fill-box;transform-origin:center;transform:scale(1.2)}html body .t3v-pp i{width:26px;height:26px}}
+@media (max-width:480px){html body .t3v:not(.dn) .t3l g{transform-box:fill-box;transform-origin:center;transform:scale(1.2)}html body .t3v-pp i{width:26px;height:26px}}
+html body .tv-in{margin:8px 0 10px}
 html body .sx-svg .sx-t{font-size:10px;font-weight:800;letter-spacing:-.3px;fill:var(--text)}
 html body .sx-svg .sx-t.sx-dim{fill:var(--hd-surf);opacity:.95}
 html body .sx-svg .sx-t.sx-bad{fill:#c81e3a}
@@ -7720,7 +7728,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.63</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.65</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -12246,9 +12254,8 @@ AI는 아는 척을 잘한다.<br>
 
 
 
-</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.55 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.63</b> (2026.12.25) — <b>설명 그림을 짧은 영상으로 — 먼저 세 장면</b>(형님 「홈화면 좋아 나머지 이미지와 모션으로 내용 설명 해준 부분 영상과 이미지 모션으로 더 다듬어줘」): 2차사고 현장 배치(2차사고 방지 철칙 · 안전시뮬), 꼬리물기(법령DB ⑦), 접촉과 엄호(단속요령). 홈 단추처럼 바탕은 옅은 회색이고 색은 뜻이 있는 것에만 씁니다. 2차사고 배치는 <b>실제 거리 그대로</b> 카메라가 사고 지점에서 뒤로 150m를 물러나며 순찰차 방패 → 50·100·150m 라바콘 → 2개 차로 → 밤의 불꽃신호기 → 가드레일 밖 차례로 보여 줍니다(라바콘은 알아보기 쉽게 조금 키웠습니다). 꼬리물기는 위반과 바른 통행을 이어서 보여 줍니다. 그림을 누르면 멈추고, 아래 칸을 누르면 그 대목부터 나옵니다. <b>그림 속 글은 그대로</b>입니다. 화면에 보일 때만 받고(한 장면 1MB 아래 · 소리 없음), 통신이 끊긴 곳 · 움직임 줄이기 · 데이터 절약에서는 대목마다 한 칸씩 담은 멈춘 그림이 나옵니다.</p>
-
-<p class="u-fs13" style="line-height:1.95"><b>v26.62</b> (2026.12.25) — <b>홈 단추 테두리를 더 옅게</b>(형님 「테두리를 더 옅게하고 병합 공개」 「너무 짙어서」): 햇빛 모드에서 단추와 아래 탭을 두르던 짙은 검은 선을 가는 옅은 회색 선으로 바꾸고 아래쪽 옆면도 조금 옅게 했습니다. 글자 진하기 · 3D 모형 · 두께 · 자리 · 누르면 가는 곳은 그대로입니다.</p>
+</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.65</b> (2026.12.25) — <b>설명 그림을 실제 도로 현장처럼 · 없던 곳에는 새로</b>(형님 「설명 해준 부분 영상과 이미지 모션으로 더 다듬어줘」 「내용을 설명하는 이미지 모션 리얼리스틱하게 개선」 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 아스팔트 · 차 칠 · 유리 · 풀과 나무 · 햇빛까지 실제처럼 찍은 영상으로 바꿉니다. <b>2차사고 현장 배치는 실제 거리 그대로</b> 사고 지점에서 뒤로 150m를 물러나며 순찰차 방패 → 50·100·150m 라바콘 → 2개 차로 → 밤의 불꽃신호기 → 가드레일 밖 차례로 보여 줍니다(라바콘은 알아보기 쉽게 조금 키웠습니다). 그림을 누르면 멈추고, 아래 칸이 있는 영상은 칸을 누르면 그 대목부터 나옵니다. <b>그림 속 글은 옛 그림의 글 그대로</b>이고, 새 장면의 글은 그 칸 본문에 있는 것만 씁니다. 화면에 보일 때만 받고(소리 없음), 통신이 끊긴 곳 · 움직임 줄이기 · 데이터 절약에서는 멈춘 그림이 나옵니다.<br><b>음주측정거부 기준을 지금 지침으로 맞췄습니다</b>(형님 「측정거부 문구 수정」). 화면마다 「10분 간격 3회 · 30분」과 「5분 간격 3회 · 15분」이 섞여 있던 것을 <b>5분 간격 3회 이상 · 최초 요구로부터 15분 이상</b>으로 모았습니다(같은 앱의 단속 요령 · 2019 실무노트 · 2017. 4. 11. 시행 보도와 대조). 현장에서 보통 5분 간격으로 4번, 25분쯤 걸린다는 것은 <b>실무 예</b>로 따로 적었습니다. 대법원 판결 원문에 적힌 10분 · 30분은 그때 지침이라 <b>원문 그대로 두고</b> 설명에 지금 기준을 붙였습니다.<br><b>「현장대응멘트」 이름을 「현장대응」으로 줄였습니다</b>(형님 「현장대응으로만 하자」). 탭 · 단추 · 안내 · 읽어 주기 목록의 이름만 바뀌고 멘트와 기능은 그대로입니다. 예전 이름으로 쳐도 찾아집니다.</p>
+<p class="u-fs13" style="line-height:1.95"><b>v26.64</b> (2026.12.25) — <b>막대 위 경찰관 걸음을 새로 만들었습니다</b>(형님 「걷는 모습이 이상해 · 보다 정교하고 세련되게 · 인터랙티브하게」 「호루라기도 불고 플래쉬봉도 들고 · 순찰차 크기도 좀더 커져도」). 예전 걸음은 발이 바닥에서 미끄러졌습니다 — 순찰할 때 몸은 12초에 6px 남짓만 움직이는데 다리는 0.8초마다 휘둘렀고, 1일에서 오늘로 올 때는 몸 속도와 발 박자가 따로 놀았으며, 다리가 무릎 없는 막대 하나였습니다. 이제 허벅지 · 무릎 · 발목을 따로 굽히고 몸이 간 거리만큼만 발을 내디뎌, 디딘 발이 바닥에 붙어 있습니다(크롬에서 잰 미끄럼 초당 7.5~18.8px → 0.1~1.0px). 다리가 벌어질 때 몸이 살짝 내려앉고, 멈출 때는 뒷발을 끌어와 모으며, 돌아설 때는 휙 돕니다. 걷는 동안 경광봉을 들고 3초쯤마다 호루라기를 붑니다(그림만 · 소리 없음). 교통정리 장면에서도 호루라기를 뭅니다. 경찰관을 누르면 멈춰서 호루라기를 불며 경광봉을 흔든 뒤 다음 장면으로 가고, 끌면 들어 올려 막대 위 다른 자리로 옮길 수 있으며 놓으면 착지해 제자리로 걸어갑니다(누르는 자리를 둘레로 몇 px 넓힘). 순찰차를 1.4배로 키웠습니다(날짜 · 날씨 칸 · 시간외 글씨는 가리지 않음 — 360 · 390 · 860px 폭에서 확인). 캐릭터 고르기 · 날씨 옷 · 특별한 날 장면 · 심플 홈 · 움직임 줄이기(멈춘 한 장)는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.62</b> (2026.12.25) — <b>홈 단추 테두리를 더 옅게</b>(형님 「테두리를 더 옅게하고 병합 공개」 「너무 짙어서」): 햇빛 모드에서 단추와 아래 탭을 두르던 짙은 검은 선을 가는 옅은 회색 선으로 바꾸고 아래쪽 옆면도 조금 옅게 했습니다. 글자 진하기 · 3D 모형 · 두께 · 자리 · 누르면 가는 곳은 그대로입니다.</p>
 
 <p class="u-fs13" style="line-height:1.95"><b>v26.61</b> (2026.12.25) — <b>홈 단추 회색을 더 옅게</b>(형님 「더 옅게하고 병합 공개해줘」): 단추 몸통은 거의 흰색, 옆면은 옅은 회색으로 밝혔습니다. 3D 모형의 색 · 두께 · 자리 · 글 · 누르면 가는 곳은 그대로입니다.</p>
 
@@ -12277,7 +12284,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.63 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.65 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -12318,7 +12325,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.63</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.65</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -13302,7 +13309,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.63';
+const APP_VERSION='v26.65';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -17536,7 +17543,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.63 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.65 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
@@ -21270,10 +21277,16 @@ window.tbClassCopy=function(btn){
   var hr=kid?11:(cool?7.6:10.2), hy=kid?17:(cool?11.5:15.6), bt=kid?27.5:(cool?19.6:25.4), hip=kid?42.5:(cool?38:41), ft=53.2, c=20;
   var SK='#ffd9b8', NV='#1f2d5c', SH='#6b9be0', VS=st.rain?'#d4ff2e':'#c6f23a', PT='#26325f', HA=vet?'#c3c7cf':(kid?'#4a2c18':'#2b1d14');
   var o='', ln=(hip-bt), al=ln-1.5, sx1=c-3.6, sx2=c+2.4, sy=bt+2.6;
-  function leg(cls,x){ return '<g class="'+cls+'" style="transform-origin:'+(x+2)+'px '+hip+'px">'
-   +'<rect x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+(ft-hip-.6)+'" rx="1.6" fill="'+PT+'"/>'
-   +(st.rain?'<rect class="hc-wear" x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+(ft-hip-.6)+'" rx="1.6" fill="#d4ff2e"/>':'')
-   +'<ellipse cx="'+(x+3)+'" cy="'+(ft-.4)+'" rx="3.3" ry="1.7" fill="#111827"/></g>'; }
+  /* v26.64 — 형님 「걷는 모습이 이상해, 대충 만들었어」: 다리를 허벅지 · 정강이(무릎) · 신발(발목) 세 마디로. 걷기 장치(hcRig)가 걸은 거리만큼 마디를 굽혀 발이 미끄러지지 않는다. 다른 장면은 예전처럼 다리 전체가 돈다 */
+  function leg(cls,x){ var kn=hip+(ft-hip)*.5, cx=x+2.1, th=kn-hip+1.6, sh=ft-kn-.4;
+   return '<g class="'+cls+'" style="transform-origin:'+cx+'px '+hip+'px">'
+   +'<rect x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+th+'" rx="1.7" fill="'+PT+'"/>'
+   +(st.rain?'<rect class="hc-wear" x="'+x+'" y="'+(hip-1)+'" width="4.2" height="'+th+'" rx="1.7" fill="#d4ff2e"/>':'')
+   +'<g class="hc-sh" style="transform-origin:'+cx+'px '+kn+'px">'
+   +'<rect x="'+(x+.2)+'" y="'+(kn-.9)+'" width="3.8" height="'+sh+'" rx="1.6" fill="'+PT+'"/>'
+   +(st.rain?'<rect class="hc-wear" x="'+(x+.2)+'" y="'+(kn-.9)+'" width="3.8" height="'+sh+'" rx="1.6" fill="#d4ff2e"/>':'')
+   +'<g class="hc-ft" style="transform-origin:'+cx+'px '+(ft-1.2)+'px"><ellipse cx="'+(x+3)+'" cy="'+(ft-.4)+'" rx="3.3" ry="1.7" fill="#111827"/><ellipse cx="'+(x+3.6)+'" cy="'+(ft-1)+'" rx="1.4" ry=".45" fill="#475569" opacity=".8"/></g>'
+   +'</g></g>'; }
   function arm(cls,x,front){ var pr='';
    if(front){
     pr+='<g class="hc-bat"><rect x="'+(x+.4)+'" y="'+(sy+al-1)+'" width="2.4" height="9.5" rx="1.1" fill="#ff7a1a"/>'
@@ -21335,6 +21348,7 @@ window.tbClassCopy=function(btn){
   if(st.rain) o+='<g class="hc-spl" style="transform-origin:'+c+'px '+ft+'px"><circle cx="'+(c-5)+'" cy="'+(ft-1.4)+'" r=".9" fill="#60a5fa"/><circle cx="'+(c+5)+'" cy="'+(ft-1.8)+'" r=".8" fill="#93c5fd"/><circle cx="'+(c-2)+'" cy="'+(ft-2.6)+'" r=".6" fill="#93c5fd"/></g>';
   o+='<g class="hc-spk" style="transform-origin:'+c+'px '+(hy-hr)+'px"><path d="M'+(c+hr*.9)+' '+(hy-hr*1.3)+'l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z" fill="#fbbf24"/><path d="M'+(c-hr*1.1)+' '+(hy-hr*1.05)+'l.5 1.1 1.1.5-1.1.5-.5 1.1-.5-1.1-1.1-.5 1.1-.5z" fill="#fde68a"/><circle cx="'+(c+hr*.1)+'" cy="'+(hy-hr*1.6)+'" r=".9" fill="#fff7cc"/></g>';
   /* 덤 — 호루라기 입김 · 추위 입김 · 땀 · 김 */
+  o+='<g class="hc-wst"><rect x="'+(c+hr*.62)+'" y="'+(ey+hr*.3)+'" width="3.6" height="1.9" rx=".9" fill="#cbd5e1" stroke="#64748b" stroke-width=".4"/><circle cx="'+(c+hr*.62+3.2)+'" cy="'+(ey+hr*.3+1.5)+'" r="1.25" fill="#e2e8f0" stroke="#64748b" stroke-width=".4"/><path d="M'+(c+hr*.62)+' '+(ey+hr*.3+1)+'q-2 1.2-3.4 3.4" stroke="#ef4444" stroke-width=".5" fill="none"/></g>';   /* v26.64 — 호루라기 */
   o+='<g class="hc-whi"><path d="M'+(c+hr+.6)+' '+(ey+1)+'l3.2-1.6M'+(c+hr+.9)+' '+(ey+2.4)+'h3.4M'+(c+hr+.6)+' '+(ey+3.8)+'l3.2 1.6" stroke="#f59e0b" stroke-width="1" stroke-linecap="round"/></g>';
   if(st.cold) o+='<g class="hc-brz"><circle cx="'+(c+hr+2)+'" cy="'+(ey+2.4)+'" r="1.6" fill="#fff" opacity=".85"/><circle cx="'+(c+hr+4.4)+'" cy="'+(ey+1.4)+'" r="1.2" fill="#fff" opacity=".7"/></g>';
   if(st.hot) o+='<path class="hc-swt" d="M'+(c-hr*.55)+' '+(hy-hr*.25)+'q-1.2 1.8 0 2.6q1.2-.8 0-2.6z" fill="#7dd3fc"/>';
@@ -21409,7 +21423,7 @@ window.tbClassCopy=function(btn){
   var key=[now.getFullYear(),now.getMonth(),now.getDate(),feel,st.gale?'g':'',st.night?'n':'',st.sc.join(','),who,look].join('|');
   return {open:'<div class="hd-calw hc-on" data-sc="'+(rm?st.sc[0]:'wait')+'" data-feel="'+feel+'" data-k="'+key+'" data-si="0" data-x="'+w+'" data-sea="'+st.sea+'" data-scs="'+st.sc.join(',')+'"'+(st.night?' data-night="1"':'')+(st.off?' data-off="1"':'')+(st.gale?' data-wx="wind"':(st.snow?' data-wx="snow"':(st.rain?' data-wx="rain"':'')))+' style="--hcx:'+x+'">',
    scene:hcSceneSvg(st)+'<b class="hc-trail"></b>'+(st.off?'':'<b class="hc-car">'+hcCarSvg()+'</b><b class="hc-pc">'+hcPcSvg()+'</b>'),
-   cop:'<span class="hc-cop" onclick="event.stopPropagation();hcNext(1)" title="'+HC_WHO[who]+' — 누르면 다음 장면 · 설정에서 바꿈">'+(tag?'<i class="hc-tag" aria-hidden="true">'+tag+'</i>':'')+'<b class="hc-fl"><b class="hc-ln">'+hcCopSvg(who,look,st)+'</b></b></span>'};
+   cop:'<span class="hc-cop" onclick="event.stopPropagation();hcTap()" title="'+HC_WHO[who]+' — 누르면 호루라기 · 끌면 옮기기 · 설정에서 바꿈">'+(tag?'<i class="hc-tag" aria-hidden="true">'+tag+'</i>':'')+'<b class="hc-fl"><b class="hc-ln">'+hcCopSvg(who,look,st)+'</b></b></span>'};
  };
  /* 장면 돌리기 — 7초마다. 홈 카드가 화면에 있고 창이 앞에 있을 때만 */
  /* v26.45 — 날씨 칸에서 옷 입기(dress) → 1일부터 걸어오기(go). 형님 말씀 — 「그 밑에칸 시간대의 온도에 맞게 옷을 입고 날씨 기온을 느끼고 윗칸으로 올라가면 재미는 있겠다」.
@@ -21426,6 +21440,7 @@ window.tbClassCopy=function(btn){
  function hcPhase(w,sc,from){
   try{ if(from) w.setAttribute('data-from',from); else w.removeAttribute('data-from');
    w.setAttribute('data-sc',sc); clearTimeout(window.__hcT); window.__hcT=setTimeout(hcTick,HC_DUR[sc]||14000); }catch(e){ __tbq(e,2715); }
+  try{ hcRigScene(w,sc,from); }catch(e){ __tbq(e,2743); }
  }
  function hcAfter(w,cur,tap){
   var L=String(w.getAttribute('data-scs')||'walk').split(','), si=+w.getAttribute('data-si')||0, dr=!!w.getAttribute('data-dress');
@@ -21444,6 +21459,109 @@ window.tbClassCopy=function(btn){
    if(cur!=='go'&&cur!=='drive'&&cur!=='dress'&&cur!=='visit'&&nx!=='go'&&nx!=='drive'&&nx!=='visit') hcHop(w);   /* 장면끼리 바뀔 때 폴짝 한 번 */
   }catch(e){ __tbq(e,2713); }
  }
+
+ /* ═══ v26.64 — 걷기 장치(hcRig). 형님 「걷는 모습이 이상해 · 대충 만들었어 · 보다 정교하고 세련되게 · 인터랙티브하게」 「호루라기도 불고 플래시봉도 들고」.
+    예전 걸음이 어색했던 까닭(코드로 짚음): ① 순찰(walk·night)은 12초에 ±6px 만 움직이는데 다리는 0.76초마다 휘둘러 제자리에서 미끄러졌다(문워크)
+    ② 1일→오늘(go)은 몸은 감속 곡선으로 가는데 다리는 일정 박자라 빠를 때 미끄럼 · 느릴 때 헛걸음 ③ 다리가 무릎 없는 막대 하나라 가위처럼 벌어지고 신발이 같이 기울었다
+    ④ 몸 들썩임이 걸음과 따로 놀았다 ⑤ 돌아설 때 한 프레임에 확 뒤집혔다.
+    새 걸음: 몸이 실제로 간 거리로 걸음 위상을 돌린다(반걸음 8px) → 발이 바닥에 붙는다. 허벅지 · 무릎 · 발목을 따로 굽히고, 발을 내디딜 때 몸이 가장 낮고 다리가 곧을 때 가장 높다.
+    출발 · 멈춤은 매끈한 가감속(최소 저크), 돌아설 땐 몸을 절반쯤 좁혔다가 휙 반대로(0.36초). 걷는 동안 경광봉을 들고 3초쯤마다 호루라기를 분다(소리 없음 — 앱에 효과음 규칙이 없어 소리는 내지 않는다).
+    누르면: 멈춰 호루라기 · 경광봉 흔들기 뒤 예전처럼 다음 장면. 끌면: 들려서 다리를 버둥거리며 손가락을 따라 막대 위를 옮겨 다니고, 놓으면 떨어져 무릎 굽혀 착지한 뒤 제자리로 걸어간다.
+    움직임 줄이기면 장치를 쓰지 않는다(멈춘 한 장). 그리는 동안만 돌고(초당 30번 남짓), 홈을 떠나거나 화면이 꺼지면 멈춘다. */
+ var RG={w:null,E:null,raf:0,last:0,mode:'',x:0,px:0,v:0,dir:1,fs:1,ph:0,amp:0,lift:0,vy:0,t0:0,plan:null,drag:null,tap:0,back:'',wd:0,st:null,r1:0,r2:0};
+ function rgStill(){ try{ return window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){ return false; } }
+ function rgHcx(w){ var v=parseFloat(getComputedStyle(w).getPropertyValue('--hcx')); return isNaN(v)?17:v; }
+ function rgBarW(w){ var b=w.querySelector('.hd-cal'); return (b&&b.offsetWidth)||300; }
+ function rgEls(w){ var c=w.querySelector('.hc-cop'); if(!c) return null; var q=function(s){ return c.querySelector(s); };
+  return {c:c,fl:q('.hc-fl'),svg:q('svg'),l1:q('.hc-l1'),l2:q('.hc-l2'),s1:q('.hc-l1 .hc-sh'),s2:q('.hc-l2 .hc-sh'),f1:q('.hc-l1 .hc-ft'),f2:q('.hc-l2 .hc-ft'),a1:q('.hc-a1'),a2:q('.hc-a2'),bat:q('.hc-bat'),glow:q('.hc-glow'),whi:q('.hc-whi'),wst:q('.hc-wst'),tr:w.querySelector('.hc-trail'),G:rgGeo(c)}; }
+ /* 다리 치수 — 엉덩이 · 무릎 · 발목 회전점(그림에 적힌 transform-origin)에서 읽는다. 캐릭터마다 다리 길이가 달라도 맞는다 */
+ function rgGeo(c){ var o=function(s){ var e=c.querySelector(s), m=/transform-origin:\s*([\d.-]+)px\s+([\d.-]+)px/.exec((e&&e.getAttribute('style'))||''); return m?+m[2]:NaN; };
+  var hip=o('.hc-l1'), kn=o('.hc-l1 .hc-sh'), an=o('.hc-l1 .hc-ft'), sv=c.querySelector('svg'), k=sv?parseFloat(getComputedStyle(sv).width)/40:.75;
+  if(isNaN(hip)||isNaN(kn)||isNaN(an)){ hip=41; kn=47.1; an=52; } if(!(k>0)) k=.75; return {L1:kn-hip,L2:an-kn,R:an-hip,k:k}; }
+ /* 두 마디 다리 역운동학 — 발목을 (앞 rel, 아래 dy) 에 두려면 허벅지 · 무릎을 몇 도 굽히나. 무릎은 늘 앞으로 */
+ function rgIK(G,rel,dy){ var D=Math.sqrt(rel*rel+dy*dy), L1=G.L1, L2=G.L2; D=Math.max(Math.abs(L1-L2)+.01,Math.min(L1+L2-.002,D));
+  var b=Math.atan2(rel,dy), g=Math.acos(Math.max(-1,Math.min(1,(L1*L1+D*D-L2*L2)/(2*L1*D)))), t=b+g, kx=L1*Math.sin(t), ky=L1*Math.cos(t), d=Math.atan2(rel-kx,dy-ky), R=180/Math.PI;
+  return [-t*R,(t-d)*R]; }
+ function rgAll(E){ return [E.c,E.svg,E.fl,E.l1,E.l2,E.s1,E.s2,E.f1,E.f2,E.a1,E.a2,E.bat,E.glow,E.whi,E.wst,E.tr]; }
+ function rgOn(w){ if(RG.w===w&&RG.E&&RG.E.c.isConnected) return true; rgOff(); var E=rgEls(w); if(!E||!E.l1||!E.s1) return false;
+  RG.w=w; RG.E=E; w.setAttribute('data-rig',''); rgAll(E).forEach(function(e){ if(e) e.style.animation='none'; });
+  var l=parseFloat(getComputedStyle(E.c).left); RG.x=RG.px=isNaN(l)?rgHcx(w):l; RG.v=0; RG.lift=0; RG.vy=0; RG.amp=0; return true; }
+ function rgOff(){ cancelAnimationFrame(RG.raf); RG.raf=0; var w=RG.w, E=RG.E; RG.mode=''; RG.plan=null; RG.drag=null; RG.w=null; RG.E=null; if(!w||!E) return;
+  w.removeAttribute('data-rig'); rgAll(E).forEach(function(e){ if(e){ e.style.animation=''; e.style.transform=''; e.style.opacity=''; } }); E.c.style.left=''; if(E.tr) E.tr.style.width=''; }
+ function rgGo(){ if(!RG.raf) RG.raf=requestAnimationFrame(rgFrame); }
+ var mj=function(u){ u=u<0?0:u>1?1:u; return u*u*u*(10-15*u+6*u*u); };   /* 최소 저크 — 출발 · 멈춤이 매끈 */
+ /* 먼 길(1일 → 오늘)은 0.9초 동안 부드럽게 빨라졌다가 일정하게 걷고 0.9초 동안 늦춘다 — 최소 저크는 한가운데서 너무 빨라 종종걸음이 된다 */
+ var tz=function(u,r){ u=u<0?0:u>1?1:u; if(r<=0) return u; var P=Math.PI, f=function(x){ return x<r?(x/2-r/(2*P)*Math.sin(P*x/r)):(r/2+(x-r)); }; return (u<=1-r?f(u):(1-r)-f(1-u))/(1-r); };
+ function rgMove(x1,v,then){ var d=Math.abs(x1-RG.x); RG.plan={x0:RG.x,x1:x1,t0:performance.now(),D:Math.max(.6,d/v)*1000,then:then}; }
+ /* 장면이 바뀔 때(hcPhase) — 걷는 장면만 장치가 맡고, 나머지는 예전 CSS 그대로 */
+ window.hcRigScene=function(w,sc,from){ if(rgStill()) return; if(RG.mode==='drag'||RG.mode==='fall'||RG.mode==='tap') return;
+  if(sc==='go'){ if(!rgOn(w)) return; RG.x=RG.px=17; RG.dir=1; RG.fs=1; RG.mode='go'; var x1=rgHcx(w), d=x1-17; var D=Math.max(2.5,Math.min(9.5,d/22))*1000; RG.plan={x0:17,x1:x1,t0:performance.now(),D:D,r:Math.min(.25,900/D),then:'idle'}; rgGo(); return; }
+  if(sc==='walk'||sc==='night'){ if(!rgOn(w)) return; RG.mode='pace'; RG.pace={k:0,wait:0}; rgPaceNext(); rgGo(); return; }
+  if(RG.w) rgOff(); };
+ function rgPaceNext(){ var w=RG.w, c=rgHcx(w), W=rgBarW(w), R=Math.min(16,Math.max(8,W*.04)), side=RG.pace.k%2?-1:1, x1=Math.max(14,Math.min(W-14,c+side*R));
+  if((x1-RG.x)*RG.dir<0){ RG.mode='turn'; RG.t0=performance.now(); RG.back='pace'; return; } RG.mode='pace'; rgMove(x1,12,'pause'); RG.pace.k++; }
+ function rgFrame(ts){ RG.raf=0; var w=RG.w, E=RG.E; if(!w||!E||!E.c.isConnected){ RG.w=null; RG.E=null; return; } if(document.hidden||!w.offsetParent){ return; }
+  if(ts-RG.last<28){ rgGo(); return; } var dt=Math.min(.1,(ts-(RG.last||ts))/1000)||.033, now=performance.now(), t=now/1000; RG.last=ts;
+  var P=RG.plan, ox=RG.x, target='';
+  if(RG.mode==='drag'&&RG.drag){ var dx=RG.drag.tx-RG.x; RG.x+=dx*Math.min(1,dt*14); RG.lift+=(9-RG.lift)*Math.min(1,dt*12); }
+  else if(RG.mode==='fall'){ RG.vy+=520*dt; RG.lift-=RG.vy*dt; if(RG.lift<=0){ RG.lift=0; RG.vy=0; RG.mode='land'; RG.t0=now; } }
+  else if(RG.mode==='land'){ if(now-RG.t0>260){ var hx=rgHcx(w); if(RG.back==='pace'){ RG.pace={k:0}; rgPaceNext(); clearTimeout(window.__hcT); window.__hcT=setTimeout(hcTick,14000); } else if(Math.abs(hx-RG.x)>2){ RG.mode='home'; rgMove(hx,20,'done'); } else { rgDone(); return; } } }
+  else if(RG.mode==='turn'){ if(now-RG.t0>360){ RG.dir=-RG.dir; RG.fs=RG.dir; if(RG.back==='pace'){ RG.mode='pace'; rgPaceNext(); } else RG.mode='idle'; } }
+  else if(RG.mode==='pause'){ if(now-RG.t0>1500) rgPaceNext(); }
+  else if(RG.mode==='tap'){ if(now-RG.t0>1050){ rgOff(); try{ hcNext(1); }catch(e){ __tbq(e,2744); } return; } }   /* 호루라기 뒤 예전처럼 다음 장면 */
+  if(P&&(RG.mode==='go'||RG.mode==='pace'||RG.mode==='home')){ var u=(now-P.t0)/P.D; RG.x=P.x0+(P.x1-P.x0)*(P.r?tz(u,P.r):mj(u)); if(Math.abs(P.x1-P.x0)>.5){ var nd=P.x1>P.x0?1:-1; if(nd!==RG.dir&&RG.mode!=='go'){ RG.dir=nd; } RG.fs=RG.dir; }
+   if(u>=1){ RG.plan=null; rgSettle(now); if(P.then==='pause'){ RG.mode='pause'; RG.t0=now; } else if(P.then==='done'){ rgDone(); return; } else RG.mode='idle'; } }
+  /* 걸음 — 몸이 실제로 간 거리로 위상을 돌린다(반걸음 8px). 디딘 발은 그 자리에 박아 두고(몸이 간 만큼 뒤로) 든 발만 앞으로 옮긴다 → 미끄럼 0.
+     발목 자리를 먼저 정하고 허벅지 · 무릎 각도는 역운동학으로 푼다. 다리가 앞뒤로 벌어질 때 몸이 내려앉고 디딘 발 위를 지날 때 올라온다(따로 들썩이지 않음) */
+  var G=E.G, kk=G.k, ST=8, hh=ST/2/kk, LH=1.9, mv=RG.x-ox, S=Math.sin, C=Math.cos, PI=Math.PI;
+  RG.v=RG.v+(mv/dt-RG.v)*Math.min(1,dt*10);
+  var walking=(RG.mode==='go'||RG.mode==='pace'||RG.mode==='home')&&!!P&&RG.lift<.5;
+  if(walking){ if(!RG.wd){ RG.ph=0; } RG.wd+=Math.abs(mv); RG.ph+=Math.abs(mv)/ST*PI; } else if(!RG.st){ RG.wd=0; }
+  var A=walking?Math.min(1,RG.wd/(ST*.5)):0, r=[0,0], lf=[0,0], pt=[0,0];
+  if(walking){ for(var i=0;i<2;i++){ var ps=(RG.ph+i*PI)%(2*PI);
+    if(ps<PI){ var uu=ps/PI; r[i]=A*(-hh+2*hh*(1-C(PI*uu))/2); lf[i]=A*LH*S(PI*uu); pt[i]=A*16*C(PI*uu)*S(PI*uu); }
+    else { r[i]=A*(hh-2*hh*(ps-PI)/PI); } } }
+  if(RG.st){ var q0=Math.min(1,(now-RG.st.t0)/320), e0=mj(q0); RG.x=RG.st.x0+RG.st.dx*e0; r[RG.st.fi]=RG.st.rf*(1-e0); r[1-RG.st.fi]=RG.st.rb*(1-e0); lf[1-RG.st.fi]=1.6*S(PI*q0); pt[1-RG.st.fi]=10*C(PI*q0)*S(PI*q0); if(q0>=1) RG.st=null; }
+  RG.r1=r[0]; RG.r2=r[1];
+  var Lm=G.R*.992, bd=0; for(var j=0;j<2;j++){ bd=Math.max(bd,G.R-Math.sqrt(Math.max(0,Lm*Lm-r[j]*r[j]))-lf[j]); }
+  var k1=rgIK(G,r[0],G.R-bd-lf[0]), k2=rgIK(G,r[1],G.R-bd-lf[1]);
+  var th1=k1[0], kn1=k1[1], th2=k2[0], kn2=k2[1], fp1=pt[0], fp2=pt[1], ik=1;
+  var bob=bd*kk, ar1=22*(r[0]/hh), ar2=22*(r[1]/hh), lean=Math.max(-4,Math.min(4,RG.v*.12))*(walking?1:0);
+  var lift=RG.lift, fs=RG.fs, squash='', tw=0;
+  if(RG.mode==='drag'){ ik=0; var k=S(t*9); th1=12*k; th2=-12*k; kn1=26+14*S(t*9+1); kn2=26-14*S(t*9+1); ar1=-150+12*k; ar2=-150-12*k; bob=0; }
+  else if(RG.mode==='fall'){ ik=0; th1=8; th2=-8; kn1=kn2=18; ar1=ar2=-120; }
+  else if(RG.mode==='land'){ ik=0; var q=(now-RG.t0)/260, sq=Math.sin(Math.min(1,q)*Math.PI); squash=' scale('+(1+.1*sq).toFixed(3)+','+(1-.14*sq).toFixed(3)+')'; kn1=kn2=30*sq; th1=th2=-12*sq; }
+  else if(RG.mode==='turn'){ var q2=(now-RG.t0)/360; fs=RG.dir*Math.cos(Math.PI*Math.min(1,q2)); if(Math.abs(fs)<.5) fs=(q2<.5?RG.dir:-RG.dir)*.5;   /* 종잇장처럼 얇아지지 않게 절반 너비에서 휙 돈다 */ lift=1.6*Math.sin(Math.PI*Math.min(1,q2)); }
+  else if(RG.mode==='tap'){ var q3=(now-RG.t0)/1050; ar2=-128+18*S(t*16); tw=1; lift=q3<.18?5*S(q3/.18*Math.PI):0; }
+  else if((RG.mode==='idle'||RG.mode==='pause')&&!RG.st){ bob=.35*S(t*2.2); }
+  /* 걷는 동안 경광봉 · 3.2초마다 호루라기 0.7초 */
+  var walkish=RG.mode==='go'||RG.mode==='pace'||RG.mode==='pause'||RG.mode==='home'||RG.mode==='turn'||RG.mode==='tap', blow=tw||(walkish&&((t%3.2)<.7));
+  var ft1=ik?fp1-th1-kn1:-(th1+kn1)*.9, ft2=ik?fp2-th2-kn2:-(th2+kn2)*.9;   /* 디딘 발은 바닥과 평평 · 든 발은 발끝을 찼다 들었다 */
+  E.c.style.left=RG.x.toFixed(2)+'px'; E.c.style.transform='translateX(-50%) translateY('+(-lift).toFixed(2)+'px) rotate('+(lean*fs).toFixed(2)+'deg)'+squash;
+  E.fl.style.transform='scaleX('+fs.toFixed(3)+')'; E.svg.style.transform='translateY('+bob.toFixed(2)+'px)';
+  E.l1.style.transform='rotate('+th1.toFixed(1)+'deg)'; E.l2.style.transform='rotate('+th2.toFixed(1)+'deg)'; E.s1.style.transform='rotate('+kn1.toFixed(1)+'deg)'; E.s2.style.transform='rotate('+kn2.toFixed(1)+'deg)';
+  if(E.f1) E.f1.style.transform='rotate('+ft1.toFixed(1)+'deg)'; if(E.f2) E.f2.style.transform='rotate('+ft2.toFixed(1)+'deg)';
+  if(E.a1) E.a1.style.transform='rotate('+ar1.toFixed(1)+'deg)'; if(E.a2) E.a2.style.transform='rotate('+ar2.toFixed(1)+'deg)';
+  if(E.bat){ E.bat.style.opacity=walkish||RG.mode==='idle'?'1':''; } if(E.glow) E.glow.style.opacity=(.55+.45*S(t*3)).toFixed(2);
+  if(E.whi) E.whi.style.opacity=blow&&(t*6%1)<.6?'1':'0'; if(E.wst) E.wst.style.opacity=blow?'1':'0';
+  if(E.tr&&RG.w.getAttribute('data-sc')==='go') E.tr.style.width=Math.max(0,RG.x-14).toFixed(1)+'px';
+  rgGo(); }
+ /* 멈출 때 마지막 반걸음 — 앞발은 그 자리에 두고 몸이 그 위로 오며 뒷발을 끌어와 모은다(0.32초) */
+ function rgSettle(now){ var f=Math.abs(RG.r1)>Math.abs(RG.r2)?0:1, rf=f?RG.r2:RG.r1, rb=f?RG.r1:RG.r2; if(Math.abs(rf)+Math.abs(rb)<.3){ RG.st=null; return; }
+  if(rf<rb){ var tq=rf; rf=rb; rb=tq; f=1-f; } RG.st={t0:now,x0:RG.x,dx:rf*RG.E.G.k*RG.fs,fi:f,rf:rf,rb:rb}; RG.wd=0; }
+ function rgDone(){ var w=RG.w; rgOff(); if(w&&w.isConnected){ try{ hcPhase(w,w.getAttribute('data-sc')||'walk',''); }catch(e){ __tbq(e,2745); } } }
+ /* 누르기 · 끌기 */
+ window.hcTap=function(){ try{ if(Date.now()-RG.tap<450) return; var w=document.querySelector('#hd_duty .hc-on'); if(!w||rgStill()){ hcNext(1); return; }
+   var sc=w.getAttribute('data-sc'); if(/^(wait|dress|drive|visit)$/.test(sc)){ hcNext(1); return; } var was=RG.w===w?RG.mode:''; if(!rgOn(w)){ hcNext(1); return; }
+   RG.back=(was==='pace'||was==='pause'||was==='turn')?'pace':(was?'idle':''); RG.plan=null; RG.mode='tap'; RG.t0=performance.now(); clearTimeout(window.__hcT); rgGo(); }catch(e){ __tbq(e,2746); hcNext(1); } };
+ function rgBind(w){ var c=w.querySelector('.hc-cop'); if(!c||c.__rg) return; c.__rg=1;
+  c.addEventListener('pointerdown',function(ev){ if(rgStill()||ev.button>0) return; RG.down={x:ev.clientX,y:ev.clientY,id:ev.pointerId}; },{passive:true});
+  c.addEventListener('pointermove',function(ev){ var D=RG.down; if(!D||D.id!==ev.pointerId) return; var cr=w.getBoundingClientRect(), k=(w.offsetWidth||1)/(cr.width||1), W=rgBarW(w);
+   if(RG.mode!=='drag'){ if(Math.abs(ev.clientX-D.x)+Math.abs(ev.clientY-D.y)<7) return; var sc=w.getAttribute('data-sc'); if(/^(wait|dress|drive|visit)$/.test(sc)) return; var was=RG.w===w?RG.mode:'';
+    if(!rgOn(w)) return; RG.back=(was==='pace'||was==='pause'||was==='turn'||sc==='walk'||sc==='night')?'pace':''; RG.plan=null; RG.mode='drag'; RG.drag={tx:RG.x}; clearTimeout(window.__hcT); try{ c.setPointerCapture(ev.pointerId); }catch(e){} rgGo(); }
+   RG.drag.tx=Math.max(10,Math.min(W-10,(ev.clientX-cr.left)*k)); var nd=RG.drag.tx>RG.x+1?1:RG.drag.tx<RG.x-1?-1:0; if(nd) { RG.dir=nd; RG.fs=nd; } ev.preventDefault(); });
+  var up=function(ev){ var D=RG.down; RG.down=null; if(!D||RG.mode!=='drag') return; RG.mode='fall'; RG.vy=0; RG.tap=Date.now(); try{ c.releasePointerCapture(ev.pointerId); }catch(e){} ev.preventDefault(); ev.stopPropagation(); };
+  c.addEventListener('pointerup',up); c.addEventListener('pointercancel',up); }
  window.hcNext=function(tap){
   try{
    var w=document.querySelector('#hd_duty .hc-on'); if(!w) return;
@@ -21457,7 +21575,7 @@ window.tbClassCopy=function(btn){
     ③ 처음이면 차례를 시작한다. 움직임 줄이기면 ③ 은 하지 않는다(멈춘 한 장) */
  window.hcFit=function(){
   try{
-   var w=document.querySelector('#hd_duty .hc-on'), bar=w&&w.querySelector('.hd-cal'); if(!bar) return;
+   var w=document.querySelector('#hd_duty .hc-on'), bar=w&&w.querySelector('.hd-cal'); if(!bar) return; try{ rgBind(w); }catch(e){ __tbq(e,2747); }
    var br=bar.getBoundingClientRect(), W=bar.offsetWidth;
    if(!br.width||!W){ clearTimeout(window.__hcF); window.__hcF=setTimeout(function(){ if(w.isConnected) hcFit(); },1500); return; }   /* 홈이 아직 안 보이면 보일 때 다시 잰다 */
    var k=W/br.width, half=21;
@@ -23032,6 +23150,7 @@ window.tbClassCopy=function(btn){
   ccx:[312,[]],
   chase:[400,[['안전거리 유지 · 무리한 추격 금지',500,319,'y',571],['번호·차종·방향 채증',234,105,'b',352],['무전 공조·수배',788,113,'r',267]]],
   dg1:[350,[['150m',357,113,'y',117],['100m',602,113,'y',117],['50m',826,113,'y',94]]],
+  dog:[400,[['불꽃신호기',103,338,'r',194],['150m',144,278,'',111],['100m',313,278,'',111],['50m',536,278,'',89],['순찰차 방패',679,113,'b',206],['사고',937,147,'r',92],['차 흐름 →',98,113,'',184],['2개 차로 차단 · 감속',367,113,'',345],['사람은 가드레일 밖',834,356,'g',320]],34],
   fast:[275,[]],
   fg1:[275,[['!',643,49,'r',38]]],
   fg2:[275,[]],
@@ -23081,35 +23200,26 @@ window.tbClassCopy=function(btn){
   zz2:[275,[['퍽',223,87,'r',61]]]};
  /* 통신이 끊긴 곳 — 움직이는 그림을 못 받으면 멈춘 한 장으로. 멈춘 그림(모두 0.8MB)은 앱이 한가할 때 한 장씩 미리 받아 저장본(sw.js)에 남긴다 · 데이터 절약을 켠 기기에서는 받지 않는다 */
  window.t3Off=function(im){ im.onerror=null; var s=im.src.replace(/-v1\.webp$/,'-s-v1.webp'); if(s!==im.src) im.src=s; };
- function t3Warm(){ var c=navigator.connection||{}, ks=Object.keys(T3).concat(Object.keys(T3V).map(function(k){ return 'tv-'+k; })), i=0; if(!navigator.serviceWorker||!navigator.serviceWorker.controller||navigator.onLine===false||c.saveData||/2g/.test(c.effectiveType||'')) return;
+ function t3Warm(){ var c=navigator.connection||{}, ks=Object.keys(T3).concat(Object.keys(T3V).map(function(k){ return 'tv-'+k+(T3V[k].st?'-s':'-p'); })), i=0; if(!navigator.serviceWorker||!navigator.serviceWorker.controller||navigator.onLine===false||c.saveData||/2g/.test(c.effectiveType||'')) return;
   try{ if(localStorage.getItem('t3_warm')===APP_VERSION) return; }catch(e){ return; }
-  (function nx(){ if(i>=ks.length){ try{ localStorage.setItem('t3_warm',APP_VERSION); }catch(e){} return; } var im=new Image(); im.onload=function(){ i++; setTimeout(nx,120); }; im.src=ks[i].slice(0,3)==='tv-'?'dm/'+ks[i]+'-s-v1.webp':'dm/t3-'+ks[i]+'-s-v1.webp'; })(); }
+  (function nx(){ if(i>=ks.length){ try{ localStorage.setItem('t3_warm',APP_VERSION); }catch(e){} return; } var im=new Image(); im.onload=function(){ i++; setTimeout(nx,120); }; im.src=ks[i].slice(0,3)==='tv-'?'dm/'+ks[i]+'-v1.webp':'dm/t3-'+ks[i]+'-s-v1.webp'; })(); }
  setTimeout(t3Warm,20000);
- /* v26.63 — 설명 영상(tv). 그림이 실제 거리·순서대로 움직이는 짧은 영상(dm/tv-*.mp4 · 소리 없음)이고, 이름표는 영상 시각에 맞춰 또렷한 글자로 따라다닌다(옛 그림의 글 그대로).
+ /* v26.65 — 설명 영상(tv). 그림이 실제 거리·순서대로 움직이는 짧은 영상(dm/tv-*.mp4 · 소리 없음)이고, 이름표는 영상 시각에 맞춰 또렷한 글자로 따라다닌다(옛 그림의 글 그대로).
     보일 때만 받고 보일 때만 돈다 · 누르면 멈춤 · 아래 칸을 누르면 그 대목부터. 통신이 끊겼거나 움직임 줄이기 · 데이터 절약을 켠 기기는 대목마다 한 칸씩 담은 멈춘 그림(tv-*-s)이 대신 나온다.
     T3V = 장면:{h 높이(폭 1000), d 길이(초), st 대목[시작 초, 이름], lb 이름표[글, 색, 칸 폭, [때(0.1초), x, y]…]} */
- var T3V={dog:{h:500,d:19,st:[[0,'사고'],[2.2,'방패'],[5.9,'라바콘'],[10.7,'차단'],[13.4,'불꽃'],[16,'사람']],lb:[['사고','r',92,[2,558,145,17,552,142,18,562,140,19,588,132,20,626,122,22,712,96]],
-   ['순찰차 방패','b',206,[43,390,180,56,390,180,57,402,177,58,431,170,60,510,151]],
-   ['50m','y',94,[65,713,298,66,719,294,67,777,253,68,822,221,69,858,196,71,912,157,72,932,143,73,938,130,77,938,94,82,938,67]],
-   ['100m','y',117,[77,654,349,78,730,294,79,788,253,80,834,221,81,870,196,83,924,157,86,924,119,90,924,87,95,924,87]],
-   ['150m','y',117,[89,654,349,90,730,294,97,730,294,98,736,290,99,748,280,102,786,238,104,802,214,106,810,197,108,814,187,110,814,184,160,814,184]],
-   ['차 흐름 →','',184,[110,116,345,132,116,345]],
-   ['2개 차로 차단 · 감속','',345,[112,735,72,160,735,72]],
-   ['불꽃신호기','r',205,[138,686,269,160,686,269]],
-   ['사람은 가드레일 밖','g',320,[163,519,452,175,517,452,190,505,452]]]},
-  cc:{h:500,d:13,st:[[0,'정차'],[2.6,'접촉'],[6,'엄호']],lb:[['Contact(접촉)','b',284,[26,600,153,31,591,141,52,590,141,53,595,143,54,608,150,55,627,161,59,733,226,61,780,260,63,815,287,64,824,298,66,824,312,68,824,316,130,824,331]],
-   ['Cover(엄호)','g',238,[60,257,299,62,321,328,64,371,351,66,404,366,68,415,372,130,430,384]]]},
-  lv7:{h:500,d:16,st:[[0,'위반'],[8.4,'바른 통행']],lb:[['녹색 진입도 §25⑤ 위반','r',421,[38,568,134,83,570,131]],
-   ['정지하게 되면 진입 금지','b',424,[104,260,336,140,260,341]]]}};
+ var T3V={cc:{h:500,d:13,st:[[0,'정차'],[2.6,'접촉'],[6,'엄호']],lb:[['Contact(접촉)','b',264,[26,600,153,31,591,141,52,590,141,53,595,143,54,609,150,55,629,162,57,682,193,59,740,230,61,791,265,63,828,294,64,836,304,66,836,319,68,836,324,130,836,324]],
+   ['Cover(엄호)','g',229,[60,259,302,62,325,332,64,377,356,66,410,372,67,419,376,68,422,378,130,422,378]]]},
+  lv7:{h:500,d:16,st:[[0,'위반'],[8.4,'바른 통행']],lb:[['녹색 진입도 §25⑤ 위반','r',398,[38,568,134,84,568,134]],
+   ['정지하게 되면 진입 금지','b',401,[104,247,338,140,247,338]]]}};
  function t3vPos(p,t){ var n=p.length, i; if(p[0]>t||t>p[n-3]) return null; for(i=3;i<n;i+=3) if(p[i]>=t){ var u=(t-p[i-3])/((p[i]-p[i-3])||1); return [p[i-2]+(p[i+1]-p[i-2])*u, p[i-1]+(p[i+2]-p[i-1])*u]; } return [p[n-2],p[n-1]]; }
- function t3v(k,skip){ var V=T3V[k], hh=52;
-  return '<div class="t3 t3v" data-t3v="'+k+'" style="aspect-ratio:1000/'+V.h+';background-image:url(dm/tv-'+k+'-p-v1.webp)"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" onerror="t3vOff(this.parentNode)"></video>'
-  +'<svg class="sx-svg t3l" viewBox="0 0 1000 '+V.h+'" aria-hidden="true">'+V.lb.map(function(l){ return '<svg class="t3v-l" overflow="visible"'+(l[0]===skip?' data-skip="1"':'')+'><g class="t3-'+(l[1]||'n')+'"><rect x="'+(-l[2]/2)+'" y="'+(-hh/2)+'" width="'+l[2]+'" height="'+hh+'" rx="14"/><text class="sx-t" x="0" y="13" style="font-size:36px" text-anchor="middle">'+l[0]+'</text></g></svg>'; }).join('')+'</svg>'
-  +'<button type="button" class="t3v-pp" aria-label="그림 멈춤 · 재생"><i></i></button></div>'
-  +'<div class="t3v-st" data-t3v="'+k+'">'+V.st.map(function(s,i){ return '<button type="button" data-i="'+i+'"><i><b></b></i><span>'+s[1]+'</span></button>'; }).join('')+'</div>'; }
+ function t3v(k,skip){ var V=T3V[k], f=V.f||36, hh=Math.round(f*1.44);
+  return '<div class="t3 t3v'+(V.st?'':' lo')+(V.f?' dn':'')+'" data-t3v="'+k+'" style="aspect-ratio:1000/'+V.h+';background-image:url(dm/tv-'+k+'-p-v1.webp)"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" onerror="t3vOff(this.parentNode)"></video>'
+  +'<svg class="sx-svg t3l" viewBox="0 0 1000 '+V.h+'" aria-hidden="true">'+V.lb.map(function(l){ return '<svg class="t3v-l" overflow="visible"'+(l[0]===skip?' data-skip="1"':'')+'><g class="t3-'+(l[1]||'n')+'"><rect x="'+(-l[2]/2)+'" y="'+(-hh/2)+'" width="'+l[2]+'" height="'+hh+'" rx="'+(/^(no|ok)$/.test(l[1])?hh/2:14)+'"/><text class="sx-t" x="0" y="'+Math.round(f*.36)+'" style="font-size:'+f+'px" text-anchor="middle">'+l[0]+'</text></g></svg>'; }).join('')+'</svg>'
+  +(V.st?'<button type="button" class="t3v-pp" aria-label="그림 멈춤 · 재생"><i></i></button>':'<span class="t3v-pp"><i></i></span>')+'</div>'
+  +(!V.st?'':'<div class="t3v-st" data-t3v="'+k+'">'+V.st.map(function(s,i){ return '<button type="button" data-i="'+i+'"><i><b></b></i><span>'+s[1]+'</span></button>'; }).join('')+'</div>'); }
  function t3vPaint(box,t){ var V=T3V[box.getAttribute('data-t3v')], L=box.querySelectorAll('.t3v-l'), sb=box.nextElementSibling, i;
   for(i=0;i<L.length;i++){ var q=L[i].getAttribute('data-skip')?null:t3vPos(V.lb[i][3],t*10); L[i].classList.toggle('on',!!q); if(q){ L[i].setAttribute('x',q[0].toFixed(1)); L[i].setAttribute('y',q[1].toFixed(1)); } }
-  if(sb&&sb.classList.contains('t3v-st')) for(i=0;i<V.st.length;i++){ var a=V.st[i][0], b=i+1<V.st.length?V.st[i+1][0]:V.d, B=sb.children[i], on=t>=a&&t<b; B.classList.toggle('cur',on); B.firstChild.firstChild.style.transform='scaleX('+(t>=b?1:on?((t-a)/(b-a)).toFixed(3):0)+')'; } }
+  if(V.st&&sb&&sb.classList.contains('t3v-st')) for(i=0;i<V.st.length;i++){ var a=V.st[i][0], b=i+1<V.st.length?V.st[i+1][0]:V.d, B=sb.children[i], on=t>=a&&t<b; B.classList.toggle('cur',on); B.firstChild.firstChild.style.transform='scaleX('+(t>=b?1:on?((t-a)/(b-a)).toFixed(3):0)+')'; } }
  var t3vLive=[], t3vRaf=0, t3vObs=null;
  function t3vTick(){ t3vRaf=0; t3vLive=t3vLive.filter(function(b){ var v=b.firstChild; if(!b.isConnected||v.paused) return false; if(!v.seeking) t3vPaint(b,v.currentTime); return true; }); if(t3vLive.length) t3vRaf=requestAnimationFrame(t3vTick); }
  function t3vPlay(box,at){ var v=box.firstChild, k=box.getAttribute('data-t3v'); if(box.classList.contains('off')){ box.classList.remove('off'); box.style.aspectRatio='1000/'+T3V[k].h; box.style.backgroundImage='url(dm/tv-'+k+'-p-v1.webp)'; }
@@ -23117,11 +23227,11 @@ window.tbClassCopy=function(btn){
   v.muted=true; var p=v.play(); if(p&&p.catch) p.catch(function(){}); box.classList.add('run'); if(t3vLive.indexOf(box)<0) t3vLive.push(box); if(!t3vRaf) t3vRaf=requestAnimationFrame(t3vTick); }
  function t3vStop(box){ box.firstChild.pause(); box.classList.remove('run'); }
  /* 멈춘 그림으로 — 대목마다 한 칸(두 칸씩), 이름표가 그림 안에 다 들어 있다 */
- window.t3vOff=function(box){ if(!box||box.classList.contains('off')) return; var k=box.getAttribute('data-t3v'), v=box.firstChild, n=T3V[k].st.length; try{ v.pause(); v.removeAttribute('src'); }catch(e){} box._hold=true; box.classList.remove('run'); box.classList.add('off'); box.style.aspectRatio='1000/'+Math.ceil(n/2)*250; box.style.backgroundImage='url(dm/tv-'+k+'-s-v1.webp)'; };
- function t3vScan(){ [].forEach.call(document.querySelectorAll('.t3v:not(.t3v-w)'),function(b){ b.classList.add('t3v-w'); var c=navigator.connection||{}; if(coRotRM||c.saveData) window.t3vOff(b); else t3vPaint(b,.3); if(t3vObs) t3vObs.observe(b); }); }
+ window.t3vOff=function(box){ if(!box||box.classList.contains('off')) return; var k=box.getAttribute('data-t3v'), v=box.firstChild, V=T3V[k], n=V.st?V.st.length:0; try{ v.pause(); v.removeAttribute('src'); }catch(e){} box._hold=true; box.classList.remove('run'); box.classList.add('off'); if(n){ box.style.aspectRatio='1000/'+Math.ceil(n/2)*250; box.style.backgroundImage='url(dm/tv-'+k+'-s-v1.webp)'; } else t3vPaint(box,V.k); };   /* 되풀이 장면은 첫 그림이 곧 멈춘 그림 — 이름표를 그 때 자리에 얹는다 */
+ function t3vScan(){ [].forEach.call(document.querySelectorAll('.tv-in:empty'),function(e){ e.innerHTML=t3v(e.getAttribute('data-tv')); }); [].forEach.call(document.querySelectorAll('.t3v:not(.t3v-w)'),function(b){ b.classList.add('t3v-w'); var c=navigator.connection||{}; if(coRotRM||c.saveData) window.t3vOff(b); else t3vPaint(b,T3V[b.getAttribute('data-t3v')].k||.3); if(t3vObs) t3vObs.observe(b); }); }
  try{ if('IntersectionObserver' in window) t3vObs=new IntersectionObserver(function(es){ es.forEach(function(e){ var b=e.target; if(e.isIntersecting&&e.intersectionRatio>=.35){ if(!b._hold) t3vPlay(b); } else t3vStop(b); }); },{threshold:[0,.35]});
   document.addEventListener('click',function(e){ var t=e.target, s=t.closest&&t.closest('.t3v-st button'), b; if(s){ b=s.parentNode.previousElementSibling; if(b){ b._hold=false; t3vPlay(b,T3V[b.getAttribute('data-t3v')].st[+s.getAttribute('data-i')][0]); } return; }
-   b=t.closest&&t.closest('.t3v'); if(b){ if(b.classList.contains('run')){ b._hold=true; t3vStop(b); } else { b._hold=false; t3vPlay(b); } } }); }catch(e){ __tbq(e,1472); }
+   b=t.closest&&t.closest('.t3v'); if(b&&!b.closest('.hs-stage')){ if(b.classList.contains('run')){ b._hold=true; t3vStop(b); } else { b._hold=false; t3vPlay(b); } } }); }catch(e){ __tbq(e,1472); }
  function t3(k,skip){ if(T3V[k]) return t3v(k,skip); var H=T3[k][0], f=T3[k][2]||36, hh=Math.round(f*1.44); return '<div class="t3" style="aspect-ratio:1000/'+H+';background-image:url(dm/t3-'+k+'-s-v1.webp)"><picture><source media="(prefers-reduced-motion:reduce)" srcset="dm/t3-'+k+'-s-v1.webp"><img src="dm/t3-'+k+'-v1.webp" alt="" loading="lazy" decoding="async" width="1000" height="'+H+'" onerror="t3Off(this)"></picture><svg class="sx-svg t3l" viewBox="0 0 1000 '+H+'" aria-hidden="true">'
   +T3[k][1].map(function(l){ return l[0]===skip?'':'<g class="t3-'+(l[3]||'n')+'"><rect x="'+(l[1]-l[4]/2)+'" y="'+(l[2]-hh/2)+'" width="'+l[4]+'" height="'+hh+'" rx="12"/><text class="sx-t" x="'+l[1]+'" y="'+Math.round(l[2]+f*.35)+'" style="font-size:'+f+'px" text-anchor="middle">'+l[0]+'</text></g>'; }).join('')+'</svg></div>'; }
  function sxDogSvg(man){ return t3('dog',man?'':'사람은 가드레일 밖'); }
