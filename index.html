@@ -42,7 +42,7 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.25 실측)
-   373.5만자 / 32,229줄 · script 122개 · style 32개(전부 head) · !important 1192개
+   373.5만자 / 32,230줄 · script 122개 · style 32개(전부 head) · !important 1192개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
@@ -7241,6 +7241,7 @@ html body[data-h3][data-theme=dark] #page-home_dash .hd-daynight::before{backgro
 html body[data-h3] #page-home_dash .hd-gear::before{background-position:100% 0;width:30px;height:30px;flex-basis:30px}
 /* 윗줄 세 단추 글씨도 색을 빼고 진한 글씨로 */
 html body[data-h3] #page-home_dash .hd-run :is(#tb_game_link,#tb_gargo_link,#tb_map_link) .rt b{color:var(--text)!important}
+html body[data-h3] #page-home_dash .hn-l u{color:inherit}
 html body[data-h3] #page-home_dash .hd-run{margin-bottom:10px}
 html body[data-h3] #page-home_dash #hd_docs{margin-top:4px}
 html body[data-h3] #page-home_dash:not(:has(.bf-bar)) #hd_recent_wrap .hd-lbl-row{margin-top:10px}
