@@ -1740,6 +1740,7 @@ body[data-theme='dark'] .hd-duty[data-ice]:has(.tb-xmas) .hd-wxb:not(:has(>.ask)
 .hc-on[data-sc="visit"] .hc-cop{z-index:9;transform-origin:50% 100%;animation:hc-visit 15s ease-in-out forwards}
 .hc-on[data-sc="visit"] .hc-a2{animation:hc-vsal 15s ease-in-out forwards}
 .hc-on[data-sc="visit"] .hc-h{animation:hc-nod 9.6s ease-in-out 5.6s infinite}
+.hc-on .hc-cop::before{content:'';position:absolute;inset:-6px -8px -2px}   /* v26.63 — 누르고 끌 자리를 사방 몇 px 넓힘(보이지 않음). 막대 위 칩 · 날짜 글씨는 경찰관보다 위라 그대로 눌린다 */
 .hc-on .hc-cop::after{content:'';position:absolute;left:50%;bottom:-1px;width:20px;height:4px;margin-left:-10px;border-radius:50%;background:rgba(15,23,42,.3);opacity:0;pointer-events:none}
 .hc-on[data-sc="visit"] .hc-cop::after{animation:hc-vsh 15s ease-in-out forwards}
 @keyframes hc-visit{0%{left:var(--hcx);bottom:-3px;transform:translateX(-50%) scale(1,1)}
