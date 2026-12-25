@@ -42,7 +42,7 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.25 실측)
-   375.6만자 / 32,191줄 · script 122개 · style 32개(전부 head) · !important 1191개
+   375.6만자 / 32,192줄 · script 122개 · style 32개(전부 head) · !important 1191개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
@@ -7216,6 +7216,7 @@ html body[data-h3] #page-home_dash .hd-g2 .hd-tile:nth-child(2){--e:#cc6f2b}
 html body[data-h3] #page-home_dash .hd-g2 .hd-tile:nth-child(3){--e:#c4443c}
 html body[data-h3] #page-home_dash .hd-run{margin-bottom:10px}
 html body[data-h3] #page-home_dash #hd_docs{margin-top:4px}
+html body[data-h3] #page-home_dash:not(:has(.bf-bar)) #hd_recent_wrap .hd-lbl-row{margin-top:10px}
 html body[data-h3] #page-home_dash #hd_now{margin-top:11px}
 /* 근무 카드 안 작은 단추 셋 — 팀 · 새로고침 · 날씨 자세히 : 크기는 그대로, 얇은 두께만 */
 html body[data-h3] #page-home_dash .hd-wxb .dt{background:linear-gradient(180deg,var(--h3-top),var(--h3-lo));box-shadow:0 2.5px 0 0 color-mix(in srgb,currentColor 78%,#000),0 4px 4px 0 var(--h3-sd);transition:translate .1s ease-out}
