@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.70 · 2026.12.26)
+ T-Book 코드 계약서  ver.2  (v26.71 · 2026.12.26)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -42,11 +42,11 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.26 실측)
-   385.1만자 / 32,832줄 · script 122개 · style 32개(전부 head) · !important 1192개
+   385.4만자 / 32,855줄 · script 122개 · style 32개(전부 head) · !important 1192개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.70 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.71 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -157,7 +157,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.70 (2026 전국 공용판)</title>
+<title>T-Book v26.71 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -5226,7 +5226,7 @@ html body .t3 .t3-y .sx-t{fill:#7d4a00}
 html body[data-theme=dark] .t3 img{filter:brightness(.86)}
 /* v26.65 — 설명 영상(.t3v): 실제 도로 현장처럼 찍은 장면. 색 표시는 뜻이 있는 것에만. 이름표 칸은 검은 테 없이 흰 바탕 · 아래 대목 칸은 진행 막대를 겸한다 */
 html body .t3v{background-color:#6b6f70;cursor:pointer}
-html body .t3v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+html body .t3v video{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}
 html body .t3v .t3l{pointer-events:none}
 html body .t3v .t3l .t3v-l{opacity:0;transition:opacity .22s}
 html body .t3v .t3l .t3v-l.on{opacity:1}
@@ -7745,7 +7745,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.70</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.71</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -8656,7 +8656,7 @@ window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbo
           • 순찰차가 후방차량 시야 차단 + 충격흡수 역할<br>
           • 비상등 + 경광등 동시 점등 유지<br>
           • 차량 후미에 라바콘 즉시 추가 설치<br>
-          • <span style="color:var(--danger);font-weight:700">갓길 끝 가드레일 옆 정차 절대 금지 (식별성 0)</span> </p> </div> </details> <details> <summary>Q2. 고장차량 처리 순서는?</summary> <div class="u-p8-0"> <p class="u-fs14-lh17"> <b>A.</b> ① 운전자·승객 안전지대 이동 → ② 라바콘 후방 설치 → ③ 도교법 §66 안전삼각대 확인 → ④ 견인업체 출동 요청 → ⑤ 시설공단 02-2290-6114 통보 (노상물 청소 필요 시) → ⑥ 사후 보고서 작성
+          • <span style="color:var(--danger);font-weight:700">갓길 끝 가드레일 옆 정차 절대 금지 (식별성 0)</span> </p> </div> </details> <details> <summary>Q2. 고장차량 처리 순서는?</summary> <div class="u-p8-0"> <p class="u-fs14-lh17"> <b>A.</b> ① 운전자·승객 안전지대 이동 → ② 움직일 수 있으면 차를 바로 가차로로 → ③ 못 움직이면 라바콘 후방 설치 → ④ 도교법 §66 안전삼각대 확인 → ⑤ 견인업체 출동 요청 → ⑥ 시설공단 02-2290-6114 통보 (노상물 청소 필요 시) → ⑦ 사후 보고서 작성
         </p> </div> </details> <details> <summary>Q3. VIP·집회 빈발구간은?</summary> <div class="u-p8-0"> <p class="u-fs14-lh17"> <b>A. 서초서 관할 4대 빈발구간</b><br>
           • <b>대법원</b> (서초대로) — 재판 선고일·기자회견<br>
           • <b>공소청</b>(옛 대검찰청) (반포대로) — 출석조사·압수수색 이슈<br>
@@ -12082,7 +12082,7 @@ AI는 아는 척을 잘한다.<br>
 근거: 현장사진·영상 첨부 / 관찰일 3일 이상
       + TAAS 다발지역 선정 이력 병기 (연도·자료종류)
       ※ 한 해치 TOP3는 상대순위라 반박당한다 — 「N년 중 M년 등장」·「자료 3종 중 N종」으로 적을 것
-경로: 외근 → 교통과 신호운영 담당 → 시·도청 심의</div><div class="btn-group"><button class="btn btn-sec u-flex1" onclick="copyOutput('out_sigfac')">📋 양식 복사</button><button class="btn btn-outline u-flex1" onclick="goCard('ref','laws','')">📚 관련 법령</button></div><div class="btn-group"><button class="btn btn-gold u-flex1" onclick="(function(){var q='';try{var w=JSON.parse(localStorage.getItem('tb_wx')||'null');if(w&&w.lat&&w.lon)q='#lat='+(+w.lat).toFixed(5)+'&amp;lon='+(+w.lon).toFixed(5);}catch(e){__tbq(e,1102)}window.open('https://340patrolman.github.io/tbook-signal/'+q,'_blank','noopener');})()">🚦 T-Book 신호 — 이 자리 주기·현시</button></div><div class="info-box u-fs13"><b>사거리에서 신호기를 조작할 때</b> 그 교차로가 <b>지금 몇 현시로 몇 초씩</b> 도는지 봅니다. 주기·옵셋·A링/B링 현시가 막대로 뜹니다.<br>· 지금 잡혀 있는 <b>위치를 같이 넘깁니다</b> — 저쪽에서 GPS를 다시 켜지 않습니다.<br>· <b>경찰청이 공개하는 서울 교차로는 388곳뿐입니다.</b> <b>성모병원·반포·고속터미널·교대역·남부터미널</b> 사거리는 이 공개 목록에 없습니다(서초 관내 다섯 곳은 교통과에서 받은 값이 T-Book 신호 안에 따로 들어 있습니다 — 들머리 확인코드). 300m 안에 자료가 없으면 <b>「이 자리에는 자료가 없습니다」</b>라고 말합니다 — 다른 교차로 값을 이 자리 것처럼 보여주지 않습니다.<br>· <b>계획값</b>이라 감응·수동 운영 중에는 실제와 다릅니다. 자료에 주기 시작 시각이 없어 <b>「몇 초 뒤 바뀜」은 알 수 없습니다.</b><br>· 자료 · <b>경찰청</b>, 공공데이터포털(data.go.kr) · 신호계획 <b>2026-09-10</b> 수집.</div><p style="font-size:11.5px;color:var(--text-dim);margin-top:6px">기준일: <b data-tb-base="1">2026.9</b> · 도교법 §3·§4의2·§25·§27, 시행규칙 별표8의2, 교통신호기 설치·운영 업무편람(2023) · LPI 3~7초=실증 보도 기준(편람 원문 재확인 예정) · 미확정 항목 확언 금지</p></div></div><div class="page" id="page-acc_types"><div class="card"><div class="card-title">💥 각종 사고 유형별 처리 총람</div><div class="info-box" style="font-size:12.5px">유형을 펼치면 <b>현장 요점 3줄 + 상세 화면 바로가기</b>. 공통 원칙: <b>안전확보(2차사고)→구호(119)→채증→처리·인계</b> 순서는 모든 유형 동일.</div><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🍺 음주 사고</summary><div class="details-content u-lh185-fs14">인피 여부 먼저 — 구호 최우선. <b>측정은 골든타임</b>(즉시측정=상승기 방어 봉쇄, 2018도6477). 음주+사고는 통고처분 아닌 <b>입건 절차</b> — 교통조사계 인계.<br><span class="xlink mq-row" data-p="doc_manual" data-k="□ 음주사고">📕 서류매뉴얼(음주사고)</span> <span class="xlink" onclick="showGroup('docs');showSubPage('drunk')">🍺 음주단속 서류</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚫 무면허 사고</summary><div class="details-content u-lh185-fs14">무면허 확인(폴리폰) 즉시 운행중단. 인피 시 <b>종합보험 있어도 처벌특례 제한</b> 검토 — 피해자 구제 — 무면허 사고도 책임보험(대인배상Ⅰ)은 피해자에게 지급된다(📕 서류 외국인 8항 표 「지급 후 구상」). <b>정부보장사업</b>은 뺑소니(보유자 불명·낙하물 포함)·무보험 차 사고일 때다(자배법 §30①).<br><span class="xlink mq-row" data-p="doc_manual" data-k="□ 무면허 운전">📕 서류매뉴얼(무면허)</span> <span class="xlink" onclick="showGroup('docs');showSubPage('unlicense')">🚫 무면허 서류</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">📄 무보험(의무보험 미가입) 사고</summary><div class="details-content u-lh185-fs14">자배법 위반 확인(의무보험조회). 대인 피해자는 <b>자동차손해배상 정부보장사업</b>으로 구제 가능 — 피해자 안내가 민원을 줄인다.<br><span class="xlink mq-row" data-p="doc_manual" data-k="□ 의무보험 미가입">📕 서류매뉴얼(의무보험 미가입)</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🏃 뺑소니(도주치상) — 특가법 §5의3</summary><div class="details-content u-lh185-fs14">핵심 판단: <b>구호조치 없이 이탈했는가</b>(연락처만 주고 떠나도 상황 따라 성립). 초동: 블박·CCTV 7일 내 보존요청, 파편·도색흔 채증, 목격자.<br><span class="xlink" onclick="showGroup('acci');showSubPage('acc_hub')">🚗 사고처리 허브</span> <span class="xlink" onclick="showGroup('ref');showSubPage('laws')">📚 특가법 조문</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚶 보행자 사고 (횡단보도)</summary><div class="details-content u-lh185-fs14">횡단보도 보행자보호 위반=12대 중과실. 경계 케이스: 차량 황색 진입 후 보행신호 전환 사고, 보행자 정상 진입 후 적색 전환 사고 — <b>둘 다 성립</b>(의정부지법 2015노3482).<br><span class="xlink" onclick="showGroup('ref');showSubPage('precedent')">⚖️ 판례 탭</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🛵 이륜차·PM(킥보드) 사고</summary><div class="details-content u-lh185-fs14">이륜차·PM 모두 「차」 — 교특법 동일 적용. <b>안전모 미착용=피해 확대</b>(과실 산정 반영). PM 무면허·음주 상태 사고는 중과실 검토로 전환.<br><span class="xlink" onclick="goCard('docs','doc_manual','us_dwi')">🛴 PM 단속 파트</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚗 대물(물피) 단순 사고</summary><div class="details-content u-lh185-fs14">§54 조치(인적사항 제공) 확인 — 미제공 시 물피도주. 안전지대로 <b>신속 이동</b>이 원칙(고속도로·자동차전용도로는 §66 · 일반도로는 §54①의 필요한 조치 — 위험방지·소통 조치를 하면 신고가 면제된다: §54② 단서), 차로 방치는 위법. 물피는 TCS 입력, KICS 접수 대상 아님.<br><span id="road73f" class="u-fs12">운행할 수 없는 차를 경찰이 어떻게 처리할지는 사고처리 허브 「견인고리·견인줄」 칸의 「적용 도로」를 따른다. 운전자의 §66 조치 의무는 그대로다.</span><br><span class="xlink" onclick="showGroup('docs');showSubPage('accident')">📝 사고서류</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚧 2차사고 위험 상황</summary><div class="details-content u-lh185-fs14">모든 사고 유형의 공통 최우선 — 본선 체류 최소화·후방 3중 경고·순찰차 쉴드.<br><span class="xlink" onclick="showGroup('acci');showSubPage('sop_dogma')">🛡️ 2차사고 방지 철칙</span></div></details><p style="font-size:11.5px;color:var(--text-dim);margin-top:6px">기준일: <b data-tb-base="1">2026.9</b> — 유형별 상세 절차·서식은 각 링크 화면이 원본</p></div></div><div class="page" id="page-acc_hub"><div class="card"><div class="card-title">🚗 사고처리 (허브)</div><div class="info-box" style="font-size:12.5px">사고 현장 처리에 필요한 화면을 한곳에서 연결합니다.</div><div class="card" style="border:2px solid var(--accent)"><div class="card-title">🚩 현장 도착 — 단계별 진행</div><div class="report-step" onclick="showGroup('sop');showSubPage('sop_dogma')" style="cursor:pointer"><h5>1. 안전·2차사고 방지 ▸</h5><p>경광등·사이렌·후방 경계·대각선/2중 정차 <span style="color:var(--accent);font-weight:700">→ 사고처리 철칙</span></p></div><div class="report-step" onclick="showGroup('expr');showSubPage('orgs_fire')" style="cursor:pointer"><h5>2. 인명피해 판별 ▸</h5><p>부상자 구호(119)·인적사고 <b>인계 원칙</b>·진입로 확보 <span style="color:var(--accent);font-weight:700">→ 소방·구급</span></p></div><div class="report-step" onclick="showGroup('report');showSubPage('video')" style="cursor:pointer"><h5>3. 채증 ▸</h5><p>블박·사진·스프레이·파편 위치 <span style="color:var(--accent);font-weight:700">→ 블박분석</span></p></div><div class="report-step" onclick="showGroup('ref');showSubPage('laws')" style="cursor:pointer"><h5>4. 물피면 신속 이동 ▸</h5><p>안전지대로 이동 — 견인 대기 차로 방치는 위법(§54 · 고속도로·자동차전용도로는 §66) <span style="color:var(--accent);font-weight:700">→ 법령(수신호·신속이동)</span><br><span id="road73e" class="u-fs12">운행할 수 없는 차를 경찰이 어떻게 처리할지는 이 화면 아래 「견인고리·견인줄」 칸의 「적용 도로」를 따른다. 운전자의 §66 조치 의무는 그대로다.</span></p></div><div class="report-step" onclick="showGroup('ref');showSubPage('edu');var _g=function(){try{var d=document.getElementById('edu_tow');if(d){d.open=true;d.scrollIntoView({block:'start'});}}catch(e){__tbq(e,13)}};setTimeout(_g,150);setTimeout(_g,450);setTimeout(_g,800)" style="cursor:pointer"><h5>5. 당사자 안내 ▸</h5><p>과실 단정 금지·견인 <b>비용·권리</b>·보험 안내 <span style="color:var(--accent);font-weight:700">→ 견인 요금·과다청구</span></p></div><div class="report-step" onclick="showGroup('docs');showSubPage('accident')" style="cursor:pointer"><h5>6. 처리·인계 ▸</h5><p>보고서·교통조사계 인계·수배/인적사항 기록 <span style="color:var(--accent);font-weight:700">→ 사고서류</span></p></div></div><div style="display:flex;flex-direction:column;gap:6px;margin-top:8px"><button class="btn btn-outline btn-full" onclick="showGroup('docs');showSubPage('accident')">📝 사고 서류·12대 중과실 판별 →</button><button class="btn btn-outline btn-full" onclick="showGroup('ref');showSubPage('edu')">📕 사고처리 교육자료(견인·보험·벌점) →</button><button class="btn btn-outline btn-full" onclick="showGroup('sop');showSubPage('sop_dogma')">🚧 2차사고·사고처리 철칙 →</button><button class="btn btn-outline btn-full" onclick="showGroup('sop');showSubPage('sop_matrix')">🚨 사고유형별 대처 →</button><button class="btn btn-outline btn-full" onclick="showGroup('ref');showSubPage('laws')">📚 법령(교특법·특가법·견인) →</button><button class="btn btn-outline btn-full" onclick="showGroup('report');showSubPage('rep1')">🚨 사건보고(최초·발생) →</button></div></div><div class="card" style="border:2px solid var(--danger)"><div class="card-title">🌙 심야·고가차량 불응 대응 (펼쳐보기)</div><div class="warn-box" style="font-size:13px">차값은 안전조치를 면제하지 못한다. 적법 절차만 지키면 손상 책임은 경찰이 아니라 <b>불응한 운전자</b>에게 간다.</div><details style="margin-top:8px"><summary>① 현장 3단계 멘트</summary><div class="details-content u-lh185-fs14"><b>1. 감정 분리 + 목적 상위화</b> — “차 걱정되시는 거 압니다. 그런데 지금 여기 계시면 100km 차에 받혀 <b>차도 사람도 다 잃습니다. 사람부터 사셔야 합니다.</b>”<br><b>2. 선택권 주기</b> — “직접 빼시겠습니까, 제가 조치하겠습니다.” 운전 가능하면 <b>본인이 직접 이동</b>(손상 논란 소멸).<br><b>3. 책임 고지(바디캠 ON)</b> — “지금 이동 거부하시는 겁니다. <b>이 거부로 사고 나면 책임은 거부하신 분께 있습니다.</b> 저는 2차사고 방지를 위해 조치합니다.”</div></details><details><summary>② 법적 근거 — “비싼 차니 경찰 책임” 반박</summary><div class="details-content u-lh185-fs14">급박한 2차사고 위험에서 <b>경찰관 직무집행법 §5①</b> 이동조치는 정당행위. <b>급박·보충·최소·채증</b> 4요건을 갖추면 차량 손상이 나도 <b>위법성 조각</b>, 손해는 <b>손실보상</b>으로 처리. 운전자는 <b>§66 이동의무 불이행</b>으로 위험을 자초한 쪽이라 책임이 가중된다. <b>적법 집행인 한 경찰 개인 변상은 없다.</b></div></details><details><summary>③ 심야 고속 안전 순서</summary><div class="details-content u-lh185-fs14">본인 노출 최소(순찰차 후방 보호벽) → <b>구난·견인 호출 + 교통정보센터 차로통제</b>가 우선 → 순찰차 강제이동은 <b>정말 급박할 때만</b>. 차에 사람 있으면 <b>탑승자 먼저 대피</b> 후 차량만 이동. 인명 위험 크면 밀기보다 <b>차로통제로 시간 벌기</b>.<br><b>교통정보센터·상황실 무전 보고 후 이동조치</b>한다. 심야는 <b>2차사고 상시 위험 시간대</b>이므로 급박성이 당연히 인정된다.<br><b>모든 법은 국민의 안전을 먼저 지키고, 그다음 재산권을 보호</b>하도록 되어 있다 — 생명이 재산에 앞선다.</div></details></div><div class="card" id="tow_hook" style="border:2px solid var(--accent-gold)"><div class="card-title">🪝 견인고리·견인줄 활용 사례 (서초경찰서)</div>
+경로: 외근 → 교통과 신호운영 담당 → 시·도청 심의</div><div class="btn-group"><button class="btn btn-sec u-flex1" onclick="copyOutput('out_sigfac')">📋 양식 복사</button><button class="btn btn-outline u-flex1" onclick="goCard('ref','laws','')">📚 관련 법령</button></div><div class="btn-group"><button class="btn btn-gold u-flex1" onclick="(function(){var q='';try{var w=JSON.parse(localStorage.getItem('tb_wx')||'null');if(w&&w.lat&&w.lon)q='#lat='+(+w.lat).toFixed(5)+'&amp;lon='+(+w.lon).toFixed(5);}catch(e){__tbq(e,1102)}window.open('https://340patrolman.github.io/tbook-signal/'+q,'_blank','noopener');})()">🚦 T-Book 신호 — 이 자리 주기·현시</button></div><div class="info-box u-fs13"><b>사거리에서 신호기를 조작할 때</b> 그 교차로가 <b>지금 몇 현시로 몇 초씩</b> 도는지 봅니다. 주기·옵셋·A링/B링 현시가 막대로 뜹니다.<br>· 지금 잡혀 있는 <b>위치를 같이 넘깁니다</b> — 저쪽에서 GPS를 다시 켜지 않습니다.<br>· <b>경찰청이 공개하는 서울 교차로는 388곳뿐입니다.</b> <b>성모병원·반포·고속터미널·교대역·남부터미널</b> 사거리는 이 공개 목록에 없습니다(서초 관내 다섯 곳은 교통과에서 받은 값이 T-Book 신호 안에 따로 들어 있습니다 — 들머리 확인코드). 300m 안에 자료가 없으면 <b>「이 자리에는 자료가 없습니다」</b>라고 말합니다 — 다른 교차로 값을 이 자리 것처럼 보여주지 않습니다.<br>· <b>계획값</b>이라 감응·수동 운영 중에는 실제와 다릅니다. 자료에 주기 시작 시각이 없어 <b>「몇 초 뒤 바뀜」은 알 수 없습니다.</b><br>· 자료 · <b>경찰청</b>, 공공데이터포털(data.go.kr) · 신호계획 <b>2026-09-10</b> 수집.</div><p style="font-size:11.5px;color:var(--text-dim);margin-top:6px">기준일: <b data-tb-base="1">2026.9</b> · 도교법 §3·§4의2·§25·§27, 시행규칙 별표8의2, 교통신호기 설치·운영 업무편람(2023) · LPI 3~7초=실증 보도 기준(편람 원문 재확인 예정) · 미확정 항목 확언 금지</p></div></div><div class="page" id="page-acc_types"><div class="card"><div class="card-title">💥 각종 사고 유형별 처리 총람</div><div class="info-box" style="font-size:12.5px">유형을 펼치면 <b>현장 요점 3줄 + 상세 화면 바로가기</b>. 공통 원칙: <b>안전확보(2차사고)→구호(119)→채증→처리·인계</b> 순서는 모든 유형 동일.</div><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🍺 음주 사고</summary><div class="details-content u-lh185-fs14">인피 여부 먼저 — 구호 최우선. <b>측정은 골든타임</b>(즉시측정=상승기 방어 봉쇄, 2018도6477). 음주+사고는 통고처분 아닌 <b>입건 절차</b> — 교통조사계 인계.<br><span class="xlink mq-row" data-p="doc_manual" data-k="□ 음주사고">📕 서류매뉴얼(음주사고)</span> <span class="xlink" onclick="showGroup('docs');showSubPage('drunk')">🍺 음주단속 서류</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚫 무면허 사고</summary><div class="details-content u-lh185-fs14">무면허 확인(폴리폰) 즉시 운행중단. 인피 시 <b>종합보험 있어도 처벌특례 제한</b> 검토 — 피해자 구제 — 무면허 사고도 책임보험(대인배상Ⅰ)은 피해자에게 지급된다(📕 서류 외국인 8항 표 「지급 후 구상」). <b>정부보장사업</b>은 뺑소니(보유자 불명·낙하물 포함)·무보험 차 사고일 때다(자배법 §30①).<br><span class="xlink mq-row" data-p="doc_manual" data-k="□ 무면허 운전">📕 서류매뉴얼(무면허)</span> <span class="xlink" onclick="showGroup('docs');showSubPage('unlicense')">🚫 무면허 서류</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">📄 무보험(의무보험 미가입) 사고</summary><div class="details-content u-lh185-fs14">자배법 위반 확인(의무보험조회). 대인 피해자는 <b>자동차손해배상 정부보장사업</b>으로 구제 가능 — 피해자 안내가 민원을 줄인다.<br><span class="xlink mq-row" data-p="doc_manual" data-k="□ 의무보험 미가입">📕 서류매뉴얼(의무보험 미가입)</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🏃 뺑소니(도주치상) — 특가법 §5의3</summary><div class="details-content u-lh185-fs14">핵심 판단: <b>구호조치 없이 이탈했는가</b>(연락처만 주고 떠나도 상황 따라 성립). 초동: 블박·CCTV 7일 내 보존요청, 파편·도색흔 채증, 목격자.<br><span class="xlink" onclick="showGroup('acci');showSubPage('acc_hub')">🚗 사고처리 허브</span> <span class="xlink" onclick="showGroup('ref');showSubPage('laws')">📚 특가법 조문</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚶 보행자 사고 (횡단보도)</summary><div class="details-content u-lh185-fs14">횡단보도 보행자보호 위반=12대 중과실. 경계 케이스: 차량 황색 진입 후 보행신호 전환 사고, 보행자 정상 진입 후 적색 전환 사고 — <b>둘 다 성립</b>(의정부지법 2015노3482).<br><span class="xlink" onclick="showGroup('ref');showSubPage('precedent')">⚖️ 판례 탭</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🛵 이륜차·PM(킥보드) 사고</summary><div class="details-content u-lh185-fs14">이륜차·PM 모두 「차」 — 교특법 동일 적용. <b>안전모 미착용=피해 확대</b>(과실 산정 반영). PM 무면허·음주 상태 사고는 중과실 검토로 전환.<br><span class="xlink" onclick="goCard('docs','doc_manual','us_dwi')">🛴 PM 단속 파트</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚗 대물(물피) 단순 사고</summary><div class="details-content u-lh185-fs14">§54 조치(인적사항 제공) 확인 — 미제공 시 물피도주. 안전지대로 <b>신속 이동</b>이 원칙(고속도로·자동차전용도로는 §66 · 일반도로는 §54①의 필요한 조치 — 위험방지·소통 조치를 하면 신고가 면제된다: §54② 단서), 차로 방치는 위법. 물피는 TCS 입력, KICS 접수 대상 아님.<br><span id="road73f" class="u-fs12">운행할 수 없는 차를 경찰이 어떻게 처리할지는 사고처리 허브 「견인고리·견인줄」 칸의 「적용 도로」를 따른다. 운전자의 §66 조치 의무는 그대로다.</span><br><span class="xlink" onclick="showGroup('docs');showSubPage('accident')">📝 사고서류</span></div></details><details class="card cmpct"><summary class="card-title" style="cursor:pointer">🚧 2차사고 위험 상황</summary><div class="details-content u-lh185-fs14">모든 사고 유형의 공통 최우선 — 본선 체류 최소화·후방 3중 경고·순찰차 쉴드.<br><span class="xlink" onclick="showGroup('acci');showSubPage('sop_dogma')">🛡️ 2차사고 방지 철칙</span></div></details><p style="font-size:11.5px;color:var(--text-dim);margin-top:6px">기준일: <b data-tb-base="1">2026.9</b> — 유형별 상세 절차·서식은 각 링크 화면이 원본</p></div></div><div class="page" id="page-acc_hub"><div class="sc-f"><div class="sc-h">🎬 사고 처리 순서</div><div class="tv-in" data-tv="sq" role="group" aria-label="사고 처리 순서. 블랙박스 확인, 필요하면 사진, 바로 가차로로 이동, 못 옮길 때만 라바콘 — 장면 영상"></div><div class="sc-3l"><p><b>먼저</b><span>블랙박스가 있는지 확인하고, 필요하면 사진을 찍는다.</span></p><p><b>바로</b><span>움직일 수 있으면 안전과 소통을 위해 곧바로 가차로(길 가장자리)로 옮긴다.</span></p><p><b>못 옮길 때만</b><span>순찰차로 뒤를 막고 라바콘으로 안전조치를 한다.</span></p></div></div><div class="card"><div class="card-title">🚗 사고처리 (허브)</div><div class="info-box" style="font-size:12.5px">사고 현장 처리에 필요한 화면을 한곳에서 연결합니다.</div><div class="card" style="border:2px solid var(--accent)"><div class="card-title">🚩 현장 도착 — 단계별 진행</div><div class="report-step" onclick="showGroup('sop');showSubPage('sop_dogma')" style="cursor:pointer"><h5>1. 안전·2차사고 방지 ▸</h5><p>경광등·사이렌·후방 경계·대각선/2중 정차 <span style="color:var(--accent);font-weight:700">→ 사고처리 철칙</span></p></div><div class="report-step" onclick="showGroup('expr');showSubPage('orgs_fire')" style="cursor:pointer"><h5>2. 인명피해 판별 ▸</h5><p>부상자 구호(119)·인적사고 <b>인계 원칙</b>·진입로 확보 <span style="color:var(--accent);font-weight:700">→ 소방·구급</span></p></div><div class="report-step" onclick="showGroup('report');showSubPage('video')" style="cursor:pointer"><h5>3. 채증 ▸</h5><p>블랙박스 유무부터 확인·필요하면 사진·스프레이·파편 위치 <span style="color:var(--accent);font-weight:700">→ 블박분석</span></p></div><div class="report-step" onclick="showGroup('ref');showSubPage('laws')" style="cursor:pointer"><h5>4. 물피면 신속 이동 ▸</h5><p>움직일 수 있으면 바로 가차로(길 가장자리)나 안전지대로 이동. 못 움직일 때만 라바콘으로 안전조치 — 견인 대기 차로 방치는 위법(§54 · 고속도로·자동차전용도로는 §66) <span style="color:var(--accent);font-weight:700">→ 법령(수신호·신속이동)</span><br><span id="road73e" class="u-fs12">운행할 수 없는 차를 경찰이 어떻게 처리할지는 이 화면 아래 「견인고리·견인줄」 칸의 「적용 도로」를 따른다. 운전자의 §66 조치 의무는 그대로다.</span></p></div><div class="report-step" onclick="showGroup('ref');showSubPage('edu');var _g=function(){try{var d=document.getElementById('edu_tow');if(d){d.open=true;d.scrollIntoView({block:'start'});}}catch(e){__tbq(e,13)}};setTimeout(_g,150);setTimeout(_g,450);setTimeout(_g,800)" style="cursor:pointer"><h5>5. 당사자 안내 ▸</h5><p>과실 단정 금지·견인 <b>비용·권리</b>·보험 안내 <span style="color:var(--accent);font-weight:700">→ 견인 요금·과다청구</span></p></div><div class="report-step" onclick="showGroup('docs');showSubPage('accident')" style="cursor:pointer"><h5>6. 처리·인계 ▸</h5><p>보고서·교통조사계 인계·수배/인적사항 기록 <span style="color:var(--accent);font-weight:700">→ 사고서류</span></p></div></div><div style="display:flex;flex-direction:column;gap:6px;margin-top:8px"><button class="btn btn-outline btn-full" onclick="showGroup('docs');showSubPage('accident')">📝 사고 서류·12대 중과실 판별 →</button><button class="btn btn-outline btn-full" onclick="showGroup('ref');showSubPage('edu')">📕 사고처리 교육자료(견인·보험·벌점) →</button><button class="btn btn-outline btn-full" onclick="showGroup('sop');showSubPage('sop_dogma')">🚧 2차사고·사고처리 철칙 →</button><button class="btn btn-outline btn-full" onclick="showGroup('sop');showSubPage('sop_matrix')">🚨 사고유형별 대처 →</button><button class="btn btn-outline btn-full" onclick="showGroup('ref');showSubPage('laws')">📚 법령(교특법·특가법·견인) →</button><button class="btn btn-outline btn-full" onclick="showGroup('report');showSubPage('rep1')">🚨 사건보고(최초·발생) →</button></div></div><div class="card" style="border:2px solid var(--danger)"><div class="card-title">🌙 심야·고가차량 불응 대응 (펼쳐보기)</div><div class="warn-box" style="font-size:13px">차값은 안전조치를 면제하지 못한다. 적법 절차만 지키면 손상 책임은 경찰이 아니라 <b>불응한 운전자</b>에게 간다.</div><details style="margin-top:8px"><summary>① 현장 3단계 멘트</summary><div class="details-content u-lh185-fs14"><b>1. 감정 분리 + 목적 상위화</b> — “차 걱정되시는 거 압니다. 그런데 지금 여기 계시면 100km 차에 받혀 <b>차도 사람도 다 잃습니다. 사람부터 사셔야 합니다.</b>”<br><b>2. 선택권 주기</b> — “직접 빼시겠습니까, 제가 조치하겠습니다.” 운전 가능하면 <b>본인이 직접 이동</b>(손상 논란 소멸).<br><b>3. 책임 고지(바디캠 ON)</b> — “지금 이동 거부하시는 겁니다. <b>이 거부로 사고 나면 책임은 거부하신 분께 있습니다.</b> 저는 2차사고 방지를 위해 조치합니다.”</div></details><details><summary>② 법적 근거 — “비싼 차니 경찰 책임” 반박</summary><div class="details-content u-lh185-fs14">급박한 2차사고 위험에서 <b>경찰관 직무집행법 §5①</b> 이동조치는 정당행위. <b>급박·보충·최소·채증</b> 4요건을 갖추면 차량 손상이 나도 <b>위법성 조각</b>, 손해는 <b>손실보상</b>으로 처리. 운전자는 <b>§66 이동의무 불이행</b>으로 위험을 자초한 쪽이라 책임이 가중된다. <b>적법 집행인 한 경찰 개인 변상은 없다.</b></div></details><details><summary>③ 심야 고속 안전 순서</summary><div class="details-content u-lh185-fs14">본인 노출 최소(순찰차 후방 보호벽) → <b>구난·견인 호출 + 교통정보센터 차로통제</b>가 우선 → 순찰차 강제이동은 <b>정말 급박할 때만</b>. 차에 사람 있으면 <b>탑승자 먼저 대피</b> 후 차량만 이동. 인명 위험 크면 밀기보다 <b>차로통제로 시간 벌기</b>.<br><b>교통정보센터·상황실 무전 보고 후 이동조치</b>한다. 심야는 <b>2차사고 상시 위험 시간대</b>이므로 급박성이 당연히 인정된다.<br><b>모든 법은 국민의 안전을 먼저 지키고, 그다음 재산권을 보호</b>하도록 되어 있다 — 생명이 재산에 앞선다.</div></details></div><div class="card" id="tow_hook" style="border:2px solid var(--accent-gold)"><div class="card-title">🪝 견인고리·견인줄 활용 사례 (서초경찰서)</div>
 <div class="info-box" style="font-size:13px;line-height:1.8">서초경찰서는 <b>모든 순찰차에 견인고리·견인줄을 상시 적재</b>한다. 긴급한 경우 승용차는 물론 <b>대형버스</b>까지, 평지라면 <b>덤프트럭</b>까지 끌어낼 수 있는 장비다.</div>
 <div class="report-step"><h5>왜 중요한가 — 방치가 곧 위험</h5><p>사고·고장 차량을 차로에 계속 두는 것 자체가 2차사고를 부른다. 견인차 도착을 기다리며 본선에 세워 두는 것보다, <b>가능한 경우 순찰차로 즉시 안전한 곳까지 끌어내는 것이 원칙</b>이다.<br><span id="road73a"><b>적용 도로</b> — 「즉시 끌어낸다」는 <b>일반도로</b> 기준이다. <b>고속도로·자동차전용도로</b>에서는 운행이 가능한 차는 갓길로 옮기고, 운행할 수 없는 차는 차로를 막아 둔 채 견인차를 기다린다(자동차전용도로 특화 철칙 ②). 급박한 2차사고 위험이면 「심야·고가차량 불응 대응」의 이동조치를 따르고, 탑승자는 먼저 대피시킨다. 운전자의 §66 조치 의무는 그대로다. <span class="u-fs12">현장 기준 · 2026-12-05 — 법령 조문이 아니다</span></span></p></div>
 <div class="report-step"><h5>어디까지 가능한가</h5><p><b>바퀴가 굴러가지 않는 상태라도 몇십 미터는 이동</b>시킬 수 있다. 본선에서 갓길·안전지대까지의 그 몇십 미터가 사람을 살린다.<br><span id="road73c" class="u-fs12">고속도로·자동차전용도로에서 운행할 수 없는 차는 위 「적용 도로」를 따른다 — 탑승자를 먼저 대피시키고 경찰이 차로를 막은 채 견인차를 기다리며, 급박한 2차사고 위험이면 이동조치한다. 운전자의 §66 조치 의무는 그대로다.</span></p></div>
@@ -12292,7 +12292,7 @@ AI는 아는 척을 잘한다.<br>
 
 
 
-</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.70</b> (2026.12.26) — <b>실무노트 예문 한 칸을 ○○ 표기로 다듬었습니다</b>(형님 「가리고 먼저 공개해줘」). 다른 글과 화면은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.69</b> (2026.12.26) — <b>교통근무의 「도로교통법의 목적」 화면을 실제 도로 영상과 그림으로 바꿨습니다</b>(형님 「이쪽도 영상과 이미지 모션으로」 · 「병합하고 공개 진행 … 영상표현 매우좋아」). 저울 자리에는 차를 도로 오른쪽 가장자리에 붙여 세우고 순찰차가 뒤에서 받치는 단속 장면이, 「미리 막고 · 바로잡고 · 수습」 세 칸에는 라바콘 통제 · 단속 · 채증 영상이 돕니다(형님 「안전을 위해 도로 우측으로 정차하여 단속」). 운전자에게 말하는 장면 둘, 인수인계, 오피서 세이프티도 영상으로, 장구와 출근 점검 · 컨디션 칸은 사진 같은 그림으로 바꿨습니다. 본문 문장과 누르는 단추는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.68</b> (2026.12.26) — <b>교차로 화면을 실제 간선도로 모습의 영상으로 다시 만들었습니다</b>(형님 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 교통관리 › 교차로의 그림이 모두 편도 4차로 도로에서 찍은 영상과 장면 사진으로 바뀌었고, 영상마다 지금 무슨 일인지 · 라바콘을 어디에 왜 놓는지 · 그 뒤 무엇이 달라지는지 세 줄이 붙었습니다. 라바콘은 정지선 5m 이상 앞에서 사선으로 바깥 직진차로 1개를 막고 우회전 전용차로는 열어 둔 모습입니다. 서울성모병원사거리 · 신세계백화점 앞 · 고속터미널사거리는 실제 차로 모양으로 만든 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
+</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.71</b> (2026.12.26) — <b>공개된 영상 속 자리와 움직임을 고쳤습니다</b>(형님 「교통신호등 기둥이 도로 한가운데 위치하는것은 잘못」, 「안전을 위해 도로 우측으로 정차하여 단속을 하여야」, 「역주행을 하는 모습이 보여지나」). 교차로 영상의 신호등 기둥과 가로등은 보도 위로 옮겼고, 우회전하는 차가 모퉁이에서 뒤로 도는 오류를 없앴습니다. 「접촉과 엄호」는 두 차를 도로 오른쪽 가장자리에 세우고 경찰관이 보도 쪽에서 움직이도록, 비언어 신호 영상은 운전자가 보도에 서도록 다시 찍었습니다. 사고처리 허브에는 사고 처리 순서 영상을 새로 넣었습니다(형님 「블랙박스 유무 확인후 필요시 사진촬영후 즉시 … 가차로로 이동 … 안될시만 라바콘으로 안전조치」). 여섯 단계의 장면도 이 순서에 맞춰 실제 도로 영상으로 바꿨습니다. 펼친 화면에서 비언어 신호 영상의 아래쪽이 어긋나 보이던 것도 고쳤습니다. 글도 같은 순서로 세 곳을 고쳤습니다(형님 「글까지 넣어 공개해줘」): 사고처리 허브 3단계 「채증」, 4단계 「물피면 신속 이동」, 신임자 FAQ Q2 고장차량 처리 순서. 조문과 전화번호는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.70</b> (2026.12.26) — <b>실무노트 예문 한 칸을 ○○ 표기로 다듬었습니다</b>(형님 「가리고 먼저 공개해줘」). 다른 글과 화면은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.69</b> (2026.12.26) — <b>교통근무의 「도로교통법의 목적」 화면을 실제 도로 영상과 그림으로 바꿨습니다</b>(형님 「이쪽도 영상과 이미지 모션으로」 · 「병합하고 공개 진행 … 영상표현 매우좋아」). 저울 자리에는 차를 도로 오른쪽 가장자리에 붙여 세우고 순찰차가 뒤에서 받치는 단속 장면이, 「미리 막고 · 바로잡고 · 수습」 세 칸에는 라바콘 통제 · 단속 · 채증 영상이 돕니다(형님 「안전을 위해 도로 우측으로 정차하여 단속」). 운전자에게 말하는 장면 둘, 인수인계, 오피서 세이프티도 영상으로, 장구와 출근 점검 · 컨디션 칸은 사진 같은 그림으로 바꿨습니다. 본문 문장과 누르는 단추는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.68</b> (2026.12.26) — <b>교차로 화면을 실제 간선도로 모습의 영상으로 다시 만들었습니다</b>(형님 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 교통관리 › 교차로의 그림이 모두 편도 4차로 도로에서 찍은 영상과 장면 사진으로 바뀌었고, 영상마다 지금 무슨 일인지 · 라바콘을 어디에 왜 놓는지 · 그 뒤 무엇이 달라지는지 세 줄이 붙었습니다. 라바콘은 정지선 5m 이상 앞에서 사선으로 바깥 직진차로 1개를 막고 우회전 전용차로는 열어 둔 모습입니다. 서울성모병원사거리 · 신세계백화점 앞 · 고속터미널사거리는 실제 차로 모양으로 만든 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
 
 <p class="u-fs13" style="line-height:1.95"><b>v26.66</b> (2026.12.25) — <b>설명 영상 다섯 장면을 새로, 글만 있던 칸에는 절차 그림과 도표를</b>(형님 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 우회전 일시정지 · 갓길 보행 금지와 가드레일 밖 대피 · 비언어 신호 세 가지를 새로 넣었습니다. 순찰차가 나오는 장면은 실제 순찰차(아이오닉 5 · 쏘나타) 모습으로 다시 찍어 다음 판에 넣습니다. 법령DB 카드도 해당하는 장면이 있으면 펼칠 때 함께 나옵니다.<br><b>글만 있던 칸 165곳에 절차 그림과 도표</b>가 붙었습니다(서류 · 지역경찰 · 계절대비 · 교통시설 · 교육 · 민원 · 배상청구 · 판례 · 실무노트 등). 그림 속 말은 <b>그 칸 본문에 있는 글만</b> 쓰고, 본문이 바뀌어 맞지 않으면 그림이 스스로 빠집니다.<br>판례 카드에서 굵은 글씨 표시가 「&lt;b&gt;」 글자로 보이던 것을 고쳤습니다. 본문 글은 그대로입니다.</p>
 <p class="u-fs13" style="line-height:1.95"><b>v26.65</b> (2026.12.25) — <b>설명 그림을 실제 도로 현장처럼 · 없던 곳에는 새로</b>(형님 「설명 해준 부분 영상과 이미지 모션으로 더 다듬어줘」 「내용을 설명하는 이미지 모션 리얼리스틱하게 개선」 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 아스팔트 · 차 칠 · 유리 · 풀과 나무 · 햇빛까지 실제처럼 찍은 영상으로 바꿉니다. <b>2차사고 현장 배치는 실제 거리 그대로</b> 사고 지점에서 뒤로 150m를 물러나며 순찰차 방패 → 50·100·150m 라바콘 → 2개 차로 → 밤의 불꽃신호기 → 가드레일 밖 차례로 보여 줍니다(라바콘은 알아보기 쉽게 조금 키웠습니다). 그림을 누르면 멈추고, 아래 칸이 있는 영상은 칸을 누르면 그 대목부터 나옵니다. <b>그림 속 글은 옛 그림의 글 그대로</b>이고, 새 장면의 글은 그 칸 본문에 있는 것만 씁니다. 화면에 보일 때만 받고(소리 없음), 통신이 끊긴 곳 · 움직임 줄이기 · 데이터 절약에서는 멈춘 그림이 나옵니다.<br><b>음주측정거부 기준을 지금 지침으로 맞췄습니다</b>(형님 「측정거부 문구 수정」). 화면마다 「10분 간격 3회 · 30분」과 「5분 간격 3회 · 15분」이 섞여 있던 것을 <b>5분 간격 3회 이상 · 최초 요구로부터 15분 이상</b>으로 모았습니다(같은 앱의 단속 요령 · 2019 실무노트 · 2017. 4. 11. 시행 보도와 대조). 현장에서 보통 5분 간격으로 4번, 25분쯤 걸린다는 것은 <b>실무 예</b>로 따로 적었습니다. 대법원 판결 원문에 적힌 10분 · 30분은 그때 지침이라 <b>원문 그대로 두고</b> 설명에 지금 기준을 붙였습니다.<br><b>「현장대응멘트」 이름을 「현장대응」으로 줄였습니다</b>(형님 「현장대응으로만 하자」). 탭 · 단추 · 안내 · 읽어 주기 목록의 이름만 바뀌고 멘트와 기능은 그대로입니다. 예전 이름으로 쳐도 찾아집니다.</p>
@@ -12325,7 +12325,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.70 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.71 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -12366,7 +12366,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.70</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.71</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -13350,7 +13350,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.70';
+const APP_VERSION='v26.71';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -17693,7 +17693,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.70 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.71 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
@@ -23301,16 +23301,9 @@ window.tbClassCopy=function(btn){
   ccx:[312,[]],
   chase:[400,[['안전거리 유지 · 무리한 추격 금지',500,319,'y',571],['번호·차종·방향 채증',234,105,'b',352],['무전 공조·수배',788,113,'r',267]]],
   dg1:[350,[['150m',357,113,'y',117],['100m',602,113,'y',117],['50m',826,113,'y',94]]],
-  dog:[400,[['불꽃신호기',103,338,'r',194],['150m',144,278,'',111],['100m',313,278,'',111],['50m',536,278,'',89],['순찰차 방패',679,113,'b',206],['사고',937,147,'r',92],['차 흐름 →',98,113,'',184],['2개 차로 차단 · 감속',367,113,'',345],['사람은 가드레일 밖',834,356,'g',320]],34],
   fast:[275,[]],
   fg1:[275,[['!',643,49,'r',38]]],
   fg2:[275,[]],
-  hs1:[500,[['차 흐름 →',181,165,'',249]],46],
-  hs2:[500,[['119',164,100,'r',121]],46],
-  hs3:[500,[],46],
-  hs4:[500,[['안전지대',886,445,'g',216]],46],
-  hs5:[500,[['과실 단정 금지',254,100,'r',341],['비용·권리·보험',678,100,'g',341]],46],
-  hs6:[500,[['교통조사계',688,38,'b',262]],46],
   jam:[275,[]],
   life:[500,[['혼자 두지 않는다',262,126,'y',303],['동료 지원',793,142,'b',182],['낮은 목소리 · 거리 유지',306,469,'g',414],['급박하면 119 · 112 공조',772,469,'r',444]]],
   lv1:[500,[['정지선',247,429,'',133],['황색에 정지선을 넘어 진입해도 위반',670,469,'r',617]]],
@@ -23349,22 +23342,22 @@ window.tbClassCopy=function(btn){
  /* v26.65 — 설명 영상(tv). 그림이 실제 거리·순서대로 움직이는 짧은 영상(dm/tv-*.mp4 · 소리 없음)이고, 이름표는 영상 시각에 맞춰 또렷한 글자로 따라다닌다(옛 그림의 글 그대로).
     보일 때만 받고 보일 때만 돈다 · 누르면 멈춤 · 아래 칸을 누르면 그 대목부터. 통신이 끊겼거나 움직임 줄이기 · 데이터 절약을 켠 기기는 대목마다 한 칸씩 담은 멈춘 그림(tv-*-s)이 대신 나온다.
     T3V = 장면:{h 높이(폭 1000), d 길이(초), st 대목[시작 초, 이름], lb 이름표[글, 색, 칸 폭, [때(0.1초), x, y]…]} */
- var T3V={cc:{h:500,d:13,st:[[0,'정차'],[2.6,'접촉'],[6,'엄호']],lb:[['Contact(접촉)','b',264,[26,600,153,31,591,141,52,590,141,53,595,143,54,609,150,55,629,162,57,682,193,59,740,230,61,791,265,63,828,294,64,836,304,66,836,319,68,836,324,130,836,324]],
-   ['Cover(엄호)','g',229,[60,259,302,62,325,332,64,377,356,66,410,372,67,419,376,68,422,378,130,422,378]]]},
+ var T3V={cc:{v:2,h:500,d:13,st:[[0,'정차'],[2.6,'접촉'],[6,'엄호']],lb:[['Contact(접촉)','b',264,[48,619,129,59,619,129,60,836,234,61,836,141,130,836,141]],
+   ['Cover(엄호)','g',229,[62,601,428,130,601,428]]]},
   lv7:{h:500,d:16,st:[[0,'위반'],[8.4,'바른 통행']],lb:[['녹색 진입도 §25⑤ 위반','r',398,[38,568,134,84,568,134]],
    ['정지하게 되면 진입 금지','b',401,[104,247,338,140,247,338]]]},
-  nv:{h:780,d:3,k:2,lb:[['1','r',59,[0,290,400,30,290,400]],
-   ['2','r',59,[0,668,225,30,668,225]],
-   ['3','r',59,[0,425,350,30,425,350]],
-   ['4','r',59,[0,335,240,30,335,240]],
-   ['5','r',59,[0,540,205,30,540,205]],
-   ['6','r',59,[0,435,118,30,435,118]]]},
-  nv2:{h:780,d:3,k:2,lb:[['1','y',59,[0,560,330,30,560,330]],
-   ['2','y',59,[0,430,105,30,430,105]],
-   ['3','y',59,[0,320,190,30,320,190]],
-   ['4','y',59,[0,320,360,30,320,360]]]},
-  nv3:{h:780,d:3,k:2,lb:[['1','g',59,[0,640,370,30,640,370]],
-   ['2','g',59,[0,300,240,30,300,240]]]},
+  nv:{v:2,h:780,d:6,k:2,lb:[['1','r',59,[0,318,392,60,318,392]],
+   ['2','r',59,[0,640,235,60,640,235]],
+   ['3','r',59,[0,424,350,60,424,350]],
+   ['4','r',59,[0,362,250,60,362,250]],
+   ['5','r',59,[0,484,240,60,484,240]],
+   ['6','r',59,[0,427,140,60,427,140]]]},
+  nv2:{v:2,h:780,d:6,k:2,lb:[['1','y',59,[0,500,322,60,500,322]],
+   ['2','y',59,[0,424,142,60,424,142]],
+   ['3','y',59,[0,358,240,60,358,240]],
+   ['4','y',59,[0,345,335,60,345,335]]]},
+  nv3:{v:2,h:780,d:6,k:2,lb:[['1','g',59,[0,605,365,60,605,365]],
+   ['2','g',59,[0,345,245,60,345,245]]]},
   rt:{h:500,d:12,st:[[0,'적색 정지'],[4,'보행자 확인'],[7.2,'서행 우회전']],lb:[['정지선 · 횡단보도 앞 완전정지','r',494,[16,330,60,40,330,60]],
    ['보행자가 다 건너는지 확인','b',435,[42,330,60,71,330,60]],
    ['서행하며 우회전','g',282,[74,330,60,120,330,60]]]},
@@ -23372,64 +23365,64 @@ window.tbClassCopy=function(btn){
    ['갓길 보행 절대 금지','r',334,[0,330,75,34,330,75]],
    ['전원 가드레일 외측으로 이동','g',469,[37,420,440,74,420,440]],
    ['부상자 이동이 어려우면 차 안 대기 + 비상등 유지','b',774,[75,500,440,110,500,440]]]},
-  k1:{h:560,d:13,st:[[0,'4개 차로로 밀려듦'],[3.6,'사선 라바콘'],[8.4,'3개 차로만 들어감']],lb:[['4개 차로가 한꺼번에 밀고 들어감','r',534,[2,460,50,36,460,50]],
-   ['정지선 5m 이상 앞부터 사선으로 바깥 직진차로 1개를 막음','y',931,[38,500,50,84,500,50]],
-   ['5m 이상','y',169,[72,687,283,96,687,283]],
-   ['라바콘이 끊고, 사람은 본다','g',446,[86,470,50,130,470,50]],
-   ['감독','g',103,[98,697,242,130,697,242]]]},
-  k2x:{h:620,d:9,st:[[0,'서로 밀고 들어감'],[3.6,'모두 멈춤']],lb:[['서로 가겠다고 밀고 들어감','b',435,[2,470,50,36,470,50]],
+  k1:{v:2,h:560,d:15,st:[[0,'4개 차로로 밀려듦'],[4,'사선 라바콘'],[9.2,'3개 차로만 들어감']],lb:[['4개 차로가 한꺼번에 밀고 들어감','r',534,[2,460,50,40,460,50]],
+   ['정지선 5m 이상 앞부터 사선으로 바깥 직진차로 1개를 막음','y',931,[42,500,50,92,500,50]],
+   ['5m 이상','y',169,[96,687,283,120,687,283]],
+   ['라바콘이 끊고, 사람은 본다','g',446,[94,470,50,150,470,50]],
+   ['감독','g',103,[122,697,242,150,697,242]]]},
+  k2x:{v:2,h:620,d:9,st:[[0,'서로 밀고 들어감'],[3.6,'모두 멈춤']],lb:[['서로 가겠다고 밀고 들어감','b',435,[2,470,50,36,470,50]],
    ['교차로 중앙이 점령되면 모든 방향이 동시에 멈춤','r',767,[38,500,50,90,500,50]]]},
-  k2o:{h:620,d:14,st:[[0,'안을 비워 둠'],[2.4,'한 방향이 지나감'],[8.8,'다음 방향이 지나감']],lb:[['정지선 앞에서 기다려 교차로 안을 비워 둠','g',665,[2,500,50,24,500,50]],
+  k2o:{v:2,h:620,d:14,st:[[0,'안을 비워 둠'],[2.4,'한 방향이 지나감'],[8.8,'다음 방향이 지나감']],lb:[['정지선 앞에서 기다려 교차로 안을 비워 둠','g',665,[2,500,50,24,500,50]],
    ['안이 비어 있어 한 방향이 지나감','g',521,[26,480,50,86,480,50]],
    ['다 빠진 뒤 다음 방향이 지나감','g',487,[90,480,50,140,480,50]]]},
-  k3:{h:560,d:14,st:[[0,'빠지는 쪽이 밀림'],[3.4,'조인다'],[9,'빠지면 푼다']],lb:[['빠지는 쪽이 밀려 더 들어갈 자리가 없음','r',632,[2,480,50,34,480,50]],
-   ['조인다: 라바콘으로 차로를 줄여 유입을 줄임','y',703,[36,500,50,90,500,50]],
-   ['푼다: 빠지면 라바콘을 걷어 다시 들여보냄','g',669,[92,500,50,140,500,50]],
-   ['유입','',103,[106,339,405,140,339,405]],
-   ['유출','',103,[106,698,192,140,698,192]]]},
-  k4:{h:560,d:14,st:[[0,'수신호'],[4.6,'라바콘'],[9.4,'밤에도 그대로']],lb:[['수신호: 사람은 지치고 차 앞에 서야 한다','r',645,[2,480,50,46,480,50]],
-   ['라바콘: 지치지 않고, 항의받지 않는다','g',603,[48,368,50,94,368,50]],
-   ['순회 감독','b',180,[70,827,35,84,771,35,92,733,46]],
-   ['24시간 선다','g',225,[96,480,50,140,480,50]]]},
-  k5:{h:560,d:13.5,st:[[0,'신호'],[3.6,'수신호'],[7.2,'라바콘'],[10.8,'결과는 같다']],lb:[['신호로 끊든: 녹색을 짧게','b',414,[2,420,50,36,420,50]],
-   ['수신호로 끊든: 손으로 세움','b',448,[38,420,50,72,420,50]],
-   ['라바콘으로 막든: 차로를 좁힘','b',482,[74,430,50,108,430,50]],
-   ['교차로에 들어가는 차가 줄어드는 점은 셋이 같다','g',767,[110,500,50,135,500,50]]]},
-  k6o:{h:600,d:8.8,st:[[0,'분기점보다 앞에서'],[3.8,'스스로 빠짐']],lb:[['라바콘으로 분기점보다 앞에서 줄을 세움','y',647,[0,500,50,38,500,50]],
-   ['분기점','',137,[0,580,254,88,580,254]],
-   ['앞이 밀리는 것을 보고 우회할 차가 스스로 빠짐','g',742,[40,500,50,88,500,50]]]},
+  k3:{v:2,h:560,d:16,st:[[0,'빠지는 쪽이 밀림'],[3.8,'조인다'],[12,'빠지면 푼다']],lb:[['빠지는 쪽이 밀려 더 들어갈 자리가 없음','r',632,[2,480,50,38,480,50]],
+   ['조인다: 라바콘으로 차로를 줄여 유입을 줄임','y',703,[40,500,50,120,500,50]],
+   ['푼다: 빠지면 라바콘을 걷어 다시 들여보냄','g',669,[122,500,50,160,500,50]],
+   ['유입','',103,[132,339,405,160,339,405]],
+   ['유출','',103,[132,698,192,160,698,192]]]},
+  k4:{v:2,h:560,d:14.6,st:[[0,'수신호'],[4.6,'라바콘'],[9.8,'밤에도 그대로']],lb:[['수신호: 사람은 지치고 차 앞에 서야 한다','r',645,[2,480,50,46,480,50]],
+   ['라바콘: 지치지 않고, 항의받지 않는다','g',603,[48,368,50,98,368,50]],
+   ['순회 감독','b',180,[74,833,35,88,772,35,96,729,46]],
+   ['24시간 선다','g',225,[100,480,50,146,480,50]]]},
+  k5:{v:2,h:560,d:15.5,st:[[0,'신호'],[4,'수신호'],[8,'라바콘'],[12.4,'결과는 같다']],lb:[['신호로 끊든: 녹색을 짧게','b',414,[2,420,50,40,420,50]],
+   ['수신호로 끊든: 손으로 세움','b',448,[42,420,50,80,420,50]],
+   ['라바콘으로 막든: 차로를 좁힘','b',482,[82,430,50,124,430,50]],
+   ['교차로에 들어가는 차가 줄어드는 점은 셋이 같다','g',767,[126,500,50,155,500,50]]]},
+  k6o:{v:2,h:600,d:10,st:[[0,'분기점보다 앞에서'],[5,'스스로 빠짐']],lb:[['라바콘으로 분기점보다 앞에서 줄을 세움','y',647,[2,500,50,50,500,50]],
+   ['분기점','',137,[2,580,254,100,580,254]],
+   ['앞이 밀리는 것을 보고 우회할 차가 스스로 빠짐','g',742,[52,500,50,100,500,50]]]},
   k6x:{h:600,d:9,st:[[0,'분기점보다 뒤에서'],[4.2,'빠질 길이 없음']],lb:[['마지막 분기점보다 뒤에서 막음','y',503,[2,460,50,42,460,50]],
    ['분기점','',137,[2,387,331,90,387,331]],
    ['이미 분기점을 지난 차는 아무도 빠져나가지 못함','r',767,[44,500,50,90,500,50]]]},
   k7x:{h:520,d:8,st:[[0,'한 곳에 몰림'],[4,'멈춤']],lb:[['한 지점에서만 끊어 정체가 몰림','y',512,[2,470,46,40,470,46]],
    ['멈춘 차는 한 대도 보내지 못한다','r',521,[42,490,46,80,490,46]]]},
-  k7o:{h:520,d:8,st:[[0,'여러 곳에서 조금씩'],[4,'계속 움직임']],lb:[['상류 여러 지점에서 조금씩 끊음','y',512,[2,470,46,40,470,46]],
+  k7o:{v:2,h:520,d:8,st:[[0,'여러 곳에서 조금씩'],[4,'계속 움직임']],lb:[['상류 여러 지점에서 조금씩 끊음','y',512,[2,470,46,40,470,46]],
    ['느리게라도 계속 움직인다','g',426,[42,460,46,80,460,46]]]},
-  k8:{h:600,d:8,st:[[0,'네 방향이 몰림'],[4,'안이 막히면 전 방향 마비']],lb:[['4방향 동시 압력','r',280,[2,470,50,40,470,50]],
+  k8:{v:2,h:600,d:8,st:[[0,'네 방향이 몰림'],[4,'안이 막히면 전 방향 마비']],lb:[['4방향 동시 압력','r',280,[2,470,50,40,470,50]],
    ['교차로 안이 막히면 즉시 전 방향 마비','r',598,[42,500,50,80,500,50]],
    ['반포대로(남북)','',263,[4,164,221,80,164,221]],
    ['사평대로(동서)','',263,[4,164,565,80,164,565]],
    ['병원·고속터미널 유입','',365,[4,628,182,80,628,182]]]},
-  k9:{h:520,d:16,st:[[0,'차가 몰림'],[3.6,'상류부터 적색'],[12,'사이가 비워짐']],lb:[['일반 차량이 몰려 사이 구간이 가득 참','r',598,[2,480,46,36,480,46]],
+  k9:{v:2,h:520,d:16,st:[[0,'차가 몰림'],[3.6,'상류부터 적색'],[12,'사이가 비워짐']],lb:[['일반 차량이 몰려 사이 구간이 가득 참','r',598,[2,480,46,36,480,46]],
    ['상류 신호를 먼저 적색으로 바꿔 더 들여보내지 않음','y',810,[38,500,46,118,500,46]],
    ['경찰서 앞(상류)','',273,[4,415,304,160,415,304]],
    ['공소청 앞(하류)','',273,[4,638,168,160,638,168]],
    ['사이가 비워진 뒤 하류가 적색으로 바뀜','g',622,[120,500,46,160,500,46]]]},
-  k10:{h:520,d:14,st:[[0,'주차장 진입 대기'],[4,'먼 앞쪽 차로 축소'],[9.4,'줄이 풀림']],lb:[['주차장에 들어가려는 줄이 차로를 막음','r',613,[2,480,46,40,480,46]],
-   ['라바콘으로 먼 앞쪽에서 차로를 줄임','y',579,[42,480,46,92,480,46]],
-   ['들어오는 차가 줄어 대기 줄이 풀림','g',555,[96,470,46,140,470,46]],
-   ['주차장 진입로','',248,[4,746,174,140,746,174]]]},
-  fA:{h:540,d:17,st:[[0,'꼬리물기'],[5.6,'사선 라바콘'],[11,'꼬리끊기']],lb:[['지상으로 온 직진차가 꼬리를 물고 들어옴','r',656,[2,480,52,56,480,52]],
+  k10:{v:2,h:520,d:15,st:[[0,'주차장 진입 대기'],[4.2,'먼 앞쪽 차로 축소'],[8.8,'줄이 풀림']],lb:[['주차장에 들어가려는 줄이 차로를 막음','r',613,[2,480,46,42,480,46]],
+   ['라바콘으로 먼 앞쪽에서 차로를 줄임','y',579,[44,480,46,88,480,46]],
+   ['들어오는 차가 줄어 대기 줄이 풀림','g',555,[90,470,46,150,470,46]],
+   ['주차장 진입로','',248,[90,746,174,150,746,174]]]},
+  fA:{v:2,h:540,d:17,st:[[0,'꼬리물기'],[5.6,'사선 라바콘'],[11,'꼬리끊기']],lb:[['지상으로 온 직진차가 꼬리를 물고 들어옴','r',656,[2,480,52,56,480,52]],
    ['정지선 5m 이상 앞부터 사선으로 1개 차로를 미리 막음','y',864,[58,500,52,110,500,52]],
-   ['5m 이상','y',169,[92,285,421,110,285,421]],
+   ['5m 이상','y',169,[92,551,213,110,551,213]],
    ['생긴 공간에서 안전하게 꼬리끊기','g',536,[112,420,52,170,420,52]]]},
-  fB:{h:540,d:16,st:[[0,'좌회전이 몰림'],[5,'양쪽 라바콘'],[10,'서행 유도']],lb:[['삼호가든 쪽 좌회전이 한꺼번에 몰림','r',579,[2,460,52,50,460,52]],
+  fB:{v:2,h:540,d:16,st:[[0,'좌회전이 몰림'],[5,'양쪽 라바콘'],[10,'서행 유도']],lb:[['삼호가든 쪽 좌회전이 한꺼번에 몰림','r',579,[2,460,52,50,460,52]],
    ['좌회전 2개 차로 양쪽을 살짝 좁게 막음','y',620,[52,480,52,100,480,52]],
    ['속도가 줄어 조금씩 나누어 들어감','g',546,[102,440,52,160,440,52]]]},
-  fC:{h:560,d:17,st:[[0,'서로 엉킴'],[5.6,'사선 라바콘'],[11,'앞 사거리로 빠짐']],lb:[['우회전 차와 백화점 가는 직진 차가 서로 엉킴','r',708,[2,500,52,56,500,52]],
+  fC:{v:2,h:560,d:17,st:[[0,'서로 엉킴'],[5.6,'사선 라바콘'],[11,'앞 사거리로 빠짐']],lb:[['우회전 차와 백화점 가는 직진 차가 서로 엉킴','r',708,[2,500,52,56,500,52]],
    ['라바콘을 사선으로 놓아 우회전 자리를 확보','y',690,[58,500,52,110,500,52]],
    ['우회전 차가 앞 사거리로 빠져나감','g',546,[112,460,52,170,460,52]]]},
-  fD:{h:560,d:18,st:[[0,'차량 폭증'],[4.4,'꽉 찬 사거리'],[9.2,'좌회전 2개 차로 차단'],[14,'빈 사거리']],lb:[['반포대교에서 온 차가 몰림','b',435,[2,420,52,44,420,52]],
+  fD:{v:2,h:560,d:18,st:[[0,'차량 폭증'],[4.4,'꽉 찬 사거리'],[9.2,'좌회전 2개 차로 차단'],[14,'빈 사거리']],lb:[['반포대교에서 온 차가 몰림','b',435,[2,420,52,44,420,52]],
    ['빠져나갈 길이 막혀 사거리 안에 갇힘','r',589,[46,500,52,92,500,52]],
    ['차량 폭증 때, 고가 밑 좌회전 2개 차로를 막음','g',717,[94,500,52,140,500,52]],
    ['들어오는 양이 줄어 옆 방향이 지나감','g',589,[142,500,52,180,500,52]]]},
@@ -23452,7 +23445,37 @@ window.tbClassCopy=function(btn){
    ['일단 안전한 곳으로 옮기는 게 본인과 모두를 위한 겁니다”','b',899,[78,500,48,112,500,48]],
    ['이동·임시견인은 처벌이 아니라 안전 조치다','g',696,[55,500,508,112,500,508]]]},
   osd:{v:2,h:460,d:10,k:2,lb:[['이동(move-over)','g',317,[3,520,44,100,520,44]],
-   ['조수석 접근','b',214,[8,800,330,100,800,330]]]}};
+   ['조수석 접근','b',214,[8,800,330,100,800,330]]]},
+  dog:{v:2,h:560,d:13.6,k:2,lb:[['불꽃신호기','r',205,[3,587,525,72,587,525]],
+   ['150m','y',137,[3,364,438,72,364,438]],
+   ['100m','y',137,[3,517,294,72,517,294]],
+   ['50m','y',115,[3,565,239,72,565,239]],
+   ['2개 차로 차단 · 감속','',348,[3,330,44,72,330,44]],
+   ['순찰차 방패','b',214,[74,453,214,136,453,214]],
+   ['못 움직이는 사고차','r',325,[74,775,348,136,775,348]],
+   ['사람은 가드레일 밖','g',325,[74,288,452,136,288,452]]]},
+  hs1:{v:2,h:560,d:14,k:2,lb:[['순찰차는 뒤에 비스듬히, 경광등 켜고','b',590,[3,470,50,54,470,50]],
+   ['차가 스스로 움직일 수 있는지 먼저 봄','b',598,[56,460,50,80,460,50]],
+   ['못 옮길 때만, 먼 뒤쪽부터 라바콘','y',532,[82,420,50,140,420,50]]]},
+  hs2:{v:2,h:560,d:11.6,k:2,lb:[['다친 사람부터. 119 요청','r',413,[3,360,50,52,360,50]],
+   ['구급차 들어올 길을 비워 둠','g',444,[54,400,50,116,400,50]]]},
+  hs3:{v:2,h:560,d:12,k:2,lb:[['블랙박스가 있는지 먼저 확인','b',469,[2,330,50,38,330,50]],
+   ['블랙박스','y',171,[8,635,168,37,635,168]],
+   ['필요하면 사진. 멀리서, 그리고 가까이','b',601,[40,490,50,80,490,50]],
+   ['바퀴 자리를 표시하고 바로 옮김','y',512,[82,390,50,120,390,50]]]},
+  hs4:{v:2,h:560,d:12.6,k:2,lb:[['움직일 수 있으면 바로 가차로(길 가장자리)로','g',715,[3,480,50,78,480,50]],
+   ['차로를 바로 터 주고, 이야기는 보도에서','b',633,[80,450,50,126,450,50]]]},
+  hs5:{v:2,h:560,d:10.4,k:2,lb:[['따로 듣고, 누구 잘못인지 단정하지 않음','r',633,[3,470,50,52,470,50]],
+   ['비용 · 권리 · 보험 안내','g',384,[54,340,50,104,340,50]]]},
+  hs6:{v:2,h:560,d:10.4,k:2,lb:[['교통조사계 도착','b',282,[3,260,50,48,260,50]],
+   ['현장 · 채증 · 진술을 넘기고 인계','g',528,[50,430,50,104,430,50]]]},
+  sq:{v:2,h:560,d:24.8,st:[[0,'블랙박스'],[3.8,'사진'],[7.4,'가차로'],[14.6,'차로 열기'],[17.8,'못 옮기면'],[20.4,'라바콘']],lb:[['블랙박스가 있는지 먼저 확인','b',469,[2,330,50,38,330,50]],
+   ['필요하면 사진. 멀리서, 그리고 가까이','b',601,[40,490,50,74,490,50]],
+   ['움직일 수 있으면 바로 가차로(길 가장자리)로','g',715,[76,480,50,146,480,50]],
+   ['차로를 바로 터 주고, 이야기는 보도에서','b',633,[148,450,50,178,450,50]],
+   ['차가 스스로 움직일 수 있는지 먼저 봄','b',598,[180,460,50,204,460,50]],
+   ['못 옮길 때만, 먼 뒤쪽부터 라바콘','y',532,[206,420,50,248,420,50]],
+   ['블랙박스','y',171,[8,635,168,37,635,168]]]}};
  function t3vPos(p,t){ var n=p.length, i; if(p[0]>t||t>p[n-3]) return null; for(i=3;i<n;i+=3) if(p[i]>=t){ var u=(t-p[i-3])/((p[i]-p[i-3])||1); return [p[i-2]+(p[i+1]-p[i-2])*u, p[i-1]+(p[i+2]-p[i-1])*u]; } return [p[n-2],p[n-1]]; }
  function t3v(k,skip){ var V=T3V[k], f=V.f||36, hh=Math.round(f*1.44);
   return '<div class="t3 t3v'+(V.st?'':' lo')+(V.f?' dn':'')+'" data-t3v="'+k+'" style="aspect-ratio:1000/'+V.h+';background-image:url(dm/tv-'+k+'-p-v'+(V.v||1)+'.webp)"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" onerror="t3vOff(this.parentNode)"></video>'
@@ -24112,9 +24135,9 @@ window.tbClassCopy=function(btn){
  /* v25.11 — 사고처리 허브 설명 그림(형님 2026-11-24 「사고처리 허브칸도 설명이 너무 없어 모션이나 이미지로」). 그림 속 글·숫자는 그 칸 글에 있는 것만 · 새 형제 요소만 · 움직임 줄이기면 자동 넘김 없음 */
  var HS_SC=[1,2,3,4,5,6].map(function(n){ return '<div class="hs-s s'+n+'">'+t3('hs'+n)+'</div>'; });
  var hsT=null, hsI=0;
- function hsPaint(th,k){ var st=th.__st, n=st.length; hsI=((k%n)+n)%n; th.setAttribute('data-s',String(hsI+1)); [].forEach.call(document.querySelectorAll('#page-acc_hub .sx-hero[data-k=hub] .sx-nd'),function(b,i){ b.classList.toggle('cur',i===hsI); });   /* v26.53 위 단계 띠와 아래 장면을 한 걸음으로 — 따로 돌아 「2 구호」인데 장면은 「1 안전」이었다 */ var h=st[hsI].querySelector('h5'), pp=st[hsI].querySelector('p'), t=(h?h.textContent:'').replace(/[▸▶]/g,'').trim(), d=(pp?pp.textContent:'').split('→')[0].trim();
+ function hsPaint(th,k){ var st=th.__st, n=st.length; hsI=((k%n)+n)%n; th.setAttribute('data-s',String(hsI+1)); th.__at=Date.now(); var hv=th.querySelector('.hs-s.s'+(hsI+1)+' video'); if(hv&&hv.currentTime) hv.currentTime=0; [].forEach.call(document.querySelectorAll('#page-acc_hub .sx-hero[data-k=hub] .sx-nd'),function(b,i){ b.classList.toggle('cur',i===hsI); });   /* v26.53 위 단계 띠와 아래 장면을 한 걸음으로 — 따로 돌아 「2 구호」인데 장면은 「1 안전」이었다 */ var h=st[hsI].querySelector('h5'), pp=st[hsI].querySelector('p'), t=(h?h.textContent:'').replace(/[▸▶]/g,'').trim(), d=(pp?pp.textContent:'').split('→')[0].trim();
    th.querySelector('.hs-cap b').textContent=t; th.querySelector('.hs-cap span').textContent=d; th.querySelector('.hs-n').textContent=(hsI+1)+' / '+n; th.querySelector('.hs-stage').setAttribute('aria-label',t+' — '+d+' · 누르면 그 단계로'); }
- function hsRun(th){ clearInterval(hsT); hsT=null; if(coRotRM) return; hsT=setInterval(function(){ try{ if(!th.isConnected||!th.offsetHeight){ clearInterval(hsT); hsT=null; return; } if(document.hidden||th.getBoundingClientRect().bottom<0) return; hsPaint(th,hsI+1); }catch(e){ __tbq(e,1416); } },3500); }
+ function hsRun(th){ clearInterval(hsT); hsT=null; if(coRotRM) return; hsT=setInterval(function(){ try{ if(!th.isConnected||!th.offsetHeight){ clearInterval(hsT); hsT=null; return; } if(document.hidden||th.getBoundingClientRect().bottom<0) return; var V=T3V['hs'+(hsI+1)]; if(Date.now()-(th.__at||0)<(V?V.d*1000:3500)) return; hsPaint(th,hsI+1); }catch(e){ __tbq(e,1416); } },500); }
  function hsArt(){ var pg=document.getElementById('page-acc_hub'); if(!pg) return;
   var st=[].slice.call(pg.querySelectorAll('.report-step')), need=['안전·2차사고 방지','인명피해 판별','채증','신속 이동','당사자 안내','처리·인계'];
   if(st.length>=6&&!pg.querySelector('.hs-th')&&need.every(function(w,i){ var h=st[i].querySelector('h5'); return !!h&&h.textContent.indexOf(w)>=0; })&&stHas(st[1],['119'])&&stHas(st[3],['안전지대'])&&stHas(st[4],['과실 단정 금지','비용·권리','보험'])&&stHas(st[5],['교통조사계'])&&stHas(st[0],['대각선'])){
