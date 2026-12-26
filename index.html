@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.73 · 2026.12.26)
+ T-Book 코드 계약서  ver.2  (v26.74 · 2026.12.26)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -42,11 +42,11 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.26 실측)
-   398.8만자 / 33,770줄 · script 122개 · style 32개(전부 head) · !important 1194개
+   398.9만자 / 33,780줄 · script 122개 · style 32개(전부 head) · !important 1194개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.73 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.74 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -157,7 +157,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.73 (2026 전국 공용판)</title>
+<title>T-Book v26.74 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -7755,7 +7755,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.73</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.74</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -12302,7 +12302,7 @@ AI는 아는 척을 잘한다.<br>
 
 
 
-</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.73</b> (2026.12.26) — <b>차를 옮긴 뒤 확인할 세 가지를 넣었습니다</b>(형님 「안전한곳으로 이동후 운전면허증 확인 종합보험 가입여부 확인 음주여부 확인도하지」). 「사고 처리 순서」 영상과 허브 5단계 영상에 보도에서 운전면허증·종합보험 가입·음주 여부를 확인하는 대목을 이어 붙였고, 허브 5단계 글과 행동 카드 세 장(경미·추돌·고장차량)도 같은 순서로 맞췄습니다. <b>사고처리와 현장대응, 전용도로, 출근 안전 화면의 옛 입체 그림을 실제 도로 영상으로 바꿨습니다</b>(형님 「사고처리와 현장대응도 영상을 만들어서 넣자 특히 기존에 있는것들은 현실적으로 리얼리스틱하게」 · 「나머지 계속진행」). 글만 있던 멘트·고강도 상황 칸에는 영상을 새로 얹었습니다. 그 밖의 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.72</b> (2026.12.26) — <b>메뉴 첫 화면부터 설명 영상과 움직이는 도표를 넣고, 법이 바뀐 글 아홉 가지를 고쳤습니다</b>(형님 「홈화면 버튼을 눌러서 들어가는 첫화면 부분부터 모두 진행」, 「12대 중과실의 경우 영상으로 보여주며 어떻게 행동하고 어떻게 되는지도 영상으로」, 「1, 2, 3 모두 해줘」). 12대 중과실 열두 항목은 이렇게 위반한다 · 이런 일이 난다 · 이렇게 처리된다 순서의 영상으로, 보고 · 현장심리 · 서류작성 · 법령자료 · 단속 · 신호 칸에도 영상이 붙었습니다. 사람이 다치는 모습은 부딪히기 전에 끊었습니다. 보고 첫 화면은 입력칸이 먼저입니다. 글만 있던 350칸에는 그 칸의 글로 만든 움직이는 도표를 넣었습니다. 면허정지 중 원동기 운전, 친족 사이 절도, 신분 속이기, 긴급자동차 종류, 면허별 운전 차량, 경부고속도로 서울시 구간처럼 지금 법이나 공개 자료와 다르던 아홉 가지는 원문을 보고 고쳤습니다. 나머지 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.71</b> (2026.12.26) — <b>공개된 영상 속 자리와 움직임을 고쳤습니다</b>(형님 「교통신호등 기둥이 도로 한가운데 위치하는것은 잘못」, 「안전을 위해 도로 우측으로 정차하여 단속을 하여야」, 「역주행을 하는 모습이 보여지나」). 교차로 영상의 신호등 기둥과 가로등은 보도 위로 옮겼고, 우회전하는 차가 모퉁이에서 뒤로 도는 오류를 없앴습니다. 「접촉과 엄호」는 두 차를 도로 오른쪽 가장자리에 세우고 경찰관이 보도 쪽에서 움직이도록, 비언어 신호 영상은 운전자가 보도에 서도록 다시 찍었습니다. 사고처리 허브에는 사고 처리 순서 영상을 새로 넣었습니다(형님 「블랙박스 유무 확인후 필요시 사진촬영후 즉시 … 가차로로 이동 … 안될시만 라바콘으로 안전조치」). 여섯 단계의 장면도 이 순서에 맞춰 실제 도로 영상으로 바꿨습니다. 펼친 화면에서 비언어 신호 영상의 아래쪽이 어긋나 보이던 것도 고쳤습니다. 글도 같은 순서로 세 곳을 고쳤습니다(형님 「글까지 넣어 공개해줘」): 사고처리 허브 3단계 「채증」, 4단계 「물피면 신속 이동」, 신임자 FAQ Q2 고장차량 처리 순서. 조문과 전화번호는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.70</b> (2026.12.26) — <b>실무노트 예문 한 칸을 ○○ 표기로 다듬었습니다</b>(형님 「가리고 먼저 공개해줘」). 다른 글과 화면은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.69</b> (2026.12.26) — <b>교통근무의 「도로교통법의 목적」 화면을 실제 도로 영상과 그림으로 바꿨습니다</b>(형님 「이쪽도 영상과 이미지 모션으로」 · 「병합하고 공개 진행 … 영상표현 매우좋아」). 저울 자리에는 차를 도로 오른쪽 가장자리에 붙여 세우고 순찰차가 뒤에서 받치는 단속 장면이, 「미리 막고 · 바로잡고 · 수습」 세 칸에는 라바콘 통제 · 단속 · 채증 영상이 돕니다(형님 「안전을 위해 도로 우측으로 정차하여 단속」). 운전자에게 말하는 장면 둘, 인수인계, 오피서 세이프티도 영상으로, 장구와 출근 점검 · 컨디션 칸은 사진 같은 그림으로 바꿨습니다. 본문 문장과 누르는 단추는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.68</b> (2026.12.26) — <b>교차로 화면을 실제 간선도로 모습의 영상으로 다시 만들었습니다</b>(형님 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 교통관리 › 교차로의 그림이 모두 편도 4차로 도로에서 찍은 영상과 장면 사진으로 바뀌었고, 영상마다 지금 무슨 일인지 · 라바콘을 어디에 왜 놓는지 · 그 뒤 무엇이 달라지는지 세 줄이 붙었습니다. 라바콘은 정지선 5m 이상 앞에서 사선으로 바깥 직진차로 1개를 막고 우회전 전용차로는 열어 둔 모습입니다. 서울성모병원사거리 · 신세계백화점 앞 · 고속터미널사거리는 실제 차로 모양으로 만든 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
+</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.74</b> (2026.12.26) — <b>「자주 단속하는 20항목」에 남아 있던 옛 그림 15칸을 모두 실제 도로 영상으로 바꿨습니다</b>(형님 「나머지 계속진행」). 보행자 보호·끼어들기·휴대전화·고장 조치(낮과 밤)·속도측정·짙은 선팅은 새로 찍었고, 신호위반·중앙선·안전거리·지정차로·진로변경·유턴·시비·꽁초·전조등은 같은 뜻으로 이미 찍어 둔 영상을 함께 씁니다(파일은 늘지 않습니다). 우회전 일시정지·꼬리물기·갓길 대피 영상도 편도 4차로와 우회전 전용차로로 다시 찍었습니다. 우회전 차는 보행자가 보도에 오른 뒤에 출발합니다. 통신이 끊긴 곳에서 볼 멈춘 그림을 미리 받는 일이 v26.68부터 첫 그림에서 멈춰 있던 것을 고쳤고, 이 받기는 휴대전화 데이터에서는 하지 않습니다. 기기 글꼴에 따라 긴 이름표 글이 흰 칸 가장자리에 닿던 것도 칸 안에 맞췄습니다. 칸의 글과 숫자는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.73</b> (2026.12.26) — <b>차를 옮긴 뒤 확인할 세 가지를 넣었습니다</b>(형님 「안전한곳으로 이동후 운전면허증 확인 종합보험 가입여부 확인 음주여부 확인도하지」). 「사고 처리 순서」 영상과 허브 5단계 영상에 보도에서 운전면허증·종합보험 가입·음주 여부를 확인하는 대목을 이어 붙였고, 허브 5단계 글과 행동 카드 세 장(경미·추돌·고장차량)도 같은 순서로 맞췄습니다. <b>사고처리와 현장대응, 전용도로, 출근 안전 화면의 옛 입체 그림을 실제 도로 영상으로 바꿨습니다</b>(형님 「사고처리와 현장대응도 영상을 만들어서 넣자 특히 기존에 있는것들은 현실적으로 리얼리스틱하게」 · 「나머지 계속진행」). 글만 있던 멘트·고강도 상황 칸에는 영상을 새로 얹었습니다. 그 밖의 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.72</b> (2026.12.26) — <b>메뉴 첫 화면부터 설명 영상과 움직이는 도표를 넣고, 법이 바뀐 글 아홉 가지를 고쳤습니다</b>(형님 「홈화면 버튼을 눌러서 들어가는 첫화면 부분부터 모두 진행」, 「12대 중과실의 경우 영상으로 보여주며 어떻게 행동하고 어떻게 되는지도 영상으로」, 「1, 2, 3 모두 해줘」). 12대 중과실 열두 항목은 이렇게 위반한다 · 이런 일이 난다 · 이렇게 처리된다 순서의 영상으로, 보고 · 현장심리 · 서류작성 · 법령자료 · 단속 · 신호 칸에도 영상이 붙었습니다. 사람이 다치는 모습은 부딪히기 전에 끊었습니다. 보고 첫 화면은 입력칸이 먼저입니다. 글만 있던 350칸에는 그 칸의 글로 만든 움직이는 도표를 넣었습니다. 면허정지 중 원동기 운전, 친족 사이 절도, 신분 속이기, 긴급자동차 종류, 면허별 운전 차량, 경부고속도로 서울시 구간처럼 지금 법이나 공개 자료와 다르던 아홉 가지는 원문을 보고 고쳤습니다. 나머지 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.71</b> (2026.12.26) — <b>공개된 영상 속 자리와 움직임을 고쳤습니다</b>(형님 「교통신호등 기둥이 도로 한가운데 위치하는것은 잘못」, 「안전을 위해 도로 우측으로 정차하여 단속을 하여야」, 「역주행을 하는 모습이 보여지나」). 교차로 영상의 신호등 기둥과 가로등은 보도 위로 옮겼고, 우회전하는 차가 모퉁이에서 뒤로 도는 오류를 없앴습니다. 「접촉과 엄호」는 두 차를 도로 오른쪽 가장자리에 세우고 경찰관이 보도 쪽에서 움직이도록, 비언어 신호 영상은 운전자가 보도에 서도록 다시 찍었습니다. 사고처리 허브에는 사고 처리 순서 영상을 새로 넣었습니다(형님 「블랙박스 유무 확인후 필요시 사진촬영후 즉시 … 가차로로 이동 … 안될시만 라바콘으로 안전조치」). 여섯 단계의 장면도 이 순서에 맞춰 실제 도로 영상으로 바꿨습니다. 펼친 화면에서 비언어 신호 영상의 아래쪽이 어긋나 보이던 것도 고쳤습니다. 글도 같은 순서로 세 곳을 고쳤습니다(형님 「글까지 넣어 공개해줘」): 사고처리 허브 3단계 「채증」, 4단계 「물피면 신속 이동」, 신임자 FAQ Q2 고장차량 처리 순서. 조문과 전화번호는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.70</b> (2026.12.26) — <b>실무노트 예문 한 칸을 ○○ 표기로 다듬었습니다</b>(형님 「가리고 먼저 공개해줘」). 다른 글과 화면은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.69</b> (2026.12.26) — <b>교통근무의 「도로교통법의 목적」 화면을 실제 도로 영상과 그림으로 바꿨습니다</b>(형님 「이쪽도 영상과 이미지 모션으로」 · 「병합하고 공개 진행 … 영상표현 매우좋아」). 저울 자리에는 차를 도로 오른쪽 가장자리에 붙여 세우고 순찰차가 뒤에서 받치는 단속 장면이, 「미리 막고 · 바로잡고 · 수습」 세 칸에는 라바콘 통제 · 단속 · 채증 영상이 돕니다(형님 「안전을 위해 도로 우측으로 정차하여 단속」). 운전자에게 말하는 장면 둘, 인수인계, 오피서 세이프티도 영상으로, 장구와 출근 점검 · 컨디션 칸은 사진 같은 그림으로 바꿨습니다. 본문 문장과 누르는 단추는 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.68</b> (2026.12.26) — <b>교차로 화면을 실제 간선도로 모습의 영상으로 다시 만들었습니다</b>(형님 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 교통관리 › 교차로의 그림이 모두 편도 4차로 도로에서 찍은 영상과 장면 사진으로 바뀌었고, 영상마다 지금 무슨 일인지 · 라바콘을 어디에 왜 놓는지 · 그 뒤 무엇이 달라지는지 세 줄이 붙었습니다. 라바콘은 정지선 5m 이상 앞에서 사선으로 바깥 직진차로 1개를 막고 우회전 전용차로는 열어 둔 모습입니다. 서울성모병원사거리 · 신세계백화점 앞 · 고속터미널사거리는 실제 차로 모양으로 만든 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
 
 <p class="u-fs13" style="line-height:1.95"><b>v26.66</b> (2026.12.25) — <b>설명 영상 다섯 장면을 새로, 글만 있던 칸에는 절차 그림과 도표를</b>(형님 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 우회전 일시정지 · 갓길 보행 금지와 가드레일 밖 대피 · 비언어 신호 세 가지를 새로 넣었습니다. 순찰차가 나오는 장면은 실제 순찰차(아이오닉 5 · 쏘나타) 모습으로 다시 찍어 다음 판에 넣습니다. 법령DB 카드도 해당하는 장면이 있으면 펼칠 때 함께 나옵니다.<br><b>글만 있던 칸 165곳에 절차 그림과 도표</b>가 붙었습니다(서류 · 지역경찰 · 계절대비 · 교통시설 · 교육 · 민원 · 배상청구 · 판례 · 실무노트 등). 그림 속 말은 <b>그 칸 본문에 있는 글만</b> 쓰고, 본문이 바뀌어 맞지 않으면 그림이 스스로 빠집니다.<br>판례 카드에서 굵은 글씨 표시가 「&lt;b&gt;」 글자로 보이던 것을 고쳤습니다. 본문 글은 그대로입니다.</p>
 <p class="u-fs13" style="line-height:1.95"><b>v26.65</b> (2026.12.25) — <b>설명 그림을 실제 도로 현장처럼 · 없던 곳에는 새로</b>(형님 「설명 해준 부분 영상과 이미지 모션으로 더 다듬어줘」 「내용을 설명하는 이미지 모션 리얼리스틱하게 개선」 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 아스팔트 · 차 칠 · 유리 · 풀과 나무 · 햇빛까지 실제처럼 찍은 영상으로 바꿉니다. <b>2차사고 현장 배치는 실제 거리 그대로</b> 사고 지점에서 뒤로 150m를 물러나며 순찰차 방패 → 50·100·150m 라바콘 → 2개 차로 → 밤의 불꽃신호기 → 가드레일 밖 차례로 보여 줍니다(라바콘은 알아보기 쉽게 조금 키웠습니다). 그림을 누르면 멈추고, 아래 칸이 있는 영상은 칸을 누르면 그 대목부터 나옵니다. <b>그림 속 글은 옛 그림의 글 그대로</b>이고, 새 장면의 글은 그 칸 본문에 있는 것만 씁니다. 화면에 보일 때만 받고(소리 없음), 통신이 끊긴 곳 · 움직임 줄이기 · 데이터 절약에서는 멈춘 그림이 나옵니다.<br><b>음주측정거부 기준을 지금 지침으로 맞췄습니다</b>(형님 「측정거부 문구 수정」). 화면마다 「10분 간격 3회 · 30분」과 「5분 간격 3회 · 15분」이 섞여 있던 것을 <b>5분 간격 3회 이상 · 최초 요구로부터 15분 이상</b>으로 모았습니다(같은 앱의 단속 요령 · 2019 실무노트 · 2017. 4. 11. 시행 보도와 대조). 현장에서 보통 5분 간격으로 4번, 25분쯤 걸린다는 것은 <b>실무 예</b>로 따로 적었습니다. 대법원 판결 원문에 적힌 10분 · 30분은 그때 지침이라 <b>원문 그대로 두고</b> 설명에 지금 기준을 붙였습니다.<br><b>「현장대응멘트」 이름을 「현장대응」으로 줄였습니다</b>(형님 「현장대응으로만 하자」). 탭 · 단추 · 안내 · 읽어 주기 목록의 이름만 바뀌고 멘트와 기능은 그대로입니다. 예전 이름으로 쳐도 찾아집니다.</p>
@@ -12335,7 +12335,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.73 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.74 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -12376,7 +12376,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.73</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.74</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -13360,7 +13360,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.73';
+const APP_VERSION='v26.74';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -17703,7 +17703,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.73 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.74 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
@@ -23304,37 +23304,21 @@ window.tbClassCopy=function(btn){
  /* v25.02 — 철칙 화면에 「2개 차로를 막는다」가 있으면 라바콘이 두 차로를 막는 그림(형님 현장 기준) */
  function sxTwoLane(){ var pg=document.getElementById('page-sop_dogma'); return !!pg&&(pg.textContent||'').indexOf('2개 차로를 막는다')>=0; }
  /* v26.58 — 설명 그림을 입체로(형님 2026-12-25 「중요성에 따라 3d로 · 해상도와 이해도를 높여줘」). 게임의 차·사람으로 장면을 찍어 dm/t3-*.webp 로 굽고, 이름표만 여기서 또렷한 글자로 얹는다(옛 그림의 글 그대로).
-    움직임을 줄인 기기는 멈춘 한 장. T3 = 장면:[높이(폭 1000), [글, 가운데 x, 가운데 y, 색(r g b y), 칸 폭]…, 글자 크기(없으면 36)] — 만드는 틀 = 12_티북패치기록/입체설명_20261225 */
- var T3={
-  lv1:[500,[['정지선',247,429,'',133],['황색에 정지선을 넘어 진입해도 위반',670,469,'r',617]]],
-  lv19:[412,[['앞차가 갑자기 정지해도 피할 수 있는 거리',500,58,'b',715],['조문에 숫자가 없다 — 속도·간격이 보이는 영상으로',500,359,'r',872]]],
-  lv2:[425,[['황색 실선·점선·복선 모두 중앙선',500,95,'',558],['반대차로에 차체 일부라도 들어가면 침범',500,340,'r',689]]],
-  lv3:[500,[['횡단보도 앞(정지선)에서 일시정지',297,142,'b',581],['통행하려고 하는 때도',806,455,'g',375]]],
-  lv6:[412,[['정지·서행 중인 줄',212,325,'b',316],['맨 앞에서 밀고 들어오기',718,113,'r',424]]],
-  lw10:[500,[['① 차를 세워둔 채 ② 시비·다툼 ③ 다른 차마의 통행 방해',446,114,'r',880],['먼저 차를 갓길로 빼게 하고 그 뒤에 조사한다',500,471,'g',700]],33],
-  lw11:[500,[['낮 삼각대 하나, 밤은 삼각대 + 섬광·불꽃 둘',500,129,'y',741],['후방에서 확인 가능한 위치',236,409,'r',460],['차 밖 안전지대로 대피',800,469,'g',388]]],
-  lw12:[500,[['동승자가 던져도 범칙금 5만원',445,154,'b',519],['밖으로 물건을 던지는 행위',528,460,'r',460]]],
-  lw13:[500,[['속도측정 장비로 잰 값이 있어야 단속',679,168,'b',630],['눈으로 보고 단속하지 않는다',254,389,'r',496]]],
-  lw15:[500,[['「방해할 우려」가 요건',301,122,'b',411],['차들이 오가는 구간에서 차 사이로 유턴',500,424,'r',666]]],
-  lw17:[500,[['앞면 70%',781,202,'r',179],['운전석 좌우 옆면 40%',360,439,'y',385],['뒷좌석 옆면·뒷유리는 이 조문 대상이 아니다',440,76,'',751]]],
-  lw18:[412,[['밤(해가 진 후부터 해가 뜨기 전까지)',500,73,'y',620],['밤에 전조등을 끈 채 주행 → 61호 2만',500,339,'r',653]]],
-  lw4:[500,[['왼쪽 차로 승용·경형~중형 승합',317,109,'b',532],['오른쪽 차로 대형승합·화물',258,357,'g',460],['지정 차로보다 오른쪽은 언제나 가능',500,417,'',617],['시내 편도 2차로에서 1톤 화물이 1차로 주행 → 위반',500,473,'r',882]]],
-  lw5:[425,[['뒤차가 급제동·급조향했는지가 핵심',365,91,'b',604],['정상 통행에 장애를 줄 우려',652,359,'r',473]]],
-  lw8:[500,[['「정지하고 있는 경우」 예외',254,370,'b',496],['출발 이후 구간만 위반',577,469,'r',388]]],
-  osd:[300,[]],};
- /* 통신이 끊긴 곳 — 움직이는 그림을 못 받으면 멈춘 한 장으로. 멈춘 그림(모두 3MB쯤)은 앱이 한가할 때 한 장씩 미리 받아 저장본(sw.js)에 남긴다 · 데이터 절약을 켠 기기에서는 받지 않는다 */
- window.t3Off=function(im){ im.onerror=null; var s=im.src.replace(/-v1\.webp$/,'-s-v1.webp'); if(s!==im.src) im.src=s; };
- function t3Warm(){ var c=navigator.connection||{}, ks=Object.keys(T3).concat(Object.keys(T3V).map(function(k){ return 'tv-'+k+(T3V[k].st?'-s':'-p'); })), i=0; if(!navigator.serviceWorker||!navigator.serviceWorker.controller||navigator.onLine===false||c.saveData||/2g/.test(c.effectiveType||'')) return;
+    움직임을 줄인 기기는 멈춘 한 장. 지금은 모두 영상(T3V)으로 바뀌어 이 표는 없다 */
+ /* 통신이 끊긴 곳 — 움직이는 그림을 못 받으면 멈춘 한 장으로. 멈춘 그림(모두 8MB쯤)은 앱이 한가할 때 한 장씩 미리 받아 저장본(sw.js)에 남긴다 · 데이터 절약을 켰거나 휴대전화 데이터로 이어진 기기에서는 받지 않는다 */
+ function t3Warm(){ var c=navigator.connection||{}, ks=Object.keys(T3V).map(function(k){ var V=T3V[k]; return 'dm/tv-'+(V.s||k)+(V.st?'-s':'-p')+'-v'+(V.v||1)+'.webp'; }), i=0; if(!navigator.serviceWorker||!navigator.serviceWorker.controller||navigator.onLine===false||c.saveData||c.type==='cellular'||/2g/.test(c.effectiveType||'')) return;
   try{ if(localStorage.getItem('t3_warm')===APP_VERSION) return; }catch(e){ return; }
-  (function nx(){ if(i>=ks.length){ try{ localStorage.setItem('t3_warm',APP_VERSION); }catch(e){} return; } var im=new Image(); im.onload=function(){ i++; setTimeout(nx,120); }; im.src=ks[i].slice(0,3)==='tv-'?'dm/'+ks[i]+'-v1.webp':'dm/t3-'+ks[i]+'-s-v1.webp'; })(); }
+  (function nx(){ if(i>=ks.length){ try{ localStorage.setItem('t3_warm',APP_VERSION); }catch(e){} return; } var im=new Image(); im.onload=im.onerror=function(){ i++; setTimeout(nx,120); }; im.src=ks[i]; })(); }
  setTimeout(t3Warm,20000);
  /* v26.65 — 설명 영상(tv). 그림이 실제 거리·순서대로 움직이는 짧은 영상(dm/tv-*.mp4 · 소리 없음)이고, 이름표는 영상 시각에 맞춰 또렷한 글자로 따라다닌다(옛 그림의 글 그대로).
     보일 때만 받고 보일 때만 돈다 · 누르면 멈춤 · 아래 칸을 누르면 그 대목부터. 통신이 끊겼거나 움직임 줄이기 · 데이터 절약을 켠 기기는 대목마다 한 칸씩 담은 멈춘 그림(tv-*-s)이 대신 나온다.
     T3V = 장면:{h 높이(폭 1000), d 길이(초), st 대목[시작 초, 이름], lb 이름표[글, 색, 칸 폭, [때(0.1초), x, y]…]} */
  var T3V={cc:{v:2,h:500,d:13,st:[[0,'정차'],[2.6,'접촉'],[6,'엄호']],lb:[['Contact(접촉)','b',264,[48,619,129,59,619,129,60,836,234,61,836,141,130,836,141]],
    ['Cover(엄호)','g',229,[62,601,428,130,601,428]]]},
-  lv7:{h:500,d:16,st:[[0,'위반'],[8.4,'바른 통행']],lb:[['녹색 진입도 §25⑤ 위반','r',398,[38,568,134,84,568,134]],
-   ['정지하게 되면 진입 금지','b',401,[104,247,338,140,247,338]]]},
+  lv7:{v:2,h:560,d:19.6,st:[[0,'위반'],[10,'바른 통행']],lb:[['녹색 진입도 §25⑤ 위반','r',398,[16,470,50,56,470,50]],
+   ['신호가 바뀌어도 교차로 안에 갇힘','r',546,[58,500,50,100,500,50]],
+   ['정지하게 되면 진입 금지','b',401,[108,470,50,154,470,50]],
+   ['앞이 빠진 뒤에 지나감','g',368,[156,470,50,196,470,50]]]},
   nv:{v:2,h:780,d:6,k:2,lb:[['1','r',59,[0,318,392,60,318,392]],
    ['2','r',59,[0,640,235,60,640,235]],
    ['3','r',59,[0,424,350,60,424,350]],
@@ -23347,13 +23331,13 @@ window.tbClassCopy=function(btn){
    ['4','y',59,[0,345,335,60,345,335]]]},
   nv3:{v:2,h:780,d:6,k:2,lb:[['1','g',59,[0,605,365,60,605,365]],
    ['2','g',59,[0,345,245,60,345,245]]]},
-  rt:{h:500,d:12,st:[[0,'적색 정지'],[4,'보행자 확인'],[7.2,'서행 우회전']],lb:[['정지선 · 횡단보도 앞 완전정지','r',494,[16,330,60,40,330,60]],
-   ['보행자가 다 건너는지 확인','b',435,[42,330,60,71,330,60]],
-   ['서행하며 우회전','g',282,[74,330,60,120,330,60]]]},
-  gr:{h:500,d:11,st:[[0,'갓길 보행'],[3.4,'가드레일 밖'],[7.4,'차 안 대기']],lb:[['✕','no',52,[0,90,75,34,90,75]],
-   ['갓길 보행 절대 금지','r',334,[0,330,75,34,330,75]],
-   ['전원 가드레일 외측으로 이동','g',469,[37,420,440,74,420,440]],
-   ['부상자 이동이 어려우면 차 안 대기 + 비상등 유지','b',774,[75,500,440,110,500,440]]]},
+  rt:{v:2,h:560,d:16.4,st:[[0,'적색 정지'],[4.4,'보행자 확인'],[10.4,'서행 우회전']],lb:[['정지선 · 횡단보도 앞 완전정지','r',494,[2,430,50,44,430,50]],
+   ['보행자가 다 건너는지 확인','b',435,[46,430,50,104,430,50]],
+   ['서행하며 우회전','g',282,[106,400,50,164,400,50]]]},
+  gr:{v:2,h:560,d:12.6,st:[[0,'갓길 보행'],[4,'가드레일 밖'],[8.4,'차 안 대기']],lb:[['✕','no',52,[0,90,75,40,90,75]],
+   ['갓길 보행 절대 금지','r',334,[0,330,75,40,330,75]],
+   ['전원 가드레일 외측으로 이동','g',469,[42,470,508,84,470,508]],
+   ['부상자 이동이 어려우면 차 안 대기 + 비상등 유지','b',774,[86,500,508,126,500,508]]]},
   k1:{v:2,h:560,d:15,st:[[0,'4개 차로로 밀려듦'],[4,'사선 라바콘'],[9.2,'3개 차로만 들어감']],lb:[['4개 차로가 한꺼번에 밀고 들어감','r',534,[2,460,50,40,460,50]],
    ['정지선 5m 이상 앞부터 사선으로 바깥 직진차로 1개를 막음','y',931,[42,500,50,92,500,50]],
    ['5m 이상','y',169,[96,687,283,120,687,283]],
@@ -23988,15 +23972,42 @@ window.tbClassCopy=function(btn){
    ['흘린 뒤 본론으로','g',291,[55,500,508,92,500,508]]]},
   chase:{s:'h15',v:2,h:520,d:12.6,st:[[0,'영상 채증'],[4.4,'안전거리'],[8.8,'무전 공조']],lb:[['번호·차종·방향을 영상으로 채증','b',524,[2,450,56,44,450,56]],
    ['안전거리를 두고, 무리하게 쫓지 않음','y',590,[46,470,56,88,470,56]],
-   ['무전으로 공조·수배','r',331,[90,320,56,126,320,56]]]}};
+   ['무전으로 공조·수배','r',331,[90,320,56,126,320,56]]]},
+  lv3:{v:2,h:560,d:14.4,st:[[0,'건너려고 서 있음'],[4.6,'건너는 동안']],lb:[['횡단보도를 통행하려고 하는 때도','y',536,[3,500,50,46,500,50]],
+   ['정지선에서 일시정지하고, 다 건널 때까지 기다린다','g',802,[48,500,50,144,500,50]],
+   ['정지선','',137,[3,496,379,46,496,379]]]},
+  lv6:{v:2,h:560,d:12,st:[[0,'줄 옆으로 앞지름'],[4.6,'맨 앞에서 밀고 들어옴']],lb:[['정지·서행 중인 줄 옆으로 앞질러 감','y',570,[2,470,50,46,470,50]],
+   ['맨 앞에서 밀고 들어오면 끼어들기 금지 위반','r',699,[48,490,50,120,490,50]],
+   ['끼어드는 차','r',214,[3,134,525,16,134,524,18,134,474,20,134,433,22,134,397,25,134,353,29,243,309,31,286,293,34,335,275,36,360,265,38,378,258,43,408,247,54,453,233,75,560,219,82,591,215,92,620,206,120,673,182]]]},
+  lw8:{v:2,h:560,d:11.4,st:[[0,'신호대기 중'],[5.4,'출발한 뒤']],lb:[['신호대기로 「정지하고 있는 경우」는 예외','g',639,[2,480,50,54,480,50]],
+   ['출발한 뒤에도 통화하면 출발 이후 구간만 위반','r',733,[56,490,50,114,490,50]],
+   ['통화 중','y',147,[3,205,253,46,207,253,50,226,250,54,257,244]],
+   ['계속 통화','r',180,[54,114,335,60,114,327,61,120,325,64,156,319,67,196,313,73,286,298,90,566,254,94,629,244,98,686,235]]]},
+  lw11:{v:2,h:560,d:11.2,st:[[0,'낮'],[5.6,'밤']],lb:[['낮 : 삼각대 하나','y',279,[2,400,50,54,400,50]],
+   ['밤 : 삼각대 + 섬광·불꽃 둘','y',437,[58,430,50,112,430,50]],
+   ['후방에서 확인 가능한 위치','r',435,[6,330,500,54,330,500]],
+   ['섬광·불꽃','r',187,[60,150,440,112,150,440]],
+   ['차 밖 안전지대로 대피','g',368,[6,735,150,54,735,150]],
+   ['차 밖 안전지대로 대피','g',368,[58,735,150,112,735,150]]]},
+  lw13:{v:2,h:560,d:9,st:[[0,'장비로 측정'],[4.6,'잰 값으로 단속']],lb:[['속도측정 장비로 잰 값이 있어야 단속','g',589,[2,470,50,46,470,50]],
+   ['눈으로 보고 단속하지 않는다','r',469,[48,440,50,90,440,50]],
+   ['측정 112km/h','r',273,[34,363,122,37,405,131,40,458,142,42,502,151,44,555,162,46,622,175,47,661,183,49,758,203,50,819,215,51,830,228,54,830,266,55,830,285,56,830,310]],
+   ['측정 장비','',180,[3,453,281,90,453,281]]]},
+  lw17:{v:2,h:560,d:9.6,st:[[0,'앞면과 운전석 옆면'],[5.2,'대상이 아닌 유리']],lb:[['짙은 선팅 기준(가시광선 투과율)','',528,[2,470,46,52,470,46]],
+   ['앞면 70%','r',191,[6,437,245,52,437,245]],
+   ['운전석 좌우 옆면 40%','r',378,[12,560,309,52,560,309]],
+   ['뒷좌석 옆면 · 뒷유리는 이 조문 대상이 아니다','b',724,[54,480,46,96,480,46]],
+   ['뒷유리','',137,[58,587,231,96,587,231]],
+   ['뒷좌석 옆면','',214,[58,467,309,96,467,309]]]}};
  function t3vPos(p,t){ var n=p.length, i; if(p[0]>t||t>p[n-3]) return null; for(i=3;i<n;i+=3) if(p[i]>=t){ var u=(t-p[i-3])/((p[i]-p[i-3])||1); return [p[i-2]+(p[i+1]-p[i-2])*u, p[i-1]+(p[i+2]-p[i-1])*u]; } return [p[n-2],p[n-1]]; }
  function t3v(k,skip){ var V=T3V[k], f=V.f||36, hh=Math.round(f*1.44);
   return '<div class="t3 t3v'+(V.st?'':' lo')+(V.f?' dn':'')+'" data-t3v="'+k+'" style="aspect-ratio:1000/'+V.h+';background-image:url(dm/tv-'+(T3V[k].s||k)+'-p-v'+(V.v||1)+'.webp)"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" onerror="t3vOff(this.parentNode)"></video>'
   +'<svg class="sx-svg t3l" viewBox="0 0 1000 '+V.h+'" aria-hidden="true">'+V.lb.map(function(l){ return '<svg class="t3v-l" overflow="visible"'+(l[0]===skip?' data-skip="1"':'')+'><g class="t3-'+(l[1]||'n')+'"><rect x="'+(-l[2]/2)+'" y="'+(-hh/2)+'" width="'+l[2]+'" height="'+hh+'" rx="'+(/^(no|ok)$/.test(l[1])?hh/2:14)+'"/><text class="sx-t" x="0" y="'+Math.round(f*.36)+'" style="font-size:'+f+'px" text-anchor="middle">'+l[0]+'</text></g></svg>'; }).join('')+'</svg>'
   +(V.st?'<button type="button" class="t3v-pp" aria-label="그림 멈춤 · 재생"><i></i></button>':'<span class="t3v-pp"><i></i></span>')+'</div>'
   +(!V.st?'':'<div class="t3v-st" data-t3v="'+k+'">'+V.st.map(function(s,i){ return '<button type="button" data-i="'+i+'"><i><b></b></i><span>'+s[1]+'</span></button>'; }).join('')+'</div>'); }
+ function t3vFit(l){ var g=l.firstChild, r=g.firstChild, t=r.nextSibling, m=+r.getAttribute('width')-24, w=t.getComputedTextLength(); if(!w) return; l._fit=true; if(w>m&&t.textContent.length>2){ t.setAttribute('textLength',m); t.setAttribute('lengthAdjust','spacingAndGlyphs'); } }
  function t3vPaint(box,t){ var V=T3V[box.getAttribute('data-t3v')], L=box.querySelectorAll('.t3v-l'), sb=box.nextElementSibling, i;
-  for(i=0;i<L.length;i++){ var q=L[i].getAttribute('data-skip')?null:t3vPos(V.lb[i][3],t*10); L[i].classList.toggle('on',!!q); if(q){ L[i].setAttribute('x',q[0].toFixed(1)); L[i].setAttribute('y',q[1].toFixed(1)); } }
+  for(i=0;i<L.length;i++){ var q=L[i].getAttribute('data-skip')?null:t3vPos(V.lb[i][3],t*10); L[i].classList.toggle('on',!!q); if(q){ L[i].setAttribute('x',q[0].toFixed(1)); L[i].setAttribute('y',q[1].toFixed(1)); if(!L[i]._fit) t3vFit(L[i]); } }
   if(V.st&&sb&&sb.classList.contains('t3v-st')) for(i=0;i<V.st.length;i++){ var a=V.st[i][0], b=i+1<V.st.length?V.st[i+1][0]:V.d, B=sb.children[i], on=t>=a&&t<b; B.classList.toggle('cur',on); B.firstChild.firstChild.style.transform='scaleX('+(t>=b?1:on?((t-a)/(b-a)).toFixed(3):0)+')'; } }
  var t3vLive=[], t3vRaf=0, t3vObs=null;
  function t3vTick(){ t3vRaf=0; t3vLive=t3vLive.filter(function(b){ var v=b.firstChild; if(!b.isConnected||v.paused) return false; if(!v.seeking) t3vPaint(b,v.currentTime); return true; }); if(t3vLive.length) t3vRaf=requestAnimationFrame(t3vTick); }
@@ -24013,8 +24024,7 @@ window.tbClassCopy=function(btn){
  try{ if('IntersectionObserver' in window) t3vObs=new IntersectionObserver(function(es){ es.forEach(function(e){ var b=e.target; if(e.isIntersecting&&e.intersectionRatio>=.35){ if(!b._hold) t3vPlay(b); } else t3vStop(b); }); },{threshold:[0,.35]});
   document.addEventListener('click',function(e){ var t=e.target, s=t.closest&&t.closest('.t3v-st button'), b; if(s){ b=s.parentNode.previousElementSibling; if(b){ b._hold=false; t3vPlay(b,T3V[b.getAttribute('data-t3v')].st[+s.getAttribute('data-i')][0]); } return; }
    b=t.closest&&t.closest('.t3v'); if(b&&!b.closest('.hs-stage')){ if(b.classList.contains('run')){ b._hold=true; t3vStop(b); } else { b._hold=false; t3vPlay(b); } } }); }catch(e){ __tbq(e,1472); }
- function t3(k,skip){ if(T3V[k]) return t3v(k,skip); var H=T3[k][0], f=T3[k][2]||36, hh=Math.round(f*1.44); return '<div class="t3" style="aspect-ratio:1000/'+H+';background-image:url(dm/t3-'+k+'-s-v1.webp)"><picture><source media="(prefers-reduced-motion:reduce)" srcset="dm/t3-'+k+'-s-v1.webp"><img src="dm/t3-'+k+'-v1.webp" alt="" loading="lazy" decoding="async" width="1000" height="'+H+'" onerror="t3Off(this)"></picture><svg class="sx-svg t3l" viewBox="0 0 1000 '+H+'" aria-hidden="true">'
-  +T3[k][1].map(function(l){ return l[0]===skip?'':'<g class="t3-'+(l[3]||'n')+'"><rect x="'+(l[1]-l[4]/2)+'" y="'+(l[2]-hh/2)+'" width="'+l[4]+'" height="'+hh+'" rx="12"/><text class="sx-t" x="'+l[1]+'" y="'+Math.round(l[2]+f*.35)+'" style="font-size:'+f+'px" text-anchor="middle">'+l[0]+'</text></g>'; }).join('')+'</svg></div>'; }
+ function t3(k,skip){ return t3v(k,skip); }
  function sxDogSvg(man){ return t3('dog',man?'':'사람은 가드레일 밖'); }
  var SX_PARK=t3('park'), SX_SIDE=t3('side');
  function sxHit(el){ try{ var q=el; while(q&&q.parentNode&&q.parentNode.nodeType===1){ q=q.parentNode; if(q.tagName==='DETAILS') q.open=true; if(q.classList&&q.classList.contains('ccol')) q.classList.remove('ccol'); }
@@ -24177,9 +24187,9 @@ window.tbClassCopy=function(btn){
  function sxCarR(x,y,c){ return '<rect class="'+(c||'sx-subj')+'" x="'+x+'" y="'+y+'" width="28" height="15" rx="4"/>'; }
  var SX_LAW=[
   {k:'① 신호·지시 위반',need:['황색에정지선을넘어진입해도위반'],al:'신호위반 — 황색에 정지선을 넘어 진입해도 위반',
-   h:t3('lv1')},
+   h:t3('dlm')},
   {k:'② 중앙선 침범',need:['황색실선·점선·복선모두중앙선','차체일부라도들어가면침범'],al:'중앙선 침범 — 황색 실선·점선·복선 모두 중앙선이고 반대차로에 차체 일부라도 들어가면 침범',
-   h:t3('lv2')},
+   h:t3('j02')},
   {k:'③ 보행자 보호 불이행',need:['통행하려고하는때','횡단보도앞(정지선)에서일시정지'],al:'보행자 보호 — 보행자가 횡단보도를 통행하려고 하는 때도 정지선에서 일시정지',
    h:t3('lv3')},
   {k:'⑥ 끼어들기 금지 위반',need:['정지·서행중','맨앞에서밀고들어오기'],al:'끼어들기 — 정지·서행 중인 줄 옆으로 앞질러 가서 맨 앞에서 밀고 들어오기',
@@ -24187,7 +24197,7 @@ window.tbClassCopy=function(btn){
   {k:'⑦ 교차로 통행방법 위반',need:['교차로(정지선넘은부분)안에정지하게되어','녹색에진입했으므로신호위반이아니라§25⑤위반'],al:'꼬리물기 — 앞이 막혀 교차로 안에 정지하게 되면 진입 금지, 녹색에 진입해도 제25조 제5항 위반',
    h:t3('lv7')},
   {k:'⑲ 안전거리 미확보',need:['앞차가갑자기정지해도충돌을피할수있는필요한거리','조문에숫자가없다'],al:'안전거리 — 앞차가 갑자기 정지해도 충돌을 피할 수 있는 거리, 조문에 숫자 기준은 없다',
-   h:t3('lv19')}];
+   h:t3('lx2')}];
  function sxLaws(){ var pg=document.getElementById('page-laws'); if(!pg) return; [].forEach.call(pg.querySelectorAll('details>summary'),function(sm){ var t=sm.textContent||''; SX_LAW.forEach(function(x){ if(t.indexOf(x.k)<0) return; var b=sm.parentNode.querySelector(':scope>.details-content'); if(!b||b.querySelector(':scope>.sx-mini')) return;
      var bt=(b.textContent||'').replace(/\s+/g,''); if(!x.need.every(function(w){ return bt.indexOf(w)>=0; })) return; var m=document.createElement('div'); m.className='sx-mini'; m.setAttribute('role','group'); m.setAttribute('aria-label',x.al); m.innerHTML=x.h; b.insertBefore(m,b.firstChild); }); }); }
  function sxFlow(){ var pg=document.getElementById('page-enforce'); if(!pg) return; [].forEach.call(pg.querySelectorAll('details>summary'),function(sm){ var t=sm.textContent||''; if(t.indexOf('① 무면허 운전')<0&&t.indexOf('② 단순 음주')<0) return; var card=sm.parentNode.querySelector(':scope>.card'); if(!card||card.querySelector(':scope>.sx-hero')) return;
@@ -25202,9 +25212,9 @@ window.tbClassCopy=function(btn){
  /* v25.30 — 법령DB 20항목 위반 장면 일곱 더(④⑤⑧⑪⑬⑮⑳). SX_LAW 규칙 그대로 — need 가 그 칸 글에 없으면 안 그린다 */
  SX_LAW.push(
   {k:'④ 지정차로 통행 위반',need:['왼쪽차로승용','오른쪽차로대형승합·화물','지정차로보다오른쪽은언제나가능','1톤화물이1차로주행→위반'],al:'지정차로 — 왼쪽 차로 승용 · 오른쪽 차로 화물 · 시내 편도 2차로에서 1톤 화물이 1차로 주행하면 위반 · 지정 차로보다 오른쪽은 언제나 가능',
-   h:t3('lw4')},
+   h:t3('lx4')},
   {k:'⑤ 진로변경 방법 위반',need:['정상통행에장애를줄우려','뒤차가급제동·급조향했는지가핵심'],al:'진로변경 — 진로를 바꾸는 방향의 차 정상 통행에 장애를 줄 우려가 있으면 금지 · 뒤차가 급제동·급조향했는지가 핵심',
-   h:t3('lw5')},
+   h:t3('lx3')},
   {k:'⑧ 운전 중 휴대전화 사용',need:['「정지하고있는경우」예외','출발이후구간만위반'],al:'휴대전화 — 신호대기로 정지하고 있는 경우는 예외 · 녹색으로 바뀌어 출발한 뒤에도 계속 통화하면 출발 이후 구간만 위반',
    h:t3('lw8')},
   {k:'⑪ 고장 시 조치 불이행',need:['낮삼각대하나,밤은삼각대+섬광·불꽃둘','후방에서확인가능한위치','차밖안전지대로대피'],al:'고장 시 조치 — 낮 삼각대 하나, 밤은 삼각대 + 섬광·불꽃 둘 · 후방에서 확인 가능한 위치에 · 사람은 차 밖 안전지대로 대피',
@@ -25213,7 +25223,7 @@ window.tbClassCopy=function(btn){
    h:t3('lw13')
     +'<div class="lw13-r">'+[['20km/h 이하 3만',25],['20 초과~40 6만',50],['40 초과~60 9만',75],['60 초과 12만',100]].map(function(x,i){ return '<div style="--i:'+i+'"><span>'+x[0]+'</span><i style="--w:'+x[1]+'%"></i></div>'; }).join('')+'</div><div class="lw13-n">범칙금 · 승용</div>'},
   {k:'⑮ 불법 유턴·횡단·후진',need:['「방해할우려」가요건이다','차들이오가는구간에서차사이로유턴'],al:'불법 유턴 — 방해할 우려가 요건 · 차들이 오가는 구간에서 차 사이로 유턴',
-   h:t3('lw15')},
+   h:t3('lx1')},
   {k:'⑳ 불법 정차·주차',need:['교차로가장자리·도로모퉁이5m이내','버스정류지표시10m이내','횡단보도10m이내','소방용수시설·비상소화장치·지정소방시설5m이내','거리기준(5m·10m)은재서기록한다'],al:'불법 정차·주차 — 도로 모퉁이 5m 이내 · 버스정류지 표시 10m 이내 · 횡단보도 10m 이내 · 지정 소방시설 5m 이내 · 거리 기준(5m·10m)은 재서 기록한다',
    h:'<div class="lw20-r">'+[['🔀','5m','도로 모퉁이 5m 이내'],['🚏','10m','버스정류지 표시 10m 이내'],['🚸','10m','횡단보도 10m 이내'],['🧯','5m','소방용수시설·비상소화장치·지정 소방시설 5m 이내']].map(function(x,i){ return '<i style="--i:'+i+'"><b aria-hidden="true">'+x[0]+'</b><strong>'+x[1]+'</strong><small>'+x[2]+'</small></i>'; }).join('')+'</div><div class="lw20-n">📏 거리 기준(5m·10m)은 재서 기록한다</div>'}
  );
@@ -25223,9 +25233,9 @@ window.tbClassCopy=function(btn){
   {k:'⑨ 영유아·동물을 안고 운전',need:['운전자가무릎에아이를앉히고운전→§39⑤','소형견을한팔로안고한손운전→§39⑤','동승자가아이를안고있음→§39⑤아님','「안고운전장치를조작」이요건'],al:'영유아·동물을 안고 운전 — 운전자가 무릎에 아이를 앉히고 운전, 소형견을 한 팔로 안고 한 손 운전은 §39⑤ · 동승자가 아이를 안고 있음은 §39⑤ 아님 · 「안고 운전 장치를 조작」이 요건',
    h:lwTl([['ng','👶','운전자가 무릎에 아이를 앉히고 운전 → §39⑤'],['ng','🐕','소형견을 한 팔로 안고 한 손 운전 → §39⑤'],['ok','🤱','동승자가 아이를 안고 있음 → §39⑤ 아님']])+'<div class="lw-key">「안고 운전 장치를 조작」이 요건</div>'},
   {k:'⑩ 노상 시비·다툼',need:['①차를세워둔채②시비·다툼③다른차마의통행방해','먼저차를갓길로빼게하고그뒤에조사한다'],al:'노상 시비 — 차를 세워둔 채 시비·다툼으로 다른 차마의 통행 방해 · 먼저 차를 갓길로 빼게 하고 그 뒤에 조사한다',
-   h:t3('lw10')},
+   h:t3('lx7')},
   {k:'⑫ 담배꽁초 등 차 밖으로 던지기',need:['밖으로물건을던지는행위','동승자가던져도범칙금5만원'],al:'담배꽁초 등 던지기 — 도로를 통행하고 있는 차마에서 밖으로 물건을 던지는 행위 · 동승자가 던져도 범칙금 5만원',
-   h:t3('lw12')},
+   h:t3('lit')},
   {k:'⑭ 좌석안전띠 미착용',need:['운전자본인미착용:범칙금3만','동승자13세미만6만·13세이상3만','동승자몫은동승자에게범칙금이아니라운전자에게과태료다'],al:'좌석안전띠 — 운전자 본인 미착용: 범칙금 3만 · 동승자 몫은 동승자에게 범칙금이 아니라 운전자에게 과태료(동승자 13세 미만 6만 · 13세 이상 3만)',
    h:'<div class="lw-seat"><div class="lw-car"><i class="d"><b aria-hidden="true">🧑</b>운전자</i><i class="p"><b aria-hidden="true">🧒</b>동승자</i><i class="p"><b aria-hidden="true">🧑</b>동승자</i><i class="p"><b aria-hidden="true">👵</b>동승자</i></div><div class="lw-seat-r"><div class="a"><b>운전자 본인 미착용: 범칙금 3만</b></div><div class="lw-arr" aria-hidden="true">⬅</div><div class="b"><b>동승자 몫 → 운전자에게 과태료</b><small>동승자 13세 미만 6만 · 13세 이상 3만</small></div></div></div>'},
   {k:'⑯ 이륜차·킥보드 안전모',need:['이륜운전자미착용:범칙금2만','개인형이동장치운전자미착용:범칙금2만','승차정원초과:4만','무면허:10만','안내만한다','동승자몫은동승자가아니라운전자에게과태료'],al:'안전모 — 이륜 운전자 미착용: 범칙금 2만 · 개인형 이동장치 운전자 미착용: 범칙금 2만 · 승차정원 초과: 4만 · 무면허: 10만 · 자전거는 안내만 한다 · 동승자 몫은 운전자에게 과태료',
@@ -25233,7 +25243,7 @@ window.tbClassCopy=function(btn){
   {k:'⑰ 짙은 선팅(창유리)',need:['앞면70%·운전석좌우옆면40%','뒷좌석옆면·뒷유리는이조문대상이아니다'],al:'짙은 선팅 — 앞면 70% · 운전석 좌우 옆면 40% 기준 · 뒷좌석 옆면·뒷유리는 이 조문 대상이 아니다',
    h:t3('lw17')},
   {k:'⑱ 등화·방향지시등',need:['밤(해가진후부터해가뜨기전까지)','밤에전조등을끈채주행→61호2만'],al:'등화 — 밤(해가 진 후부터 해가 뜨기 전까지) 전조등 · 밤에 전조등을 끈 채 주행 → 61호 2만',
-   h:t3('lw18')}
+   h:t3('lx8')}
  );
  /* v25.32 — 사고유형별 총람 그림. 단계·유형 이름은 화면 글에서 읽는다 */
  function atArt(){ var pg=document.getElementById('page-acc_types'); if(!pg) return; var c=pg.querySelector('.card'), ib=c?c.querySelector(':scope>.info-box'):null; if(!ib||c.querySelector('.at-map')) return;
