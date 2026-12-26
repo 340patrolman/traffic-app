@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 ════════════════════════════════════════════════════════════════════════
- T-Book 코드 계약서  ver.2  (v26.68 · 2026.12.26)
+ T-Book 코드 계약서  ver.2  (v26.69 · 2026.12.26)
  이 파일을 고치는 사람과 AI는 아래 8개를 지킨다. 어기면 파일이 또 부푼다.
 ────────────────────────────────────────────────────────────────────────
  1. 새 script 태그·style 태그를 파일 끝에 붙이지 않는다.
@@ -42,11 +42,11 @@
       그래서 이 파일의 주석에는 태그 기호를 쓰지 않는다. 글자로만 적는다.
 ────────────────────────────────────────────────────────────────────────
  현재 규모 (2026.12.26 실측)
-   384.9만자 / 32,803줄 · script 122개 · style 32개(전부 head) · !important 1192개
+   385.4만자 / 32,867줄 · script 122개 · style 32개(전부 head) · !important 1192개
    화면 67개(런타임 4개 추가 → 71) · GROUP_PAGES 등록 67개 (미아 0)
    showSubPage 대입 17회 = 함수 재정의 13 + 준비된 래퍼 재할당 4. 늘리지 않는다.
    새로 화면 훅이 필요하면 onPage 를 쓴다 (감싸기 금지 — 위 2항)
-   (v26.68 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
+   (v26.69 에서 코드로 직접 센 값이다. 파일을 고칠 때마다 다시 세서 여기를 맞춘다. 판 번호 표기는 7곳 — 이 줄·title·APP_VERSION·DEPLOY_TAG·footer·팝업·상단 막대 span.ver)
 ════════════════════════════════════════════════════════════════════════
 -->
 <html lang="ko">
@@ -157,7 +157,7 @@ try{var _fs0=parseFloat(localStorage.getItem("app_font_scale"));document.documen
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
-<title>T-Book v26.68 (2026 전국 공용판)</title>
+<title>T-Book v26.69 (2026 전국 공용판)</title>
 <script>
 /* ══ 진단 배너 v2 (2026-08-24) ══
    바뀐 점 3가지
@@ -5910,18 +5910,23 @@ html body .os-g .dg-two{margin-top:6px}
 html body details[open]>.details-content>.os-6 .os-6-r>i,html body details[open]>.details-content>.os-100 .os-5>i,html body details[open]>.details-content>.os-g .os-b>i,html body details[open]>.details-content>.os-g .os-st>i,html body .sx-svg .os-scan,html body .os-flow,html body .os-pass{animation:none}
 }
 /* v25.14 — 교통근무 그림(da-*): 두 축 저울 · 세 일 · 컨디션 신호등 · 출근 5단계 · 장구 여덟 · 인수인계 · 528↔523 · 안전시뮬 두 칸. 누르는 그림은 저장 없음 · 움직임 줄이기면 그림만 */
-html body .da-scale{position:relative;height:78px;margin:4px 12px 0;overflow:hidden}
-html body .da-beam{position:absolute;left:0;right:0;top:48px;display:flex;justify-content:space-between;height:6px;border-radius:3px;background:var(--hd-ink2);font-style:normal;transform-origin:50% 50%;animation:tbDaBeam 5s ease-in-out infinite}
-html body .da-beam b{margin-top:-30px;padding:4px 10px;border-radius:10px;background:var(--hd-bluebg);border:1px solid var(--hd-line);font-size:13px;font-weight:900;color:var(--text);white-space:nowrap}
-html body .da-beam b:first-child{background:color-mix(in srgb,#16a34a 12%,var(--hd-surf))}
-@keyframes tbDaBeam{0%,100%{rotate:-3deg}50%{rotate:3deg}}
-html body .da-pv{position:absolute;left:50%;top:54px;translate:-50% 0;font-size:18px;line-height:1;color:var(--hd-ink2)}
-html body .da-3{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:8px}
-html body .da-3>i{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:0;flex:1 1 0;padding:6px 2px;border-radius:10px;background:var(--hd-bluebg);font-style:normal;text-align:center;animation:tbExIn .32s ease-out backwards;animation-delay:calc(var(--i) * .35s + .2s)}
-html body .da-3>i>b{font-size:20px;font-weight:400}
-html body .da-3>i>strong{font-size:13px;font-weight:900;color:var(--text)}
-html body .da-3>i>small{font-size:11.5px;font-weight:800;color:var(--hd-ink2)}
-html body .da-3>span{font-weight:900;color:var(--hd-ink2)}
+html body .da-3{display:flex;align-items:stretch;justify-content:center;gap:4px;margin-top:10px}
+html body .da-3>i{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1 1 0;font-style:normal;text-align:center;animation:tbExIn .32s ease-out backwards;animation-delay:calc(var(--i) * .35s + .2s)}
+html body .da-3>i>.t3v{width:100%;margin:0;border-radius:10px}
+html body .da-3>i>span{display:flex;flex-direction:column;gap:1px}
+html body .da-3>i strong{font-size:14px;font-weight:900;color:var(--text)}
+html body .da-3>i small{font-size:12.5px;font-weight:800;color:var(--hd-ink2)}
+html body .da-3>u{align-self:center;margin-bottom:38px;font-weight:900;text-decoration:none;color:var(--hd-ink2)}
+@media (max-width:480px){html body .da-3{flex-direction:column;gap:2px}html body .da-3>i{flex:none;flex-direction:row;align-items:center;gap:12px;text-align:left}html body .da-3>i>.t3v{flex:0 0 58%;width:58%}html body .da-3>u{margin:0;rotate:90deg}}
+html body .da-say{margin:12px 0 10px;text-align:left}
+html body .da-say>div+div{margin-top:14px}
+html body .da-say .t3v{margin:0}
+html body .da-chk button>.ph,html body .da-gear button>.ph{display:block;width:100%;aspect-ratio:4/3;margin-bottom:3px;border-radius:8px;background:#6b6f70 center/cover no-repeat}
+html body .sx-hero[data-k=am]>.sc-p{margin:0}
+html body .sx-hero[data-k=am]>.sc-p>i>span{aspect-ratio:4/3}
+html body .da-hand>.t3v,html body .da-os>.t3v{margin-bottom:10px}
+html body .sx-hero[data-k=am]>.sc-p{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:560px){html body .sx-hero[data-k=am]>.sc-p{grid-template-columns:repeat(3,minmax(0,1fr))}}
 html body .da-chk-r,html body .da-gear-r{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
 html body .da-gear-r{grid-template-columns:repeat(4,minmax(0,1fr))}
 html body .da-chk button,html body .da-gear button{appearance:none;-webkit-appearance:none;position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:58px;padding:6px 2px;border:1.5px solid var(--hd-line);border-radius:12px;background:var(--hd-surf);font:inherit;font-size:12px;font-weight:800;line-height:1.25;color:var(--text);cursor:pointer;word-break:keep-all}
@@ -5959,7 +5964,7 @@ html body .en-gl .dg-flow>button{min-height:44px}
 html body .en-gl .dg-flow>button.fo{min-height:48px}
 html body .en-gl .dg-flow>button.fo{width:100%;justify-content:center;min-height:44px;border-color:#e11d2f;background:color-mix(in srgb,#e11d2f 10%,var(--hd-surf));font-size:13px}
 @media (prefers-reduced-motion: reduce){
-html body .da-beam,html body .da-3>i,html body .da-memo,html body .da-back{animation:none}
+html body .da-3>i,html body .da-memo,html body .da-back{animation:none}
 }
 /* v25.15 — 교차로 관리 그림(sc-*): 피크타임 띠. 원칙 장면은 영상(.sc-f, v26.68) */
 html body .sc-2r{grid-template-columns:1fr 1fr}
@@ -7739,7 +7744,7 @@ function h(msg){try{var n=Date.now();
  /* v21.57 — 화면 안내는 진단 배너 한 곳. 여기는 기록 + 부팅 감시만. */
  }catch(e){__tbq(e,10)}}
 window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbookBooted)h('앱 로드 미완료(boot-incomplete)');},4000);});
-})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.68</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
+})();</script> <div class="topbar tb1" role="banner"><div class="title" onclick="goHome()" role="button" title="누르면 홈(사건보고)으로" aria-label="홈으로 이동"><svg class="tb-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2.6 4.7 5.6v6.3c0 4.7 3.2 8.6 7.3 9.5 4.1-.9 7.3-4.8 7.3-9.5V5.6z"/></svg> T-Book<span class="ver">v26.69</span></div><button class="icon-btn tb1-back" onclick="goBack()" title="뒤로 가기" aria-label="뒤로 가기"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.8 5.2-6.6 6.8 6.6 6.8"/></svg></button><span class="tb1-sp" role="button" tabindex="0" onclick="hdMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hdMenu()}" aria-label="전체 메뉴 열기"></span><button class="icon-btn tb1-menu" id="vnav_menu_btn" onclick="hdMenu()" title="전체 메뉴" style="display:none" aria-label="전체 메뉴">☰ 메뉴</button><button class="icon-btn tb1-man" onclick="showGroup('docs');showSubPage('doc_manual')" title="업무매뉴얼" aria-label="업무매뉴얼">매뉴얼</button><button class="icon-btn tb1-find" onclick="openSearch()" title="검색(찾기)" aria-label="검색(찾기)">🔎 찾기</button><button class="icon-btn tb1-set" onclick="showGroup('setg')" title="설정" aria-label="설정"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3 15a2 2 0 1 1 0-4 1.6 1.6 0 0 0 1.5-2.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 10 4.6V4a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>설정</button></div> <!-- ══ iOS 홈화면 배너 ══ -->
 <!-- 📱 브라우저 및 홈화면 설치 안내 -->
 <div id="pwa_guide_modal">
  <div class="pwa-modal-content">
@@ -12286,7 +12291,7 @@ AI는 아는 척을 잘한다.<br>
 
 
 
-</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.68</b> (2026.12.26) — <b>교차로 화면을 실제 간선도로 모습의 영상으로 다시 만들었습니다</b>(형님 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 교통관리 › 교차로의 그림이 모두 편도 4차로 도로에서 찍은 영상과 장면 사진으로 바뀌었고, 영상마다 지금 무슨 일인지 · 라바콘을 어디에 왜 놓는지 · 그 뒤 무엇이 달라지는지 세 줄이 붙었습니다. 라바콘은 정지선 5m 이상 앞에서 사선으로 바깥 직진차로 1개를 막고 우회전 전용차로는 열어 둔 모습입니다. 서울성모병원사거리 · 신세계백화점 앞 · 고속터미널사거리는 실제 차로 모양으로 만든 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
+</div></div></div><div class="tset-acc" id="tsetHIST"><button class="tset-head" onclick="tsetAcc('tsetHIST')"><span class="ico">🐾</span><span class="t">발자취 — 이 앱이 걸어온 길<small>이번 판에 바뀐 것 · 전체 연혁</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><div class="card" id="tb_story_card" style="margin:0 0 10px;border:2px solid var(--accent-gold)"><div class="card-title">📖 T-Book 이야기 — 네 앱이 생겨난 길</div><p class="u-fs13" style="line-height:1.8;margin:4px 0 8px">현장에서 필요해 만든 T-Book이 <b>교통경찰 게임</b>을 낳고, 게임 속 서초를 진짜처럼 만들려다 <b>데이터 압축지도</b>가, 그 지도에 쌓인 신호 자료로 <b>네비 가르고</b>까지 — 앱마다 맡는 업무와 한계, 업무 커버 표. <b>「발표 화면」</b>은 한 장씩 넘기는 16장이라 회의실 화면에 그대로 띄울 수 있습니다.</p><div class="btn-group" style="margin:0"><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(0)">📖 읽기</button><button type="button" class="btn btn-outline u-flex1" onclick="tbStoryOpen(1)">🎤 발표 화면</button></div></div><div class="tset-acc tset-open" id="tsetA85"><button class="tset-head" onclick="tsetAcc('tsetA85')"><span class="ico">🆕</span><span class="t">이번 판에 바뀐 것<small>v21.62 → v26.64 · 2026.8~12 (아래 판별 칸)</small></span><span class="chev">▼</span></button><div class="tset-body"><div class="tset-inner"><p class="u-fs13" style="line-height:1.95"><b>v26.69</b> (2026.12.26) — <b>영상 속 차와 사람 움직임을 다시 점검해 고쳤습니다</b>(형님 「역주행을 하는 모습이 보여지나 … 다시 한번 더 점검해 주고 모든 내용 영상화를 하자」). 우회전하는 차가 모퉁이에서 뒤로 도는 오류를 없앴고, 차 간격 · 속도 · 신호와 라바콘 놓는 걸음을 실제에 맞췄습니다. 자동차전용도로 라바콘 장면(낮 · 심야)과 속도별 거리 · 개수 표, 글만 있던 자리의 새 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.68</b> (2026.12.26) — <b>교차로 화면을 실제 간선도로 모습의 영상으로 다시 만들었습니다</b>(형님 「차로수가 너무 작고 현실적이지 않고 설명이 부족하다」). 교통관리 › 교차로의 그림이 모두 편도 4차로 도로에서 찍은 영상과 장면 사진으로 바뀌었고, 영상마다 지금 무슨 일인지 · 라바콘을 어디에 왜 놓는지 · 그 뒤 무엇이 달라지는지 세 줄이 붙었습니다. 라바콘은 정지선 5m 이상 앞에서 사선으로 바깥 직진차로 1개를 막고 우회전 전용차로는 열어 둔 모습입니다. 서울성모병원사거리 · 신세계백화점 앞 · 고속터미널사거리는 실제 차로 모양으로 만든 영상이 들어갔습니다. 본문 문장은 그대로입니다.</p><p class="u-fs13" style="line-height:1.95"><b>v26.67</b> (2026.12.25) — <b>비 예보로 침수 조심할 곳을 알려 줍니다</b>(형님 「침수 우려지역 과거 침수되었던 지역도 날씨예보에 따라서 알려줘」). 앞으로 24시간 안에 시간당 20mm 이상이거나 호우특보 · 침수경보 강우 기준에 닿는 비가 예보되면, 홈에 언제 · 얼마나 · 어디를 볼지 한 줄이 뜨고 날씨 근무 지침 팝업에도 같은 칸이 붙습니다. 비가 없으면 아무것도 뜨지 않습니다. 누르면 계절대비 화면의 새 카드로 가서 <b>예상 지역</b> 8곳과 <b>과거 침수 이력</b> 교차로 189곳을 서초서 · 방배서로 나눠 봅니다. 서초구 자료뿐이라 다른 지역에서는 알리지 않고, 예보가 1시간 단위라 침수예보의 15분 값은 보지 못합니다. 앱을 닫아 둔 동안에는 알림이 가지 않습니다. 새로 보내는 통신은 없습니다.</p>
 
 <p class="u-fs13" style="line-height:1.95"><b>v26.66</b> (2026.12.25) — <b>설명 영상 다섯 장면을 새로, 글만 있던 칸에는 절차 그림과 도표를</b>(형님 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 우회전 일시정지 · 갓길 보행 금지와 가드레일 밖 대피 · 비언어 신호 세 가지를 새로 넣었습니다. 순찰차가 나오는 장면은 실제 순찰차(아이오닉 5 · 쏘나타) 모습으로 다시 찍어 다음 판에 넣습니다. 법령DB 카드도 해당하는 장면이 있으면 펼칠 때 함께 나옵니다.<br><b>글만 있던 칸 165곳에 절차 그림과 도표</b>가 붙었습니다(서류 · 지역경찰 · 계절대비 · 교통시설 · 교육 · 민원 · 배상청구 · 판례 · 실무노트 등). 그림 속 말은 <b>그 칸 본문에 있는 글만</b> 쓰고, 본문이 바뀌어 맞지 않으면 그림이 스스로 빠집니다.<br>판례 카드에서 굵은 글씨 표시가 「&lt;b&gt;」 글자로 보이던 것을 고쳤습니다. 본문 글은 그대로입니다.</p>
 <p class="u-fs13" style="line-height:1.95"><b>v26.65</b> (2026.12.25) — <b>설명 그림을 실제 도로 현장처럼 · 없던 곳에는 새로</b>(형님 「설명 해준 부분 영상과 이미지 모션으로 더 다듬어줘」 「내용을 설명하는 이미지 모션 리얼리스틱하게 개선」 「내용을 알려주는 부분들 모두 찾아서 개선 및 없는 부분은 새로 넣자」): 아스팔트 · 차 칠 · 유리 · 풀과 나무 · 햇빛까지 실제처럼 찍은 영상으로 바꿉니다. <b>2차사고 현장 배치는 실제 거리 그대로</b> 사고 지점에서 뒤로 150m를 물러나며 순찰차 방패 → 50·100·150m 라바콘 → 2개 차로 → 밤의 불꽃신호기 → 가드레일 밖 차례로 보여 줍니다(라바콘은 알아보기 쉽게 조금 키웠습니다). 그림을 누르면 멈추고, 아래 칸이 있는 영상은 칸을 누르면 그 대목부터 나옵니다. <b>그림 속 글은 옛 그림의 글 그대로</b>이고, 새 장면의 글은 그 칸 본문에 있는 것만 씁니다. 화면에 보일 때만 받고(소리 없음), 통신이 끊긴 곳 · 움직임 줄이기 · 데이터 절약에서는 멈춘 그림이 나옵니다.<br><b>음주측정거부 기준을 지금 지침으로 맞췄습니다</b>(형님 「측정거부 문구 수정」). 화면마다 「10분 간격 3회 · 30분」과 「5분 간격 3회 · 15분」이 섞여 있던 것을 <b>5분 간격 3회 이상 · 최초 요구로부터 15분 이상</b>으로 모았습니다(같은 앱의 단속 요령 · 2019 실무노트 · 2017. 4. 11. 시행 보도와 대조). 현장에서 보통 5분 간격으로 4번, 25분쯤 걸린다는 것은 <b>실무 예</b>로 따로 적었습니다. 대법원 판결 원문에 적힌 10분 · 30분은 그때 지침이라 <b>원문 그대로 두고</b> 설명에 지금 기준을 붙였습니다.<br><b>「현장대응멘트」 이름을 「현장대응」으로 줄였습니다</b>(형님 「현장대응으로만 하자」). 탭 · 단추 · 안내 · 읽어 주기 목록의 이름만 바뀌고 멘트와 기능은 그대로입니다. 예전 이름으로 쳐도 찾아집니다.</p>
@@ -12319,7 +12324,7 @@ function tsetSyncFont(){var v=1.2;try{v=parseFloat(localStorage.getItem('app_fon
 function tsetSyncNav(){var m='h';try{m=localStorage.getItem('nav_layout')||'h';}catch(e){__tbq(e,20)}var H=document.getElementById('tsetNavH'),V=document.getElementById('tsetNavV'),D=document.getElementById('tsetNavDesc');if(!H||!V)return;if(m==='v'){V.classList.add('sel');H.classList.remove('sel');if(D)D.innerHTML='<b>세로형</b>: 상단 ☰ 버튼 하나로 정리됩니다. 좁은 폰에서 깔끔합니다.';}else{H.classList.add('sel');V.classList.remove('sel');if(D)D.innerHTML='<b>가로형</b>: 상단에 탭이 나란히 놓입니다. 화면이 넓을 때 편합니다.';}}
 try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 </script></div><div class="page" id="page-feedback"> <div class="card"> <div class="card-title">📮 앱 피드백 · 요구사항</div> <div class="guide-box">이 앱의 <b>수정·보완·추가 요구사항</b>을 적어 두는 칸입니다. 입력 내용은 <b>이 기기에만 저장</b>됩니다(서버 전송 없음). 모아서 전달하려면 <b>📋 전체 복사</b>로 카톡·메일에 붙여넣으세요.</div> <label>구분</label> <select id="fb_cat" aria-label="구분"><option>수정</option><option>보완</option><option>추가</option><option>버그</option><option>기타</option></select> <label>내용 🎙️</label> <div class="mic-wrap"> <textarea id="fb_text" rows="3" placeholder="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="예: 음주 화면에 측정기 사진 칸 추가 / 글씨 더 크게"></textarea> <button class="mic-btn" onclick="toggleMicFor('fb_text',this)" aria-label="음성으로 받아쓰기">🎙️</button> </div> <label>작성자(선택)</label><input id="fb_author" placeholder="이름·계급" aria-label="이름·계급"> <button class="btn btn-primary btn-full" onclick="addFeedback()">💾 저장</button> <div class="btn-group"> <button class="btn btn-sec u-flex1" onclick="copyAllFeedback()">📋 전체 복사</button> <button class="btn btn-danger u-flex1" onclick="clearAllFeedback()">🗑️ 전체 삭제</button> </div> </div> <div class="card"> <div class="card-title">📋 저장된 피드백 (<span id="fb_count">0</span>건)</div> <div id="fb_list"><p style="color:var(--text-dim);font-size:13px">저장된 피드백 없음</p></div> </div> </div>
-<div class="footer-note">🚔 T-Book v26.68 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
+<div class="footer-note">🚔 T-Book v26.69 (2026 전국 공용판) · 2026.12 · 로컬처리 · 외부송신 0(날씨 켜면 좌표만 · 구글 캘린더 켜면 근무 일정만 · 기념일은 「넣음」을 고를 때만)<br>현장 의견을 반영해 세부 기능을 하나하나 보완하며 지속 업데이트하고 있습니다.<br><span style="display:inline-block;margin-top:5px;font-size:11.5px;color:var(--text-dim)">© 2026 이동렬 · 저작권 접수 2026-050093 · 무단 복제·배포 금지</span></div>
 <div id="toast" class="toast"></div> 
 
 <!-- ══ v21.81 — 사용법·도움말 창 (홈 바로 실행 옆 ❔). 되돌리려면 이 블록과 홈의 ❔ 단추, tbHelpOpen·tbHelpClose 두 함수를 지운다 ══ -->
@@ -12360,7 +12365,7 @@ try{tsetSyncFont();tsetSyncNav();}catch(e){__tbq(e,21)}
 
 <div id="first_run_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9500;overflow-y:auto;padding:8px;align-items:center;justify-content:center">
 <div style="background:#fff;border-radius:16px;padding:13px 13px 12px;max-width:430px;width:100%;margin:auto;max-height:96vh;overflow-y:auto;box-shadow:0 16px 44px rgba(0,0,0,.5)">
-<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.68</div>
+<div style="font-size:16.5px;font-weight:900;color:#002366;text-align:center;letter-spacing:-.5px">🚓 T-Book v26.69</div>
 <div style="font-size:11px;color:#64748b;text-align:center;margin:1px 0 7px">전국 교통·지역경찰 현장 공용판 · 최초 실행 필독</div>
 <div style="font-size:12px;color:#334155;text-align:center;margin-bottom:7px;line-height:1.45">📕 <b>T-Book = Traffic Police Book</b><br>외우지 말고, 필요할 때 펼쳐 보는 책입니다.</div>
 <div style="background:#fef2f2;border:1.5px solid #fca5a5;border-radius:10px;padding:8px 9px;margin-bottom:5px;font-size:11.5px;line-height:1.5;color:#1e1e1e"><b style="color:#b91c1c">⚠️ 핵심 고지</b> — 본 도구와 산출물은 <b>직무상 비밀</b>. 무단 반출·제3자 공유·인터넷 공개 금지(<b>형법 §127 · 개인정보보호법 §71 · 국가공무원법 §60</b>). 모든 데이터는 <b>이 기기 안에서만</b> 처리 · 외부 전송 없음.</div>
@@ -13344,7 +13349,7 @@ const DEFAULT_TEMPLATES = {
 보고자: {OFFICER} / {STATION} {DEPT}`
 };
 
-const APP_VERSION='v26.68';
+const APP_VERSION='v26.69';
 let state = {
  templates: {...DEFAULT_TEMPLATES},
  settings: {station:'', dept:'', phone:'', officer:''}
@@ -17687,7 +17692,7 @@ function calcOT(){
 </script>
 <script>
 (function(){
-  var DEPLOY_TAG = "T-Book v26.68 전국 공용판";
+  var DEPLOY_TAG = "T-Book v26.69 전국 공용판";
   window.__DEPLOY_TAG = DEPLOY_TAG;
   var KILL_LABEL = "2027-02-20";
   var KILL = new Date(2027,1,20,0,0,0);
@@ -23295,16 +23300,10 @@ window.tbClassCopy=function(btn){
   ccx:[312,[]],
   chase:[400,[['안전거리 유지 · 무리한 추격 금지',500,319,'y',571],['번호·차종·방향 채증',234,105,'b',352],['무전 공조·수배',788,113,'r',267]]],
   dg1:[350,[['150m',357,113,'y',117],['100m',602,113,'y',117],['50m',826,113,'y',94]]],
-  dog:[400,[['불꽃신호기',103,338,'r',194],['150m',144,278,'',111],['100m',313,278,'',111],['50m',536,278,'',89],['순찰차 방패',679,113,'b',206],['사고',937,147,'r',92],['차 흐름 →',98,113,'',184],['2개 차로 차단 · 감속',367,113,'',345],['사람은 가드레일 밖',834,356,'g',320]],34],
   fast:[275,[]],
   fg1:[275,[['!',643,49,'r',38]]],
   fg2:[275,[]],
-  hs1:[500,[['차 흐름 →',181,165,'',249]],46],
-  hs2:[500,[['119',164,100,'r',121]],46],
-  hs3:[500,[],46],
   hs4:[500,[['안전지대',886,445,'g',216]],46],
-  hs5:[500,[['과실 단정 금지',254,100,'r',341],['비용·권리·보험',678,100,'g',341]],46],
-  hs6:[500,[['교통조사계',688,38,'b',262]],46],
   jam:[275,[]],
   life:[500,[['혼자 두지 않는다',262,126,'y',303],['동료 지원',793,142,'b',182],['낮은 목소리 · 거리 유지',306,469,'g',414],['급박하면 119 · 112 공조',772,469,'r',444]]],
   lv1:[500,[['정지선',247,429,'',133],['황색에 정지선을 넘어 진입해도 위반',670,469,'r',617]]],
@@ -23323,7 +23322,6 @@ window.tbClassCopy=function(btn){
   lw5:[425,[['뒤차가 급제동·급조향했는지가 핵심',365,91,'b',604],['정상 통행에 장애를 줄 우려',652,359,'r',473]]],
   lw8:[500,[['「정지하고 있는 경우」 예외',254,370,'b',496],['출발 이후 구간만 위반',577,469,'r',388]]],
   night:[500,[['불꽃신호기',109,197,'r',205],['라바콘 야광',314,356,'y',218],['발광봉 · 반사면',579,171,'g',280],['경광 유지',885,356,'b',182]]],
-  osd:[300,[]],
   out:[500,[['갓길·휴게소',862,462,'g',218]]],
   park:[500,[['사고·작업 지점',794,162,'r',267],['후방 30~50m',631,345,'y',248],['비스듬히 약 15도',401,146,'b',313],['가드레일 옆 밀착 ✕',182,406,'r',352]]],
   pso:[312,[]],
@@ -23366,29 +23364,29 @@ window.tbClassCopy=function(btn){
    ['갓길 보행 절대 금지','r',334,[0,330,75,34,330,75]],
    ['전원 가드레일 외측으로 이동','g',469,[37,420,440,74,420,440]],
    ['부상자 이동이 어려우면 차 안 대기 + 비상등 유지','b',774,[75,500,440,110,500,440]]]},
-  k1:{h:560,d:13,st:[[0,'4개 차로로 밀려듦'],[3.6,'사선 라바콘'],[8.4,'3개 차로만 들어감']],lb:[['4개 차로가 한꺼번에 밀고 들어감','r',534,[2,460,50,36,460,50]],
-   ['정지선 5m 이상 앞부터 사선으로 바깥 직진차로 1개를 막음','y',931,[38,500,50,84,500,50]],
-   ['5m 이상','y',169,[72,687,283,96,687,283]],
-   ['라바콘이 끊고, 사람은 본다','g',446,[86,470,50,130,470,50]],
-   ['감독','g',103,[98,697,242,130,697,242]]]},
+  k1:{v:2,h:560,d:15,st:[[0,'4개 차로로 밀려듦'],[4,'사선 라바콘'],[9.2,'3개 차로만 들어감']],lb:[['4개 차로가 한꺼번에 밀고 들어감','r',534,[2,460,50,40,460,50]],
+   ['정지선 5m 이상 앞부터 사선으로 바깥 직진차로 1개를 막음','y',931,[42,500,50,92,500,50]],
+   ['5m 이상','y',169,[96,687,283,120,687,283]],
+   ['라바콘이 끊고, 사람은 본다','g',446,[94,470,50,150,470,50]],
+   ['감독','g',103,[122,697,242,150,697,242]]]},
   k2x:{h:620,d:9,st:[[0,'서로 밀고 들어감'],[3.6,'모두 멈춤']],lb:[['서로 가겠다고 밀고 들어감','b',435,[2,470,50,36,470,50]],
    ['교차로 중앙이 점령되면 모든 방향이 동시에 멈춤','r',767,[38,500,50,90,500,50]]]},
   k2o:{h:620,d:14,st:[[0,'안을 비워 둠'],[2.4,'한 방향이 지나감'],[8.8,'다음 방향이 지나감']],lb:[['정지선 앞에서 기다려 교차로 안을 비워 둠','g',665,[2,500,50,24,500,50]],
    ['안이 비어 있어 한 방향이 지나감','g',521,[26,480,50,86,480,50]],
    ['다 빠진 뒤 다음 방향이 지나감','g',487,[90,480,50,140,480,50]]]},
-  k3:{h:560,d:14,st:[[0,'빠지는 쪽이 밀림'],[3.4,'조인다'],[9,'빠지면 푼다']],lb:[['빠지는 쪽이 밀려 더 들어갈 자리가 없음','r',632,[2,480,50,34,480,50]],
-   ['조인다: 라바콘으로 차로를 줄여 유입을 줄임','y',703,[36,500,50,90,500,50]],
-   ['푼다: 빠지면 라바콘을 걷어 다시 들여보냄','g',669,[92,500,50,140,500,50]],
-   ['유입','',103,[106,339,405,140,339,405]],
-   ['유출','',103,[106,698,192,140,698,192]]]},
-  k4:{h:560,d:14,st:[[0,'수신호'],[4.6,'라바콘'],[9.4,'밤에도 그대로']],lb:[['수신호: 사람은 지치고 차 앞에 서야 한다','r',645,[2,480,50,46,480,50]],
-   ['라바콘: 지치지 않고, 항의받지 않는다','g',603,[48,368,50,94,368,50]],
-   ['순회 감독','b',180,[70,827,35,84,771,35,92,733,46]],
-   ['24시간 선다','g',225,[96,480,50,140,480,50]]]},
-  k5:{h:560,d:13.5,st:[[0,'신호'],[3.6,'수신호'],[7.2,'라바콘'],[10.8,'결과는 같다']],lb:[['신호로 끊든: 녹색을 짧게','b',414,[2,420,50,36,420,50]],
-   ['수신호로 끊든: 손으로 세움','b',448,[38,420,50,72,420,50]],
-   ['라바콘으로 막든: 차로를 좁힘','b',482,[74,430,50,108,430,50]],
-   ['교차로에 들어가는 차가 줄어드는 점은 셋이 같다','g',767,[110,500,50,135,500,50]]]},
+  k3:{v:2,h:560,d:16,st:[[0,'빠지는 쪽이 밀림'],[3.8,'조인다'],[12,'빠지면 푼다']],lb:[['빠지는 쪽이 밀려 더 들어갈 자리가 없음','r',632,[2,480,50,38,480,50]],
+   ['조인다: 라바콘으로 차로를 줄여 유입을 줄임','y',703,[40,500,50,120,500,50]],
+   ['푼다: 빠지면 라바콘을 걷어 다시 들여보냄','g',669,[122,500,50,160,500,50]],
+   ['유입','',103,[132,339,405,160,339,405]],
+   ['유출','',103,[132,698,192,160,698,192]]]},
+  k4:{v:2,h:560,d:14.6,st:[[0,'수신호'],[4.6,'라바콘'],[9.8,'밤에도 그대로']],lb:[['수신호: 사람은 지치고 차 앞에 서야 한다','r',645,[2,480,50,46,480,50]],
+   ['라바콘: 지치지 않고, 항의받지 않는다','g',603,[48,368,50,98,368,50]],
+   ['순회 감독','b',180,[74,833,35,88,772,35,96,729,46]],
+   ['24시간 선다','g',225,[100,480,50,146,480,50]]]},
+  k5:{v:2,h:560,d:15.5,st:[[0,'신호'],[4,'수신호'],[8,'라바콘'],[12.4,'결과는 같다']],lb:[['신호로 끊든: 녹색을 짧게','b',414,[2,420,50,40,420,50]],
+   ['수신호로 끊든: 손으로 세움','b',448,[42,420,50,80,420,50]],
+   ['라바콘으로 막든: 차로를 좁힘','b',482,[82,430,50,124,430,50]],
+   ['교차로에 들어가는 차가 줄어드는 점은 셋이 같다','g',767,[126,500,50,155,500,50]]]},
   k6o:{h:600,d:8.8,st:[[0,'분기점보다 앞에서'],[3.8,'스스로 빠짐']],lb:[['라바콘으로 분기점보다 앞에서 줄을 세움','y',647,[0,500,50,38,500,50]],
    ['분기점','',137,[0,580,254,88,580,254]],
    ['앞이 밀리는 것을 보고 우회할 차가 스스로 빠짐','g',742,[40,500,50,88,500,50]]]},
@@ -23409,11 +23407,11 @@ window.tbClassCopy=function(btn){
    ['경찰서 앞(상류)','',273,[4,415,304,160,415,304]],
    ['공소청 앞(하류)','',273,[4,638,168,160,638,168]],
    ['사이가 비워진 뒤 하류가 적색으로 바뀜','g',622,[120,500,46,160,500,46]]]},
-  k10:{h:520,d:14,st:[[0,'주차장 진입 대기'],[4,'먼 앞쪽 차로 축소'],[9.4,'줄이 풀림']],lb:[['주차장에 들어가려는 줄이 차로를 막음','r',613,[2,480,46,40,480,46]],
-   ['라바콘으로 먼 앞쪽에서 차로를 줄임','y',579,[42,480,46,92,480,46]],
-   ['들어오는 차가 줄어 대기 줄이 풀림','g',555,[96,470,46,140,470,46]],
-   ['주차장 진입로','',248,[4,746,174,140,746,174]]]},
-  fA:{h:540,d:17,st:[[0,'꼬리물기'],[5.6,'사선 라바콘'],[11,'꼬리끊기']],lb:[['지상으로 온 직진차가 꼬리를 물고 들어옴','r',656,[2,480,52,56,480,52]],
+  k10:{v:2,h:520,d:15,st:[[0,'주차장 진입 대기'],[4.2,'먼 앞쪽 차로 축소'],[8.8,'줄이 풀림']],lb:[['주차장에 들어가려는 줄이 차로를 막음','r',613,[2,480,46,42,480,46]],
+   ['라바콘으로 먼 앞쪽에서 차로를 줄임','y',579,[44,480,46,88,480,46]],
+   ['들어오는 차가 줄어 대기 줄이 풀림','g',555,[90,470,46,150,470,46]],
+   ['주차장 진입로','',248,[90,746,174,150,746,174]]]},
+  fA:{v:2,h:540,d:17,st:[[0,'꼬리물기'],[5.6,'사선 라바콘'],[11,'꼬리끊기']],lb:[['지상으로 온 직진차가 꼬리를 물고 들어옴','r',656,[2,480,52,56,480,52]],
    ['정지선 5m 이상 앞부터 사선으로 1개 차로를 미리 막음','y',864,[58,500,52,110,500,52]],
    ['5m 이상','y',169,[92,285,421,110,285,421]],
    ['생긴 공간에서 안전하게 꼬리끊기','g',536,[112,420,52,170,420,52]]]},
@@ -23423,13 +23421,66 @@ window.tbClassCopy=function(btn){
   fC:{h:560,d:17,st:[[0,'서로 엉킴'],[5.6,'사선 라바콘'],[11,'앞 사거리로 빠짐']],lb:[['우회전 차와 백화점 가는 직진 차가 서로 엉킴','r',708,[2,500,52,56,500,52]],
    ['라바콘을 사선으로 놓아 우회전 자리를 확보','y',690,[58,500,52,110,500,52]],
    ['우회전 차가 앞 사거리로 빠져나감','g',546,[112,460,52,170,460,52]]]},
-  fD:{h:560,d:18,st:[[0,'차량 폭증'],[4.4,'꽉 찬 사거리'],[9.2,'좌회전 2개 차로 차단'],[14,'빈 사거리']],lb:[['반포대교에서 온 차가 몰림','b',435,[2,420,52,44,420,52]],
+  fD:{v:2,h:560,d:18,st:[[0,'차량 폭증'],[4.4,'꽉 찬 사거리'],[9.2,'좌회전 2개 차로 차단'],[14,'빈 사거리']],lb:[['반포대교에서 온 차가 몰림','b',435,[2,420,52,44,420,52]],
    ['빠져나갈 길이 막혀 사거리 안에 갇힘','r',589,[46,500,52,92,500,52]],
    ['차량 폭증 때, 고가 밑 좌회전 2개 차로를 막음','g',717,[94,500,52,140,500,52]],
-   ['들어오는 양이 줄어 옆 방향이 지나감','g',589,[142,500,52,180,500,52]]]}};
+   ['들어오는 양이 줄어 옆 방향이 지나감','g',589,[142,500,52,180,500,52]]]},
+  dog:{v:2,h:560,d:13.6,k:2,lb:[['불꽃신호기','r',205,[3,587,525,72,587,525]],
+   ['150m','y',137,[3,364,438,72,364,438]],
+   ['100m','y',137,[3,517,294,72,517,294]],
+   ['50m','y',115,[3,565,239,72,565,239]],
+   ['2개 차로 차단 · 감속','',348,[3,330,44,72,330,44]],
+   ['순찰차 방패','b',214,[74,556,201,136,556,201]],
+   ['사고','r',103,[74,573,165,136,573,165]],
+   ['사람은 가드레일 밖','g',325,[74,616,452,136,616,452]]]},
+  hs1:{v:2,h:560,d:11.4,k:2,lb:[['순찰차는 뒤에 비스듬히, 경광등 켜고','b',590,[3,470,50,54,470,50]],
+   ['먼 뒤쪽부터 라바콘','y',325,[56,290,50,114,290,50]]]},
+  hs2:{v:2,h:560,d:11.6,k:2,lb:[['다친 사람부터. 119 요청','r',413,[3,360,50,52,360,50]],
+   ['구급차 들어올 길을 비워 둠','g',444,[54,400,50,116,400,50]]]},
+  hs3:{v:2,h:560,d:11.4,k:2,lb:[['멀리서 한 장, 파편과 부딪힌 자리를 가까이','b',676,[3,480,50,56,480,50]],
+   ['바퀴 자리를 스프레이로 표시','y',469,[58,400,50,114,400,50]]]},
+  hs5:{v:2,h:560,d:10.4,k:2,lb:[['따로 듣고, 누구 잘못인지 단정하지 않음','r',633,[3,470,50,52,470,50]],
+   ['비용 · 권리 · 보험 안내','g',384,[54,340,50,104,340,50]]]},
+  hs6:{v:2,h:560,d:10.4,k:2,lb:[['교통조사계 도착','b',282,[3,260,50,48,260,50]],
+   ['현장 · 채증 · 진술을 넘기고 인계','g',528,[50,430,50,104,430,50]]]},
+  osd:{v:2,h:460,d:10,k:2,lb:[['이동(move-over)','g',317,[3,520,44,100,520,44]],
+   ['조수석 접근','b',214,[8,800,330,100,800,330]]]},
+  pw:{v:2,h:560,d:14,st:[[0,'단속하면 잠깐 막힘'],[7,'무엇이 더 큰 위험인지']],lb:[['단속하면 잠깐 막힘','r',325,[3,500,48,70,500,48]],
+   ['① 안전','g',147,[10,793,168,70,793,168]],
+   ['② 원활(소통)','b',239,[18,149,282,70,149,282]],
+   ['그 순간 무엇이 더 큰 위험인지','y',487,[72,500,48,140,500,48]],
+   ['① 안전','g',147,[74,906,152,87,906,149,106,906,127,114,906,125,119,906,128,127,906,141,135,906,164,140,906,183]],
+   ['② 원활(소통)','b',239,[112,551,154,140,551,154]]]},
+  dw1:{v:2,h:560,d:5.2,k:2,lb:[]},
+  dw2:{v:2,h:560,d:6.4,k:2,lb:[]},
+  dw3:{v:2,h:560,d:5.6,k:2,lb:[]},
+  dhd:{v:2,h:560,d:5.6,k:2,lb:[]},
+  dt1:{v:2,h:560,d:10.4,k:2,lb:[['단속에 불쾌해하는 운전자','r',426,[2,500,48,43,500,48]],
+   ['“벌주려는 게 아니라','b',338,[45,500,48,74,500,48]],
+   ['당신과 지나가는 모든 사람의 안전을 위한 겁니다”','b',780,[74,500,48,104,500,48]],
+   ['이유 한마디를 얹으면 시비가 설명으로 바뀐다','g',724,[55,500,508,104,500,508]]]},
+  dt2:{v:2,h:560,d:11.2,k:2,lb:[['보험사 견인을 그 자리에서 기다리겠다는 운전자','r',757,[2,500,48,43,500,48]],
+   ['“뒤차 추돌(2차사고)로 더 큰 일이 납니다','b',649,[45,500,48,78,500,48]],
+   ['일단 안전한 곳으로 옮기는 게 본인과 모두를 위한 겁니다”','b',899,[78,500,48,112,500,48]],
+   ['이동·임시견인은 처벌이 아니라 안전 조치다','g',696,[55,500,508,112,500,508]]]},
+  h01:{v:2,h:560,d:9.2,k:2,lb:[['고성 · 욕설을 반복할 때','r',392,[2,500,48,43,500,48]],
+   ['“하시는 말씀은 전부 영상으로 기록됩니다”','b',673,[45,500,48,92,500,48]],
+   ['같은 말을 두 번 반복하지 말 것','g',497,[55,500,508,92,500,508]]]},
+  h10:{v:2,h:560,d:9.2,k:2,lb:[['침 뱉기 · 오물 투척 · 밀치기','r',460,[2,500,48,43,500,48]],
+   ['“방금 행위는 폭행으로 전부 채증됐습니다”','b',673,[45,500,48,92,500,48]],
+   ['경고 1회 후 즉시 조치','g',366,[55,500,508,92,500,508]]]},
+  h13:{v:2,h:560,d:9.2,k:2,lb:[['가족 · 동승자가 에워쌀 때','r',426,[2,500,48,43,500,48]],
+   ['“관련 없는 분들은 물러서 주십시오”','b',572,[45,500,48,92,500,48]],
+   ['거리·분리 확보, 단독 대응 금지, 전원 채증','g',669,[55,500,508,92,500,508]]]},
+  m03:{v:2,h:560,d:9.2,k:2,lb:[['“바쁘니까 빨리빨리 좀 해요”','r',461,[2,500,48,43,500,48]],
+   ['“절차대로 하는 게 제일 빠른 길입니다”','b',615,[45,500,48,92,500,48]],
+   ['오히려 한 박자 여유','g',334,[55,500,508,92,500,508]]]},
+  m15:{v:2,h:560,d:9.2,k:2,lb:[['“지금 녹음 중이다. 인터넷에 올릴 거야”','r',625,[2,500,48,43,500,48]],
+   ['“저도 바디캠으로 녹화 중입니다”','b',528,[45,500,48,92,500,48]],
+   ['상대의 녹화는 오히려 내 편','g',444,[55,500,508,92,500,508]]]}};
  function t3vPos(p,t){ var n=p.length, i; if(p[0]>t||t>p[n-3]) return null; for(i=3;i<n;i+=3) if(p[i]>=t){ var u=(t-p[i-3])/((p[i]-p[i-3])||1); return [p[i-2]+(p[i+1]-p[i-2])*u, p[i-1]+(p[i+2]-p[i-1])*u]; } return [p[n-2],p[n-1]]; }
  function t3v(k,skip){ var V=T3V[k], f=V.f||36, hh=Math.round(f*1.44);
-  return '<div class="t3 t3v'+(V.st?'':' lo')+(V.f?' dn':'')+'" data-t3v="'+k+'" style="aspect-ratio:1000/'+V.h+';background-image:url(dm/tv-'+k+'-p-v1.webp)"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" onerror="t3vOff(this.parentNode)"></video>'
+  return '<div class="t3 t3v'+(V.st?'':' lo')+(V.f?' dn':'')+'" data-t3v="'+k+'" style="aspect-ratio:1000/'+V.h+';background-image:url(dm/tv-'+k+'-p-v'+(V.v||1)+'.webp)"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" onerror="t3vOff(this.parentNode)"></video>'
   +'<svg class="sx-svg t3l" viewBox="0 0 1000 '+V.h+'" aria-hidden="true">'+V.lb.map(function(l){ return '<svg class="t3v-l" overflow="visible"'+(l[0]===skip?' data-skip="1"':'')+'><g class="t3-'+(l[1]||'n')+'"><rect x="'+(-l[2]/2)+'" y="'+(-hh/2)+'" width="'+l[2]+'" height="'+hh+'" rx="'+(/^(no|ok)$/.test(l[1])?hh/2:14)+'"/><text class="sx-t" x="0" y="'+Math.round(f*.36)+'" style="font-size:'+f+'px" text-anchor="middle">'+l[0]+'</text></g></svg>'; }).join('')+'</svg>'
   +(V.st?'<button type="button" class="t3v-pp" aria-label="그림 멈춤 · 재생"><i></i></button>':'<span class="t3v-pp"><i></i></span>')+'</div>'
   +(!V.st?'':'<div class="t3v-st" data-t3v="'+k+'">'+V.st.map(function(s,i){ return '<button type="button" data-i="'+i+'"><i><b></b></i><span>'+s[1]+'</span></button>'; }).join('')+'</div>'); }
@@ -23438,12 +23489,12 @@ window.tbClassCopy=function(btn){
   if(V.st&&sb&&sb.classList.contains('t3v-st')) for(i=0;i<V.st.length;i++){ var a=V.st[i][0], b=i+1<V.st.length?V.st[i+1][0]:V.d, B=sb.children[i], on=t>=a&&t<b; B.classList.toggle('cur',on); B.firstChild.firstChild.style.transform='scaleX('+(t>=b?1:on?((t-a)/(b-a)).toFixed(3):0)+')'; } }
  var t3vLive=[], t3vRaf=0, t3vObs=null;
  function t3vTick(){ t3vRaf=0; t3vLive=t3vLive.filter(function(b){ var v=b.firstChild; if(!b.isConnected||v.paused) return false; if(!v.seeking) t3vPaint(b,v.currentTime); return true; }); if(t3vLive.length) t3vRaf=requestAnimationFrame(t3vTick); }
- function t3vPlay(box,at){ var v=box.firstChild, k=box.getAttribute('data-t3v'); if(box.classList.contains('off')){ box.classList.remove('off'); box.style.aspectRatio='1000/'+T3V[k].h; box.style.backgroundImage='url(dm/tv-'+k+'-p-v1.webp)'; }
-  if(!v.getAttribute('src')) v.src='dm/tv-'+k+'-v1.mp4'; if(at!=null){ var go=function(){ try{ v.currentTime=at+.02; }catch(e){} }; if(v.readyState>0) go(); else v.addEventListener('loadedmetadata',go,{once:true}); t3vPaint(box,at+.02); }
+ function t3vPlay(box,at){ var v=box.firstChild, k=box.getAttribute('data-t3v'); if(box.classList.contains('off')){ box.classList.remove('off'); box.style.aspectRatio='1000/'+T3V[k].h; box.style.backgroundImage='url(dm/tv-'+k+'-p-v'+(T3V[k].v||1)+'.webp)'; }
+  if(!v.getAttribute('src')) v.src='dm/tv-'+k+'-v'+(T3V[k].v||1)+'.mp4'; if(at!=null){ var go=function(){ try{ v.currentTime=at+.02; }catch(e){} }; if(v.readyState>0) go(); else v.addEventListener('loadedmetadata',go,{once:true}); t3vPaint(box,at+.02); }
   v.muted=true; var p=v.play(); if(p&&p.catch) p.catch(function(){}); box.classList.add('run'); if(t3vLive.indexOf(box)<0) t3vLive.push(box); if(!t3vRaf) t3vRaf=requestAnimationFrame(t3vTick); }
  function t3vStop(box){ box.firstChild.pause(); box.classList.remove('run'); }
  /* 멈춘 그림으로 — 대목마다 한 칸(두 칸씩), 이름표가 그림 안에 다 들어 있다 */
- window.t3vOff=function(box){ if(!box||box.classList.contains('off')) return; var k=box.getAttribute('data-t3v'), v=box.firstChild, V=T3V[k], n=V.st?V.st.length:0; try{ v.pause(); v.removeAttribute('src'); }catch(e){} box._hold=true; box.classList.remove('run'); box.classList.add('off'); if(n){ box.style.aspectRatio='1000/'+Math.ceil(n/2)*250; box.style.backgroundImage='url(dm/tv-'+k+'-s-v1.webp)'; } else t3vPaint(box,V.k); };   /* 되풀이 장면은 첫 그림이 곧 멈춘 그림 — 이름표를 그 때 자리에 얹는다 */
+ window.t3vOff=function(box){ if(!box||box.classList.contains('off')) return; var k=box.getAttribute('data-t3v'), v=box.firstChild, V=T3V[k], n=V.st?V.st.length:0; try{ v.pause(); v.removeAttribute('src'); }catch(e){} box._hold=true; box.classList.remove('run'); box.classList.add('off'); if(n){ box.style.aspectRatio='1000/'+Math.ceil(n/2)*250; box.style.backgroundImage='url(dm/tv-'+k+'-s-v'+(V.v||1)+'.webp)'; } else t3vPaint(box,V.k); };   /* 되풀이 장면은 첫 그림이 곧 멈춘 그림 — 이름표를 그 때 자리에 얹는다 */
  window.t3vScan=t3vScan; function t3vScan(card){ [].forEach.call((card||document).querySelectorAll('.tv-in:empty'),function(e){ if(card||!e.closest('.law-card')) e.innerHTML=t3v(e.getAttribute('data-tv')); }); [].forEach.call(document.querySelectorAll('.tv-in:empty'),function(e){ e.innerHTML=t3v(e.getAttribute('data-tv')); }); [].forEach.call(document.querySelectorAll('.t3v:not(.t3v-w)'),function(b){ b.classList.add('t3v-w'); var c=navigator.connection||{}; if(coRotRM||c.saveData) window.t3vOff(b); else t3vPaint(b,T3V[b.getAttribute('data-t3v')].k||.3); if(t3vObs) t3vObs.observe(b); }); }
  try{ if('IntersectionObserver' in window) t3vObs=new IntersectionObserver(function(es){ es.forEach(function(e){ var b=e.target; if(e.isIntersecting&&e.intersectionRatio>=.35){ if(!b._hold) t3vPlay(b); } else t3vStop(b); }); },{threshold:[0,.35]});
   document.addEventListener('click',function(e){ var t=e.target, s=t.closest&&t.closest('.t3v-st button'), b; if(s){ b=s.parentNode.previousElementSibling; if(b){ b._hold=false; t3vPlay(b,T3V[b.getAttribute('data-t3v')].st[+s.getAttribute('data-i')][0]); } return; }
@@ -23928,7 +23979,17 @@ window.tbClassCopy=function(btn){
   CP3.forEach(function(x){ [].forEach.call(pg.querySelectorAll('details>summary'),function(sm){ if((sm.textContent||'').indexOf(x[0])<0) return; cpQ3(sm.parentNode.querySelector(':scope>.details-content')||sm.parentNode,x[1]); }); });
   cpQ3(cpIn(cpCard(pg,'LEED 기법'),'펼쳐서 전체 보기'),CP3L);
  }
- window.tbCpEx=cpArt3;
+ /* v26.69 — 현장대응·사고처리 칸마다 장면 영상(형님 2026-12-26 「사고처리와 현장대응도 영상을 만들어서 넣자」). 칸 제목으로 찾아 맨 위에 건다 · 본문 글은 그대로 · 영상이 없는 칸은 건너뛴다. 핑계 멘트 칸은 EXCUSES 차례대로 m01~ */
+ var TVP=[['page-co_excuse','① 고성·욕설을 반복','h01'],
+  ['page-co_excuse','⑩ 침 뱉기','h10'],
+  ['page-co_excuse','⑬ 가족·동승자','h13'],
+  ['page-acc_types','2차사고 위험 상황','dog']];
+ function tvAt(h,k,al){ var el, b; if(!T3V[k]) return; if(h.tagName==='SUMMARY'){ b=h.parentNode.querySelector(':scope>.details-content')||h.parentNode; if(b.querySelector(':scope>.tv-in')) return; } else if(h.nextElementSibling&&h.nextElementSibling.classList.contains('tv-in')) return;
+  el=document.createElement('div'); el.className='tv-in'; el.setAttribute('data-tv',k); el.setAttribute('role','group'); el.setAttribute('aria-label',al+' — 장면 영상'); if(h.tagName!=='SUMMARY'||b===h.parentNode) h.parentNode.insertBefore(el,h.nextSibling); else b.insertBefore(el,b.firstChild); }
+ function tvPut(){ TVP.forEach(function(x){ var r=document.getElementById(x[0]); if(!r) return; var h=[].filter.call(r.querySelectorAll('summary,.card-title,h5'),function(e){ return (e.textContent||'').indexOf(x[1])>=0; })[0]; if(h) tvAt(h,x[2],x[1]); });
+  if(typeof EXCUSES!=='undefined') [].forEach.call(document.querySelectorAll('#excuses_list details.excuse-card>summary'),function(h){ for(var i=0;i<EXCUSES.length;i++) if(EXCUSES[i].title===h.textContent){ tvAt(h,'m'+(i<9?'0':'')+(i+1),EXCUSES[i].title); return; } });
+  t3vScan(); }
+ window.tbCpEx=function(){ cpArt3(); tvPut(); };
  /* v25.66 — 직장관계·회복의 남은 접이 칸마다 한 줄 그림(형님 2026-12-05 「하위 내용 포함해서 전부」 「계속 진행」). 글은 그 칸 본문의 이어진 조각만(need) */
  var CP4S=[['② 무임승차',[['📝','단체방에 글로 남겨 둔다'],['📊','건수·시간 데이터로 팀장에게 공론화한다'],['✕','뒤에서 불평은 금물',1]]],
   ['③ 후배 지도',[['📏','기준을 보여준다'],['👏','칭찬은 사람들 앞'],['🤫','지적은 따로'],['✕','‘나 때는’ 금지',1]]],
@@ -24172,28 +24233,31 @@ window.tbClassCopy=function(btn){
    var c1=daCard(pg,'오늘도 왜'), r1=c1?c1.querySelector(':scope>.report-step'):null;
    if(r1&&!c1.querySelector('.da-why')&&stHas(c1,['① 안전','② 원활(소통)','그 순간 무엇이 더 큰 위험인지','위험을 미리 막고(통제·수신호)','위험을 만드는 행위를 바로잡고(단속)','벌어진 일을 수습(사고처리)']))
     c1.insertBefore(daMk('da-why','두 축 — 안전과 원활(소통) · 부딪칠 땐 그 순간 무엇이 더 큰 위험인지로 판단 · 교통경찰은 위험을 미리 막고, 바로잡고, 수습한다',
-     '<div class="da-scale" aria-hidden="true"><i class="da-beam"><b>① 안전</b><b>② 원활(소통)</b></i><span class="da-pv">▲</span></div><em>부딪칠 땐 — 그 순간 무엇이 더 큰 위험인지</em>'
-     +'<div class="da-3">'+[['🚧','미리 막고','통제·수신호'],['🚓','바로잡고','단속'],['🚑','수습','사고처리']].map(function(x,i){ return '<i style="--i:'+i+'"><b aria-hidden="true">'+x[0]+'</b><strong>'+x[1]+'</strong><small>'+x[2]+'</small></i>'; }).join('<span aria-hidden="true">→</span>')+'</div>'),r1);
-   var c2=daCard(pg,'근무시작 컨디션 자가점검'), ib=c2?c2.querySelector(':scope>.info-box'):null, K=[['😴','수면'],['😪','졸림'],['🌙','연속 야간'],['☕','각성'],['🩺','몸 신호']];
-   if(ib&&!c2.querySelector('.da-chk')&&stHas(c2,K.map(function(x){ return x[1]; }).concat(['2개 이상 빨간불이면','그날은 2차사고 위험 작업을 줄이고 안전한 임무 우선']))){
-    var e2=daMk('da-chk','근무시작 컨디션 — 수면 · 졸림 · 연속 야간 · 각성 · 몸 신호 · 눌러서 빨간불 표시(저장하지 않음)','<div class="da-chk-r">'+K.map(function(x){ return '<button type="button" aria-pressed="false"><b aria-hidden="true">'+x[0]+'</b>'+x[1]+'<i aria-hidden="true"></i></button>'; }).join('')+'</div><em class="da-chk-s">빨간불인 것을 누르십시오 · 저장하지 않습니다</em>','group');
+     t3('pw')+'<em>부딪칠 땐 — 그 순간 무엇이 더 큰 위험인지</em>'
+     +'<div class="da-3">'+[['dw1','미리 막고','통제·수신호'],['dw2','바로잡고','단속'],['dw3','수습','사고처리']].map(function(x,i){ return '<i style="--i:'+i+'">'+t3(x[0])+'<span><strong>'+x[1]+'</strong><small>'+x[2]+'</small></span></i>'; }).join('<u aria-hidden="true">→</u>')+'</div>','group'),r1);
+   var w1=c1?c1.querySelector(':scope>.warn-box'):null;
+   if(w1&&!c1.querySelector('.da-say')&&stHas(c1,['모르는 운전자에게 일깨우기','이유 한마디를 얹으면','2차사고 위험 현장','이동·임시견인은 처벌이 아니라 안전 조치다']))
+    c1.insertBefore(daMk('da-say','단속에 불쾌해하는 운전자에게 짧게 일깨우는 영상 · 보험사 견인을 기다리겠다는 운전자에게 안전한 곳으로 옮기자고 말하는 영상','<div><b class="sc-h">모르는 운전자에게 일깨우기</b>'+t3('dt1')+'</div><div><b class="sc-h">2차사고 위험 현장</b>'+t3('dt2')+'</div>','group'),w1);
+   var c2=daCard(pg,'근무시작 컨디션 자가점검'), ib=c2?c2.querySelector(':scope>.info-box'):null, K=['수면','졸림','연속 야간','각성','몸 신호'];
+   if(ib&&!c2.querySelector('.da-chk')&&stHas(c2,K.concat(['2개 이상 빨간불이면','그날은 2차사고 위험 작업을 줄이고 안전한 임무 우선']))){
+    var e2=daMk('da-chk','근무시작 컨디션 — 수면 · 졸림 · 연속 야간 · 각성 · 몸 신호 · 눌러서 빨간불 표시(저장하지 않음)','<div class="da-chk-r">'+K.map(function(x,i){ return '<button type="button" aria-pressed="false"><b class="ph" style="background-image:url(dm/st-co'+(i+1)+'-v1.webp)" aria-hidden="true"></b>'+x+'<i aria-hidden="true"></i></button>'; }).join('')+'</div><em class="da-chk-s">빨간불인 것을 누르십시오 · 저장하지 않습니다</em>','group');
     [].forEach.call(e2.querySelectorAll('button'),function(bt){ bt.addEventListener('click',function(){ var on=bt.getAttribute('aria-pressed')!=='true'; bt.setAttribute('aria-pressed',on?'true':'false'); var n=e2.querySelectorAll('button[aria-pressed=true]').length, st=e2.querySelector('.da-chk-s'); e2.classList.toggle('warn',n>=2); st.textContent=n>=2?'빨간불 '+n+'개 — 그날은 2차사고 위험 작업을 줄이고 안전한 임무 우선':(n?'빨간불 '+n+'개':'빨간불인 것을 누르십시오 · 저장하지 않습니다'); }); });
     c2.insertBefore(e2,ib.nextSibling); }
-   var c3=daCard(pg,'출근 직후 점검'), ul=c3?c3.querySelector(':scope>ul.checklist'):null, G=[['🔶','라바콘'],['🔺','안전삼각대'],['🔥','불꽃신호기'],['🦺','안전조끼'],['🪄','발광봉'],['🍺','음주감지기'],['📹','바디캠'],['🔋','보조배터리']];
+   var c3=daCard(pg,'출근 직후 점검'), ul=c3?c3.querySelector(':scope>ul.checklist'):null, G=['라바콘','안전삼각대','불꽃신호기','안전조끼','발광봉','음주감지기','바디캠','보조배터리'];
    if(ul&&!c3.querySelector('.sx-hero[data-k=am]')&&stHas(c3,['전일 지시·전파','수배·집회·행사·VIP','장구 점검','차량 점검','기상·일출일몰'])){
     var h3=document.createElement('div'); h3.className='sx-hero sx-in'; h3.setAttribute('data-k','am'); h3.setAttribute('role','img'); h3.setAttribute('aria-label','출근 직후 10분 — 전일 지시·전파, 수배·집회·행사·VIP, 장구 점검, 차량 점검, 기상·일출일몰');
-    h3.innerHTML=sxStepsHtml(['전일 지시·전파','수배·집회·행사·VIP','장구 점검','차량 점검','기상·일출일몰'],['📋','📢','🦺','🚓','🌤️'],false); c3.insertBefore(h3,ul); }
-   if(ul&&!c3.querySelector('.da-gear')&&stHas(c3,G.map(function(x){ return x[1]; }))){
-    var e3=daMk('da-gear','장구 점검 여덟 — 눌러서 챙긴 것 표시(저장하지 않음)','<b class="da-gear-h">장구 점검</b><div class="da-gear-r">'+G.map(function(x){ return '<button type="button" aria-pressed="false"><b aria-hidden="true">'+x[0]+'</b>'+x[1]+'</button>'; }).join('')+'</div><em class="da-gear-s">챙긴 것을 누르십시오 · 저장하지 않습니다</em>','group');
+    h3.innerHTML=scP([['am1','1 전일 지시·전파'],['am2','2 수배·집회·행사·VIP'],['am3','3 장구 점검'],['am4','4 차량 점검'],['am5','5 기상·일출일몰']]); c3.insertBefore(h3,ul); }
+   if(ul&&!c3.querySelector('.da-gear')&&stHas(c3,G)){
+    var e3=daMk('da-gear','장구 점검 여덟 — 눌러서 챙긴 것 표시(저장하지 않음)','<b class="da-gear-h">장구 점검</b><div class="da-gear-r">'+G.map(function(x,i){ return '<button type="button" aria-pressed="false"><b class="ph" style="background-image:url(dm/st-ge'+(i+1)+'-v1.webp)" aria-hidden="true"></b>'+x+'</button>'; }).join('')+'</div><em class="da-gear-s">챙긴 것을 누르십시오 · 저장하지 않습니다</em>','group');
     [].forEach.call(e3.querySelectorAll('button'),function(bt){ bt.addEventListener('click',function(){ bt.setAttribute('aria-pressed',bt.getAttribute('aria-pressed')!=='true'?'true':'false'); var n=e3.querySelectorAll('button[aria-pressed=true]').length; e3.querySelector('.da-gear-s').textContent=n+' / '+G.length+(n===G.length?' — 다 챙겼습니다':''); }); });
     c3.insertBefore(e3,ul.nextSibling); }
    var c4=daCard(pg,'교대·인수인계'), r4=c4?c4.querySelector(':scope>.report-step'):null;
    if(r4&&!c4.querySelector('.da-hand')&&stHas(c4,['인수 시','진행 중 사건·미회수 장비·통제 중 구간','구두+메모','인계 시','처리 단계(KICS 입력 여부)·예정 사항']))
     c4.insertBefore(daMk('da-hand','인수·인계 — 진행 중 사건·미회수 장비·통제 중 구간을 구두+메모로 · 처리 단계(KICS 입력 여부)·예정 사항을 명확히',
-     '<div class="da-hand-r"><span><b>👮 인계 시</b><small>처리 단계(KICS 입력 여부)·예정 사항</small></span><i class="da-memo" aria-hidden="true">📝</i><span><b>👮 인수 시</b><small>진행 중 사건·미회수 장비·통제 중 구간</small></span></div><em>구두+메모</em>'),r4);
+     t3('dhd')+'<div class="da-hand-r"><span><b>인계 시</b><small>처리 단계(KICS 입력 여부)·예정 사항</small></span><i class="da-memo" aria-hidden="true">→</i><span><b>인수 시</b><small>진행 중 사건·미회수 장비·통제 중 구간</small></span></div><em>구두+메모</em>','group'),r4);
    var c5=daCard(pg,'오피서 세이프티'), t5=c5?c5.querySelector(':scope>.card-title'):null;
    if(t5&&!c5.querySelector('.da-os')&&stHas(c5,['총격 528 vs 교통 523','자만이 위험을 부른다','위치가 전부','WIN']))
-    c5.insertBefore(daMk('da-os','2010~2019 총격 528 대 교통 523 — 거의 같다 · 자만 · 위치 · WIN','<div class="os-bars">'+osBar(528,528,'g','총격')+osBar(523,528,'r','교통')+'</div><div class="os-5">'+['자만이 위험을 부른다','위치가 전부','WIN'].map(function(x,i){ return '<i style="--i:'+i+'">'+x+'</i>'; }).join('')+'</div>'),t5.nextSibling);
+    c5.insertBefore(daMk('da-os','2010~2019 총격 528 대 교통 523 — 거의 같다 · 자만 · 위치 · WIN',t3('osd')+'<div class="os-bars">'+osBar(528,528,'g','총격')+osBar(523,528,'r','교통')+'</div><div class="os-5">'+['자만이 위험을 부른다','위치가 전부','WIN'].map(function(x,i){ return '<i style="--i:'+i+'">'+x+'</i>'; }).join('')+'</div>'),t5.nextSibling);
   }
   var sp=document.getElementById('page-sop_safety'); if(sp){ [].forEach.call(sp.querySelectorAll('details'),function(d){ var sm=d.querySelector(':scope>summary'), b=d.querySelector(':scope>div'); if(!sm||!b||b.querySelector('.sx-mini,.da-mini')) return; var t=sm.textContent||'';
     if(t.indexOf('욕설·폭력·공무집행방해')>=0&&stHas(b,['거리 유지 + 채증(영상)','단독 제압 자제','112 지원요청'])) b.insertBefore(daMk('da-mini da-abuse','거리 유지 + 채증(영상) · 단독 제압 자제 · 112 지원요청',
@@ -25329,7 +25393,7 @@ window.tbClassCopy=function(btn){
  'ln-5970':function(){ return uaTiles([['👛','길에 떨어진 지갑을 주워','점유이탈물횡령'],['🚌','버스의 승객이 물건을 두는 내린 것을 다른 승객이 가지고 감','점유이탈물횡령'],['🚖','손님이 택시에 두고 내린 지갑을 택시기사가','점유이탈물횡령'],['🚕','택시내 승객이 두고 내린 지갑을 다른 손님이','절도'],['🏧','은행 ATM기 위에 두고 나온 현금','절도'],['🍽️','식당에 놓고 나온 지갑을 종업원이','절도']],'관리권한이 있는 상태에서 승객이 이 물건을 가져 갔을 때 절도 해당'); }
  };
  window.tbMr=function(w,k,txt,nm){ var f=(w==='l'?MRL:MRN)[k]; if(!f) return ''; try{ var g=f(), t=stSq(String(txt).replace(/<[^>]+>/g,'')), no=g.n.filter(function(x){ return t.indexOf(stSq(x))<0; }); if(no.length){ if(window.tbUaMiss.indexOf(k+':'+no[0])<0) window.tbUaMiss.push(k+':'+no[0]); return ''; } return '<div class="ua-x il dc sf-g run" data-k="mr" role="img" aria-label="'+uaE(nm||k)+'">'+g.h+'</div>'; }catch(e){ __tbq(e,1475); return ''; } };
- function sxAll(){ try{ mrArt(); }catch(e){ __tbq(e,1473); } try{ dmArt(); }catch(e){ __tbq(e,1439); } try{ lwEn(); }catch(e){ __tbq(e,1443); } try{ usArt(); }catch(e){ __tbq(e,1444); } try{ ilArt(); }catch(e){ __tbq(e,1445); } try{ fgArt(); }catch(e){ __tbq(e,1446); } try{ dcArt(); }catch(e){ __tbq(e,1447); } try{ stArt2(); }catch(e){ __tbq(e,1451); } try{ enArt(); }catch(e){ __tbq(e,1437); } try{ fdArt(); }catch(e){ __tbq(e,1436); } try{ atArt(); }catch(e){ __tbq(e,1435); } try{ fpArt(); }catch(e){ __tbq(e,1434); } try{ tfArt(); }catch(e){ __tbq(e,1433); } try{ osMore(); }catch(e){ __tbq(e,1432); } try{ eqArt(); }catch(e){ __tbq(e,1431); } try{ seArt(); }catch(e){ __tbq(e,1430); } try{ ckArt(); }catch(e){ __tbq(e,1428); } try{ niArt(); }catch(e){ __tbq(e,1427); } try{ shArt(); }catch(e){ __tbq(e,1426); } try{ pgArt(); }catch(e){ __tbq(e,1425); } try{ dkArt(); }catch(e){ __tbq(e,1424); } try{ ssArt(); }catch(e){ __tbq(e,1423); } try{ huArt(); if(!huT) huRun(); }catch(e){ __tbq(e,1421); } try{ scArt(); }catch(e){ __tbq(e,1420); } try{ dgArt(); }catch(e){ __tbq(e,1417); } try{ osArt(); }catch(e){ __tbq(e,1418); } try{ daArt(); }catch(e){ __tbq(e,1419); } try{ stArt(); }catch(e){ __tbq(e,1413); } try{ exArt(); }catch(e){ __tbq(e,1414); } try{ sfArt(); }catch(e){ __tbq(e,1415); } try{ cpArt(); }catch(e){ __tbq(e,1453); } try{ cpArt2(); }catch(e){ __tbq(e,1454); } try{ cpArt3(); }catch(e){ __tbq(e,1455); } try{ cpArt4(); }catch(e){ __tbq(e,1457); } try{ cpArt5(); }catch(e){ __tbq(e,1458); } try{ cpArt6(); }catch(e){ __tbq(e,1459); } try{ cpArt7(); }catch(e){ __tbq(e,1460); } try{ cpArt8(); }catch(e){ __tbq(e,1461); } try{ hsArt(); }catch(e){ __tbq(e,1416); } try{ sxDogma(); }catch(e){ __tbq(e,1408); } try{ sxTalk(); }catch(e){ __tbq(e,1411); } try{ sxHub(); }catch(e){ __tbq(e,1408); } try{ sxMini(); }catch(e){ __tbq(e,1408); } try{ sxExpr(); }catch(e){ __tbq(e,1408); } try{ sxTow(); }catch(e){ __tbq(e,1408); } try{ sxLaws(); }catch(e){ __tbq(e,1408); } try{ sxFlow(); }catch(e){ __tbq(e,1408); } try{ sxCivil(); }catch(e){ __tbq(e,1408); } try{ lhArt(); }catch(e){ __tbq(e,1408); } try{ lhMore(); }catch(e){ __tbq(e,1408); } try{ lhFaq(); }catch(e){ __tbq(e,1408); } try{ lhExam(); setTimeout(lhExam,500); }catch(e){ __tbq(e,1408); } try{ lhJur(); }catch(e){ __tbq(e,1408); } try{ cgPut(); }catch(e){ __tbq(e,1408); } }
+ function sxAll(){ try{ mrArt(); }catch(e){ __tbq(e,1473); } try{ dmArt(); }catch(e){ __tbq(e,1439); } try{ lwEn(); }catch(e){ __tbq(e,1443); } try{ usArt(); }catch(e){ __tbq(e,1444); } try{ ilArt(); }catch(e){ __tbq(e,1445); } try{ fgArt(); }catch(e){ __tbq(e,1446); } try{ dcArt(); }catch(e){ __tbq(e,1447); } try{ stArt2(); }catch(e){ __tbq(e,1451); } try{ enArt(); }catch(e){ __tbq(e,1437); } try{ fdArt(); }catch(e){ __tbq(e,1436); } try{ atArt(); }catch(e){ __tbq(e,1435); } try{ fpArt(); }catch(e){ __tbq(e,1434); } try{ tfArt(); }catch(e){ __tbq(e,1433); } try{ osMore(); }catch(e){ __tbq(e,1432); } try{ eqArt(); }catch(e){ __tbq(e,1431); } try{ seArt(); }catch(e){ __tbq(e,1430); } try{ ckArt(); }catch(e){ __tbq(e,1428); } try{ niArt(); }catch(e){ __tbq(e,1427); } try{ shArt(); }catch(e){ __tbq(e,1426); } try{ pgArt(); }catch(e){ __tbq(e,1425); } try{ dkArt(); }catch(e){ __tbq(e,1424); } try{ ssArt(); }catch(e){ __tbq(e,1423); } try{ huArt(); if(!huT) huRun(); }catch(e){ __tbq(e,1421); } try{ scArt(); }catch(e){ __tbq(e,1420); } try{ dgArt(); }catch(e){ __tbq(e,1417); } try{ osArt(); }catch(e){ __tbq(e,1418); } try{ daArt(); }catch(e){ __tbq(e,1419); } try{ stArt(); }catch(e){ __tbq(e,1413); } try{ exArt(); }catch(e){ __tbq(e,1414); } try{ sfArt(); }catch(e){ __tbq(e,1415); } try{ cpArt(); }catch(e){ __tbq(e,1453); } try{ cpArt2(); }catch(e){ __tbq(e,1454); } try{ cpArt3(); }catch(e){ __tbq(e,1455); } try{ cpArt4(); }catch(e){ __tbq(e,1457); } try{ cpArt5(); }catch(e){ __tbq(e,1458); } try{ cpArt6(); }catch(e){ __tbq(e,1459); } try{ cpArt7(); }catch(e){ __tbq(e,1460); } try{ cpArt8(); }catch(e){ __tbq(e,1461); } try{ hsArt(); }catch(e){ __tbq(e,1416); } try{ sxDogma(); }catch(e){ __tbq(e,1408); } try{ sxTalk(); }catch(e){ __tbq(e,1411); } try{ sxHub(); }catch(e){ __tbq(e,1408); } try{ sxMini(); }catch(e){ __tbq(e,1408); } try{ sxExpr(); }catch(e){ __tbq(e,1408); } try{ sxTow(); }catch(e){ __tbq(e,1408); } try{ sxLaws(); }catch(e){ __tbq(e,1408); } try{ sxFlow(); }catch(e){ __tbq(e,1408); } try{ sxCivil(); }catch(e){ __tbq(e,1408); } try{ lhArt(); }catch(e){ __tbq(e,1408); } try{ lhMore(); }catch(e){ __tbq(e,1408); } try{ lhFaq(); }catch(e){ __tbq(e,1408); } try{ lhExam(); setTimeout(lhExam,500); }catch(e){ __tbq(e,1408); } try{ lhJur(); }catch(e){ __tbq(e,1408); } try{ cgPut(); }catch(e){ __tbq(e,1408); } try{ tvPut(); }catch(e){ __tbq(e,1476); } }
  try{ window.tbSx=sxAll; if(typeof onReady==='function') onReady(sxAll); else sxAll(); if(typeof onPage==='function') ['sop_dogma','acc_hub','sop_safety','expr_dogma','laws','enforce','co_psych','co_stress','co_excuse','co_staff','sop_enforce','sop_daily','sop_seongmo','rep1','mynote','drunk','police_gen','shift_cal','noinsure','checklist','sop_season','traffic_fac','future_police','acc_types','doc_manual','civil_remedy','life_help','civil_answer','doc_needed','sop_taas','edu','sop_faq','exam','sop_jurisdiction','shift_cal','settings'].forEach(function(pid){ onPage(pid,sxAll); }); }catch(e){ __tbq(e,1408); }
  /* v24.86 — 현장심리 머리 그림: 이 화면의 칸 전부를 차례로(형님 「3초는 뜬금없다 · 내용들 모두를 돌아가며」). 목록은 화면에서 읽는다 — 보이는 맨 위 칸을 보이는 차례대로(이 화면은 CSS order 로 차례를 잡으므로 자리값으로 잰다). 칸은 60ms 뒤 접이로 바뀌며 새 요소가 되니 갈 때는 id 로 다시 찾는다 */
  var coRotT=null, coRotI=0, coRotL=[], coRotRM=false; try{ coRotRM=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches); }catch(e){}
