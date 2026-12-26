@@ -6737,6 +6737,18 @@ html body .se-cs .se-hs-l>div.k1{border-left-color:#b45309}
 html body .se-cs .se-hs-l>div.k2{border-left-color:#b91c1c}
 html body .wp-b.k-cd1{border-left-color:#b45309}
 html body .wp-b.k-cd2{border-left-color:#b91c1c}
+html body .wp-hd.cd2{margin:-14px -14px 10px;padding:14px;background:#b91c1c;border-radius:18px 18px 0 0}
+html body .wp-hd.cd1{margin:-14px -14px 10px;padding:14px;background:#92400e;border-radius:18px 18px 0 0}
+html body .wp-hd.cd1>*,html body .wp-hd.cd2>*{color:#fff}
+html body .wp-cd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:4px 0 8px}
+html body .wp-cd>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:58px;padding:6px 2px;border-radius:10px;background:#92400e;color:#fff;font-size:12.5px;font-weight:800;line-height:1.25;text-align:center}
+html body .wp-cd>span.no{background:#b91c1c}
+html body .wp-cd b{font-size:18px;font-weight:900;color:#fff}
+html body .wp-cw{margin-top:8px;padding:9px;border-radius:10px;border:1.5px dashed var(--hd-line);background:var(--hd-surf)}
+html body .wp-cw>b{display:block;font-size:13.5px;font-weight:900;color:var(--text)}
+html body .wp-cw>small{display:block;margin:2px 0 7px;font-size:12px;font-weight:700;line-height:1.45;color:var(--hd-ink2)}
+html body .wp-cw .cw-wr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+html body .wp-kma{margin-top:7px;min-height:36px;padding:4px 12px;border:1.5px solid var(--hd-line);border-radius:999px;background:var(--hd-bluebg);color:var(--text);font-size:12.5px;font-weight:900;cursor:pointer}
 html body .wp-bh{display:flex;align-items:center;gap:7px;margin-bottom:4px}
 html body .wp-bh>span{font-size:22px;line-height:1}
 html body .wp-bh>b{font-size:15px;font-weight:900;color:var(--text);line-height:1.3}
@@ -7731,6 +7743,14 @@ html body .v7 .v8-tags>button{padding-left:3px;padding-right:3px;animation:v7pop
 @media (prefers-reduced-motion:reduce){.v8-glass>i{transition:none!important}}
 /* v25.74 — 날씨·야간 팝업 장면 */
 html body .wp-sc{margin:8px 0 10px}
+/* 날씨 팝업 영상 : 자리를 미리 잡아 두어 받는 동안 글이 밀리지 않는다 */
+html body .wp-vd{position:relative;margin:6px 0 8px}
+html body .wp-vl{aspect-ratio:1000/690}
+html body .wp-vd.on .wp-vl{aspect-ratio:auto}
+html body .wp-vd .wp-fb{position:absolute;left:0;right:0;top:0}
+html body .wp-vd.on .wp-fb{display:none}
+html body .wp-vd.no .wp-fb{position:static}
+html body .wp-vd .t3v{border-radius:10px;overflow:hidden}
 html body .wp-rd{position:relative;height:92px;overflow:hidden;border-radius:12px;background:linear-gradient(#cfe0f2 0 38%,#5b6675 38% 100%)}
 html body .wp-rd b{position:absolute;font-weight:900;line-height:1}
 html body .wp-rd b span{display:inline-block;transform:scaleX(-1)}
@@ -8341,7 +8361,8 @@ window.addEventListener('load',function(){setTimeout(function(){if(!window.__tbo
 <div class="info-box" style="font-size:12px;line-height:1.7">▶ 한파특보 발령 시에도 <b>현재 기온이 영상(0℃)이면 일상 근무 가능</b><br>▶ 기상특보와 체감온도 단계가 다르면 <b>상위 단계 적용</b> (예: 특보 '한파경보' · 체감 '-5℃' → 한파경보 근무방법 준수)<br>▶ 지역별 한파특보와 체감온도는 <b>기상청 날씨누리</b>에서 확인</div>
 <details><summary>📏 단계 셈 · 알리는 때 · 한계</summary><div class="details-content" style="line-height:1.75;font-size:13.5px">
 <p><b>체감온도</b><br>• 기상청 겨울철(10~4월) 식으로 이 앱이 셈합니다. 기온 10℃ 이하이고 바람 1.3m/s 이상일 때만 쓰고, 그 밖에는 기온을 그대로 봅니다.<br>• 홈 날씨의 큰 체감 숫자는 습도와 햇볕까지 넣은 다른 셈이라 몇 도 다를 수 있습니다. 근무 단계는 이 카드의 값으로 봅니다.</p>
-<p><b>알리는 때</b><br>• 앞으로 12시간 안에 한파경보 근무방법에 들면 홈에 한 줄이 뜹니다. 홈의 🏍 싸이카 근무를 켰거나 특보를 직접 골랐으면 한파주의보 근무방법부터 뜹니다.<br>• 날씨 근무 지침 팝업에는 두 단계 모두 나옵니다.</p>
+<p><b>알리는 때</b><br>• 앞으로 12시간 안에 한파경보 근무방법에 들면 홈에 한 줄이 뜹니다. 홈의 🏍 싸이카 근무를 켰거나 특보를 직접 골랐으면 한파주의보 근무방법부터 뜹니다.<br>• 날씨 근무 지침 팝업에는 두 단계 모두 나옵니다.<br>• 특보를 직접 고르면 그 자리에서 팝업이 뜨고 「한파경보」로 적습니다. 체감으로 셈한 단계는 「한파경보 수준」으로 나눠 적습니다.</p>
+<p><b>기상청 한파특보 발표 기준</b>(10~4월, 기상청 특보 발표기준)<br>• 한파주의보 — 아침 최저기온이 전날보다 10℃ 이상 떨어져 3℃ 이하이면서 평년보다 3℃ 이상 낮을 때, 또는 -12℃ 이하가 2일 이상 이어질 것으로 예상될 때<br>• 한파경보 — 아침 최저기온이 전날보다 15℃ 이상 떨어져 3℃ 이하이면서 평년보다 3℃ 이상 낮을 때, 또는 -15℃ 이하가 2일 이상 이어질 것으로 예상될 때<br>• 특보는 아침 최저기온으로, 위 근무 단계는 체감온도로도 정하므로 둘이 다를 수 있습니다.</p>
 <p><b>한계</b><br>• 기상청 관측이 아니라 Open-Meteo 예보로 셈합니다. 현장 바람은 다를 수 있으니 경계값 근처면 날씨누리를 확인하십시오.<br>• 체감이 -3.2℃보다 낮아도 기온이 영상이면 일상 근무로 봅니다. 업무연락의 특보 단서를 체감에도 같이 본 것입니다.<br>• 앱을 닫으면 알림이 가지 않습니다.</p>
 <p><b>근거</b><br>• 서울청 교통안전과 「혹한기 교통 외근경찰 근무방법 알림」('26.12.24)<br>• 체감 -3.2℃ · -10.5℃ — 기상청 체감온도 단계의 「주의」 · 「경고」 문턱과 같은 값(공공데이터포털)<br>• 체감온도 식 — 기상청 기상자료개방포털(대조일 2026.12.26)</p></div></details> </div> <div class="card" style="border:2px solid #3b82f6"> <div class="card-title">❄️ 겨울 — 폭설·결빙</div> <div class="report-step"><h5>① 사전 단계 (대설 예보 시)</h5><p>기상특보 모니터링 → 시설공단(02-2290-6114)·구청 제설 공조 확인 → 취약지점 염화칼슘 적치 확인 → 견인업체 대기 점검</p></div> <div class="report-step"><h5>② 결빙 예방 — 고가·교량이 먼저 언다</h5><p><b>경부 서울구간·올림픽대로·고가도로·교량 상판</b>은 지면보다 먼저 결빙(블랙아이스). 새벽 02~07시 취약시간 순찰 강화, 결빙 의심 즉시 시설공단 통보.</p></div> <div class="report-step"><h5>③ 폭설 시 선조치 — 고갯길</h5><p><b>헌릉로 등 고갯길은 선제 통제 판단</b>. 등판 불가 대형차를 먼저 차단 — 한 대가 멈추면 도로 전체가 마비됩니다. 미끄럼 다발지점 라바콘, 체인 미장착 차량 진입 안내.</p></div> <div class="report-step"><h5>④ 최악 시 — 우회 조치</h5><p>통제구간 지정 → 우회로 안내 → TBS·교통정보센터 전파(내비 반영) → 상황보고. 통제가 늦으면 고립차량 구조가 본 업무가 됩니다.</p></div> <div class="report-step"><h5>⑤ 겨울 기상특보 기준 — 눈·추위·바람</h5><p><b>대설</b> 주의보 — 24시간 동안 내려 쌓인 눈 <b>5cm 이상</b> 예상 · 경보 — <b>20cm 이상</b>(산지는 30cm 이상)<br><b>한파</b>(10~4월) 주의보 — 아침 최저기온이 전날보다 <b>10℃ 이상</b> 내려 3℃ 이하이면서 평년값보다 3℃ 이상 낮을 것으로 예상될 때, 또는 아침 최저 <b>-12℃ 이하</b>가 2일 이상 이어질 것으로 예상될 때 · 경보 — 같은 꼴로 <b>15℃ 이상</b> 하강, 또는 <b>-15℃ 이하</b> 2일 이상<br><b>강풍</b> 주의보 — 육상 풍속 <b>14m/s</b> 이상 또는 순간풍속 20m/s 이상 예상 · 경보 — 풍속 <b>21m/s</b> 이상 또는 순간풍속 26m/s 이상 예상(산지는 기준이 더 높다)<br><span style="color:var(--text-dim);font-size:12px">기상법 시행령 별표 1(2026.9.18 시행) · 발효 여부는 기상청 특보로 확인</span></p></div> <div class="report-step"><h5>⑥ 눈·빙판길 감속 — 법령이 정한 속도</h5><p>비·안개·눈 등 거친 날씨에는 최고속도에서 아래만큼 <b>줄여 달려야 한다</b>.<br>• 최고속도의 <b>100분의 20</b> 감속 — 비가 내려 노면이 젖어 있는 경우 · 눈이 <b>20mm 미만</b> 쌓인 경우<br>• 최고속도의 <b>100분의 50</b> 감속 — 폭우·폭설·안개 등으로 가시거리가 <b>100m 이내</b>인 경우 · 노면이 <b>얼어붙은</b> 경우 · 눈이 <b>20mm 이상</b> 쌓인 경우<br>• 가변형 속도제한표지로 최고속도를 정한 곳은 그 표지를 따른다.<br>계산 예) 최고속도 80km/h 도로가 얼어붙었으면 40km/h · 최고속도 50km/h 도로에 눈이 20mm 미만 쌓였으면 40km/h.<br><span style="color:var(--text-dim);font-size:12px">도로교통법 시행규칙 제19조 제2항</span></p></div> <div class="report-step"><h5>⑦ 밖에 서는 사람 — 한랭질환</h5><p>한랭질환은 <b>저체온증·동상·동창</b> 등이다. 나가기 전 <b>체감온도</b>를 본다(홈 날씨 줄의 큰 숫자가 체감). 내복이나 얇은 옷을 <b>여러 겹</b> 겹쳐 입고, 장갑·목도리·모자·마스크로 드러난 곳을 가린다.<br><span style="color:var(--text-dim);font-size:12px">질병관리청 2025-2026절기 한랭질환 응급실감시체계 운영 결과 발표(2025.12.22 · 정책브리핑) · 겨울 근무 단계(여름의 혹서기 근무지침에 해당하는 것)는 그해 내려오는 지침을 따른다 — 2026년 겨울 단계는 위 「🥶 겨울 — 혹한기 근무방법」</span></p></div> </div> <div class="card" style="border:2px solid #7c3aed"> <div class="card-title">📝 11월 — 수능일 <span style="font-size:11px;font-weight:600;color:var(--text-dim)">2027학년도 · 2026.11.19(목)</span></div> <div class="info-box" style="font-size:12.5px;line-height:1.6">시험 <b>08:40~17:45</b> · 전국 85개 시험지구 1,312개 시험장. 아침에는 수험생이 늦지 않게, 시험 중에는 시험장 둘레가 조용하게 — 그날 일은 이 둘이다.</div> <div class="report-step"><h5>① 아침 — 수험생 등교 시간대 06:00~08:10</h5><p><b>경찰서 등 행정기관의 비상 수송차량을 수험생 이동 경로에 배치</b> · 수도권 지하철 증편 · 관공서·기업체 출근은 <b>10시 이후</b>로 조정 협조 요청.</p></div> <div class="report-step"><h5>② 시험장 둘레</h5><p>시험장 <b>200m 전방부터 차량 출입 통제</b>.</p></div> <div class="report-step"><h5>③ 영어 듣기평가 13:10~13:35</h5><p>이 25분은 소음이 나지 않도록 한다(항공기·헬리콥터 이착륙 조정 · 군 훈련 잠시 중단). 그 밖의 시간에도 시험장 주변을 지나는 버스·열차 등은 서행하고 <b>경적 사용을 자제</b>하도록 당부한다.</p></div> <div class="info-box" style="font-size:12px;line-height:1.6;color:var(--text-dim)">교육부 「2027학년도 대학수학능력시험 당일 안정적 시험 시행을 위한 지원대책」(2026.10.20 국무회의 보고). 날짜·시각은 해마다 다시 나온다 — 다음 해에는 그해 대책을 확인. 관서별 배치·수송 지점은 그해 자체 계획을 따른다.</div> </div> <div class="card" id="tb_fld_card" style="border:2px solid #0284c7"> <div class="card-title">🌊 비 예보로 보는 침수 조심 — 서초구</div>
 <div id="tb_fld_now" class="fld-now" role="status"></div>
@@ -16858,6 +16879,9 @@ try{ onPage('sop_season',function(){ tbFldCard(); }); }catch(e){ __tbq(e,2805); 
      13.12 + 0.6215T − 11.37V^0.16 + 0.3965V^0.16·T (V km/h) · 기온 10℃ 이하이고 풍속 1.3m/s 이상일 때만 · 그 밖에는 기온 그대로(기상자료개방포털 체감온도).
    특보는 앱이 받지 않는다(서버·키 없음). 화면에 그렇게 적고, 쓰는 사람이 직접 고르게 한다(tb_cwr = 단계|고른 때 · 12시간 뒤 지움). 새 요청도 도메인도 없다 — 같은 요청에 시간별 기온 하나만 더 받는다. */
 var TB_CW_H=12, TB_CW_NM=['일상 근무','한파주의보 근무방법','한파경보 근무방법'], TB_CW_DO=['','오토바이 순찰 금지 · 고정근무 지양 · 음주단속 자제','고정근무 · 음주단속 · 오토바이 순찰 모두 금지'], TB_CW_PRE=['🟢 표에 해당 없음','🟡 한파주의보 또는','🔴 한파경보 또는'];
+/* 직접 고른 특보일 때만 「한파경보」 — 체감으로 셈한 것은 「한파경보 수준」으로 적어 진짜 특보처럼 보이지 않게 한다 */
+function tbCwNm(lv,wr){ return lv&&wr!==lv?TB_CW_NM[lv].replace(' 근무방법',' 수준 근무방법'):TB_CW_NM[lv]; }
+var TB_CW_CH=[[],[['오토바이 순찰','금지'],['고정근무','지양'],['음주단속','자제']],[['고정근무','금지'],['음주단속','금지'],['오토바이 순찰','금지']]];
 function tbCwNum(v){ return v!=null&&v!==''&&!isNaN(v); }
 function tbCwFeel(t,ws){ if(!tbCwNum(t)||!tbCwNum(ws)) return null; t=+t; ws=+ws; var r=t; if(t<=10&&ws>=1.3){ var p=Math.pow(ws*3.6,0.16); r=13.12+0.6215*t-11.37*p+0.3965*p*t; } r=Math.round(r*10)/10; return r===0?0:r; }
 function tbCwLv(f,t,wr){ if(tbCwNum(t)&&+t>=0) return 0; return Math.max(f==null?0:f<-10.5?2:f<-3.2?1:0,wr||0); }
@@ -16892,20 +16916,24 @@ function tbCwSrc(S){ return S.wr===S.lv&&S.wr?'직접 고른 '+(S.wr===2?'한파
 /* 홈 한 줄 — 한파경보 근무방법에 들 때(싸이카 근무를 켰거나 특보를 직접 골랐으면 주의보부터). 그 밖에는 아무것도 안 보인다 */
 function tbCwPaint(now){
  var b=document.getElementById('hd_cw'); if(!b) return; now=now||new Date(); var S=tbCwState(now), h='';
- if(S.k==='ok'&&(S.lv===2||(S.lv===1&&(S.wr||wxCycOn())))) h='<span class="i" aria-hidden="true">🥶</span><span class="t"><b>'+TB_CW_NM[S.lv]+' — '+tbCwWhen(S,now)+'</b><em>'+TB_CW_DO[S.lv]+'</em><small>'+(tbCwSrc(S)?tbCwSrc(S)+' · ':'')+'체감 최저 '+tbCwDeg(S.mn.f)+(S.wr?'':' · 특보는 따로 확인')+'</small></span><i class="g" aria-hidden="true">›</i>';
+ if(S.k==='ok'&&(S.lv===2||(S.lv===1&&(S.wr||wxCycOn())))) h='<span class="i" aria-hidden="true">🥶</span><span class="t"><b>'+tbCwNm(S.lv,S.wr)+' — '+tbCwWhen(S,now)+'</b><em>'+TB_CW_DO[S.lv]+'</em><small>'+(tbCwSrc(S)?tbCwSrc(S)+' · ':'')+'체감 최저 '+tbCwDeg(S.mn.f)+(S.wr?'':' · 특보는 따로 확인')+'</small></span><i class="g" aria-hidden="true">›</i>';
  b.innerHTML=h; b.hidden=!h; b.className='hd-fld hd-cw c'+(S.lv||0);
  var c=document.getElementById('page-sop_season'); if(c&&c.classList.contains('active')) tbCwNow(now);
 }
 function wxCycOn(){ try{ return localStorage.getItem('tb_cyc')==='1'; }catch(e){ return false; } }
 function tbCwOpen(){ try{ hdGo('sop','sop_season'); }catch(e){ __tbq(e,2813); } setTimeout(function(){ var c=document.getElementById('tb_cw_card'); if(c){ c.classList.remove('ccol'); tbCwNow(); c.scrollIntoView({block:'start'}); } },380); }
 /* 대비 한마디를 눌렀을 때 붙는 말 */
-function tbCwTip(w,now){ var S=tbCwState(now||new Date(),w); return S.k==='ok'&&S.lv?' · '+TB_CW_NM[S.lv]+'('+(tbCwSrc(S)||'기상청 식 체감 최저 '+tbCwDeg(S.mn.f))+'): '+TB_CW_DO[S.lv]:''; }
+function tbCwTip(w,now){ var S=tbCwState(now||new Date(),w); return S.k==='ok'&&S.lv?' · '+tbCwNm(S.lv,S.wr)+'('+(tbCwSrc(S)||'기상청 식 체감 최저 '+tbCwDeg(S.mn.f))+'): '+TB_CW_DO[S.lv]:''; }
 /* 날씨 근무 지침 팝업에 얹는 칸 */
 function tbCwPop(w,now,txt){
- now=now||new Date(); var S=tbCwState(now,w); if(S.k!=='ok'||!S.lv) return null; var x=txt('sop_season','step',TB_CW_PRE[S.lv]); if(!x) return null;
- return {k:'cd'+S.lv,ic:'🥶',h:TB_CW_NM[S.lv]+' — '+tbCwWhen(S,now)+' · 체감 최저 '+tbCwDeg(S.mn.f),
-  n:(S.now.lv<S.lv?'지금은 '+(S.now.lv?TB_CW_NM[S.now.lv]:S.now.t>=0?'기온이 영상이라 일상 근무':'표에 해당 없음')+'(체감 '+tbCwDeg(S.now.f)+')입니다. ':'')+(tbCwSrc(S)?tbCwSrc(S)+'입니다. ':'')+'체감은 기상청 식으로 셈한 예보라 홈의 큰 숫자와 다를 수 있습니다. '+(S.wr?'':'한파특보는 이 앱이 알지 못하니 따로 확인하십시오. ')+'특보와 체감 단계가 다르면 높은 쪽입니다.',s:[x]};
+ now=now||new Date(); var S=tbCwState(now,w), only=S.k!=='ok', lv=only?S.wr:S.lv; if(!lv) return null; var x=txt('sop_season','step',TB_CW_PRE[lv]); if(!x) return null;
+ var pk=S.wr===lv, nm=lv===2?'한파경보':'한파주의보', nl=nm+(pk?'':' 수준'), nw=!only&&S.now.lv<lv?'지금은 '+(S.now.lv?tbCwNm(S.now.lv,S.wr):S.now.t>=0?'기온이 영상이라 일상 근무':'표에 해당 없음')+'(체감 '+tbCwDeg(S.now.f)+')입니다. ':'';
+ return {k:'cd'+lv,pk:pk,wr:S.wr,ic:'🥶',hd:'🥶 '+nl+' — 교통외근 근무방법',hs:pk?'직접 고른 '+nm+' 기준 · 고른 지 12시간 뒤 지워짐':'기상청 특보가 아니라 체감온도로 셈한 단계 · 앞으로 12시간 예보',
+  h:only?nm+' — 직접 고름':nl+' — '+tbCwWhen(S,now)+' · 체감 최저 '+tbCwDeg(S.mn.f),
+  n:(pk?tbCwSrc({wr:lv,lv:lv})+'입니다. '+(only?'받아 둔 기온이 없어 특보만 보았습니다. 기온이 영상이면 일상 근무가 가능합니다. ':''):'기상청 '+nm+'가 내려졌다는 뜻이 아닙니다. 체감이 '+(lv===2?'-10.5':'-3.2')+'℃ 미만이면 '+nm+' 때와 같은 근무방법을 따릅니다. ')+nw+(only?'':'체감은 기상청 식으로 셈한 예보라 홈의 큰 숫자와 다를 수 있습니다. ')+'특보와 체감 단계가 다르면 높은 쪽입니다.',s:[x]};
 }
+function tbCwChip(lv){ return '<div class="wp-cd" role="group" aria-label="'+TB_CW_DO[lv]+'">'+TB_CW_CH[lv].map(function(c){ return '<span class="'+(c[1]==='금지'?'no':'')+'">'+c[0]+'<b>'+c[1]+'</b></span>'; }).join('')+'</div>'; }
+function tbCwAsk(wr){ return '<div class="wp-cw"><b>📢 지금 내려진 한파특보</b><small>이 앱은 특보를 받지 못합니다. 기상청에서 보고 고르면 이 창이 그에 맞춰 바뀝니다</small><div class="cw-wr" role="group" aria-label="지금 내려진 한파특보 고르기">'+['없음 · 모름','한파주의보','한파경보'].map(function(t,i){ return '<button type="button" data-cw="'+i+'" class="'+(i===wr?'on':'')+'" aria-pressed="'+(i===wr)+'">'+t+'</button>'; }).join('')+'</div><button type="button" class="wp-kma">기상청 날씨누리 열기 ↗</button></div>'; }
 /* 계절대비 카드 — 지금 단계 · 앞으로 12시간 칸 · 특보 고르기 */
 function tbCwNow(now){
  var o=document.getElementById('tb_cw_now'); if(!o) return; now=now||new Date(); var S=tbCwState(now), h='', c='', bt=function(f,t){ return '<button type="button" class="fld-bt" onclick="'+f+'">'+t+'</button>'; }, by=S.wr?'<p>'+(S.wr===2?'한파경보':'한파주의보')+'를 직접 골랐으니, 기온이 영하면 적어도 <b class="in">'+TB_CW_NM[S.wr]+'</b>입니다.</p>':'';
@@ -16913,15 +16941,15 @@ function tbCwNow(now){
  else if(S.k==='old') h='<b>날씨가 '+tbFldAgo(S.age)+' 전 값이라 판단하지 않습니다</b><p>'+_fldHm(S.w.t)+'에 받은 값입니다. 3시간이 넘은 예보는 쓰지 않습니다.</p>'+by+bt('tbWeather()','⟳ 새로 받기');
  else if(S.k!=='ok') h='<b>받아 둔 기온·바람이 없습니다</b><p>인터넷이 되는 곳에서 다시 받으십시오.</p>'+by+bt('tbWeather()','⟳ 새로 받기');
  else { var N=S.now, wm=N.t>=0; c='c'+N.lv;
-  h='<b>지금 — '+(N.lv?TB_CW_NM[N.lv]:'일상 근무')+'</b><strong>체감 '+tbCwDeg(N.f)+' <small>기온 '+tbCwDeg(N.t)+'</small></strong>'
-   +'<p>'+(N.lv?TB_CW_DO[N.lv]:wm&&(N.f<-3.2||S.wr)?'기온이 영상이라 일상 근무가 가능합니다.':'체감온도가 표의 기준에 들지 않습니다.')+(N.lv&&tbCwSrc({wr:S.wr,lv:N.lv})&&tbCwLv(N.f,N.t,0)<S.wr?'<br>체감만 보면 '+(TB_CW_NM[tbCwLv(N.f,N.t,0)])+'이지만 높은 단계를 따릅니다.':'')
-   +(S.lv>N.lv?'<br><b class="in">'+tbCwWhen(S,now)+' '+TB_CW_NM[S.lv]+'</b> — '+TB_CW_DO[S.lv]:'')+'</p>'
+  h='<b>지금 — '+(N.lv?tbCwNm(N.lv,S.wr):'일상 근무')+'</b><strong>체감 '+tbCwDeg(N.f)+' <small>기온 '+tbCwDeg(N.t)+'</small></strong>'
+   +'<p>'+(N.lv?TB_CW_DO[N.lv]:wm&&(N.f<-3.2||S.wr)?'기온이 영상이라 일상 근무가 가능합니다.':'체감온도가 표의 기준에 들지 않습니다.')+(N.lv&&tbCwSrc({wr:S.wr,lv:N.lv})&&tbCwLv(N.f,N.t,0)<S.wr?'<br>체감만 보면 '+(tbCwNm(tbCwLv(N.f,N.t,0),0))+'이지만 높은 단계를 따릅니다.':'')
+   +(S.lv>N.lv?'<br><b class="in">'+tbCwWhen(S,now)+' '+tbCwNm(S.lv,S.wr)+'</b> — '+TB_CW_DO[S.lv]:'')+'</p>'
    +(S.h>0?'<div class="cw-h" role="img" aria-label="앞으로 '+S.h+'시간 기상청 식 체감온도 — 최저 '+tbCwDeg(S.mn.f)+'">'+S.L.slice(1).map(function(x){ return '<i class="c'+x.lv+'"><small>'+new Date(x.s).getHours()+'시</small>'+x.f.toFixed(1)+'</i>'; }).join('')+'</div>':'')
    +'<p class="s">'+_fldHm(S.w.t)+' 받음'+(S.w.src==='met'?' · 예비 서버':'')+' · 기상청 식 체감(℃) · 예보값</p>'; }
  o.className='fld-now cw-now '+c; o.innerHTML=h;
  [].forEach.call(document.querySelectorAll('#tb_cw_wr button'),function(b,i){ b.classList.toggle('on',i===S.wr); b.setAttribute('aria-pressed',i===S.wr?'true':'false'); });
 }
-function tbCwPick(v){ try{ if(v) localStorage.setItem('tb_cwr',v+'|'+Date.now()); else localStorage.removeItem('tb_cwr'); }catch(e){ __tbq(e,2814); } tbCwNow(); try{ tbWxPaint(); }catch(e){ __tbq(e,2814); } }
+function tbCwPick(v,quiet){ try{ if(v) localStorage.setItem('tb_cwr',v+'|'+Date.now()); else localStorage.removeItem('tb_cwr'); }catch(e){ __tbq(e,2814); } tbCwNow(); try{ tbWxPaint(); }catch(e){ __tbq(e,2814); } if(v&&!quiet) try{ window.tbWxPop.cold(); }catch(e){ __tbq(e,2818); } }
 try{ onPage('sop_season',function(){ tbCwNow(); }); }catch(e){ __tbq(e,2815); }
 function tbDayLegend(){
  var on={lun:tbCalOn('lun'),son:tbCalOn('son'),tide:tbCalOn('tide')}, p=[], an=true; try{ an=localStorage.getItem('tb_cal_anniv')!=='0'; }catch(e){ __tbq(e,1290); }
@@ -23433,7 +23461,29 @@ window.tbClassCopy=function(btn){
  /* v26.65 — 설명 영상(tv). 그림이 실제 거리·순서대로 움직이는 짧은 영상(dm/tv-*.mp4 · 소리 없음)이고, 이름표는 영상 시각에 맞춰 또렷한 글자로 따라다닌다(옛 그림의 글 그대로).
     보일 때만 받고 보일 때만 돈다 · 누르면 멈춤 · 아래 칸을 누르면 그 대목부터. 통신이 끊겼거나 움직임 줄이기 · 데이터 절약을 켠 기기는 대목마다 한 칸씩 담은 멈춘 그림(tv-*-s)이 대신 나온다.
     T3V = 장면:{h 높이(폭 1000), d 길이(초), st 대목[시작 초, 이름], lb 이름표[글, 색, 칸 폭, [때(0.1초), x, y]…]} */
- var T3V={cc:{v:2,h:500,d:13,st:[[0,'정차'],[2.6,'접촉'],[6,'엄호']],lb:[['Contact(접촉)','b',264,[48,619,129,59,619,129,60,836,234,61,836,141,130,836,141]],
+ var T3V={ice:{v:2,h:560,d:16.4,st:[[0,'다리가 먼저 언다'],[5.6,'절반으로 감속'],[11,'시설공단 통보']],lb:[['고가도로 · 교량 상판은 지면보다 먼저 결빙','r',681,[3,500,48,56,500,48]],
+   ['블랙아이스','b',205,[14,845,369,56,845,369]],
+   ['노면이 얼어붙으면 최고속도의 100분의 50 감속','r',769,[58,500,48,110,500,48]],
+   ['가변형 표지가 있으면 그 표지를 따른다','b',622,[70,500,508,110,500,508]],
+   ['결빙 의심 즉시 시설공단 통보','g',478,[112,500,48,164,500,48]],
+   ['새벽 02~07시 취약시간 순찰 강화','b',557,[126,500,508,164,500,508]]]},
+  hvy:{v:2,h:560,d:12.6,st:[[0,'세 가지를 함께 본다'],[6.6,'통제를 앞당긴다']],lb:[['호우특보','r',171,[3,250,56,66,250,56]],
+   ['팔당댐 방류','b',214,[16,500,56,66,500,56]],
+   ['만조 시각','y',180,[29,745,56,66,745,56]],
+   ['방류와 만조가 겹치면 한강 수위가 급격히 상승','r',733,[40,500,508,66,500,508]],
+   ['통제 판단을 앞당길 것','g',368,[68,500,48,126,500,48]]]},
+  rnh:{v:2,h:560,d:6.4,k:2,lb:[['폭우로 가시거리가 100m 이내인 경우','b',613,[2,500,48,64,500,48]],
+   ['최고속도의 100분의 50 감속','r',481,[10,500,508,64,500,508]]]},
+  snw:{v:2,h:560,d:13.2,st:[[0,'20mm 미만'],[6.6,'20mm 이상']],lb:[['눈이 20mm 미만 쌓인 경우','b',455,[2,500,48,66,500,48]],
+   ['최고속도의 100분의 20 감속','y',481,[10,500,508,66,500,508]],
+   ['눈이 20mm 이상 쌓인 경우','b',455,[68,500,48,132,500,48]],
+   ['최고속도의 100분의 50 감속','r',481,[76,500,508,132,500,508]]]},
+  htw:{v:2,h:560,d:20.8,st:[[0,'땡볕 고정근무'],[4.2,'교대'],[7.8,'그늘에서 쉼'],[11.4,'오토바이 순찰 금지'],[15.8,'순찰차 동승으로']],lb:[['폭염특보 시 도로상 고정근무 자제 · 금지','r',647,[3,500,48,42,500,48]],
+   ['필요시 30분 이내 3교대 근무','y',478,[44,500,48,78,500,48]],
+   ['충분한 수분 섭취 후 1시간 이상 휴게','g',587,[80,500,48,114,500,48]],
+   ['경찰오토바이 순찰근무 금지','r',460,[117,500,48,158,500,48]],
+   ['순찰차 동승 등으로 전환','g',401,[160,500,48,208,500,48]]]},
+  cc:{v:2,h:500,d:13,st:[[0,'정차'],[2.6,'접촉'],[6,'엄호']],lb:[['Contact(접촉)','b',264,[48,619,129,59,619,129,60,836,234,61,836,141,130,836,141]],
    ['Cover(엄호)','g',229,[62,601,428,130,601,428]]]},
   lv7:{v:2,h:560,d:19.6,st:[[0,'위반'],[10,'바른 통행']],lb:[['녹색 진입도 §25⑤ 위반','r',398,[16,470,50,56,470,50]],
    ['신호가 바뀌어도 교차로 안에 갇힘','r',546,[58,500,50,100,500,50]],
@@ -25516,7 +25566,7 @@ window.tbClassCopy=function(btn){
    try{ var _cp=tbCwPop(w,null,wpTxt); if(_cp) B.unshift(_cp); }catch(e){ __tbq(e,2817); }   /* v26.77 혹한기 근무방법 칸 */
    try{ var _fp=tbFldPop(w); if(_fp) B.unshift(_fp); }catch(e){ __tbq(e,2807); }   /* v26.67 침수 조심 칸 */
    B.forEach(function(b){ b.s=b.s.filter(Boolean); }); B=B.filter(function(b){ return b.s.length; }); return B.length?B:null; }catch(e){ __tbq(e,1438); return null; } }
- function wpScene(b){ var key=(b.k==='snow'||b.k==='ice'||b.k==='cold')?'ice':(b.k==='night'?(b.topic==='tow'?'tow':'rear'):''); if(!key) return '';
+ function wpScene(b,used){ var key=(b.k==='snow'||b.k==='ice'||b.k==='cold')?'ice':(b.k==='night'?(b.topic==='tow'?'tow':'rear'):''); if(!key) return '';
    var sq=function(t){ return String(t||'').replace(/[^0-9A-Za-z가-힣]/g,''); }, has=function(L){ return L.every(function(x){ var pg=document.getElementById('page-'+x[0]); return !!pg&&sq(pg.textContent).indexOf(sq(x[1]))>=0; }); };
    var D={
     ice:{game:'winter',gl:'겨울 편',pic:'<div class="wp-rd"><i class="wp-deck"></i><i class="wp-sheen"></i><b class="wp-car"><span>🚗</span></b><b class="wp-sign"><small>얼면</small>−50%</b></div>',
@@ -25530,8 +25580,16 @@ window.tbClassCopy=function(btn){
      step:[['일반도로','가능한 경우 순찰차로 즉시 안전한 곳까지 끌어내는 것이 원칙 — 「즉시 끌어낸다」는 일반도로 기준 (탑승자는 먼저 대피)'],['확인','대형차(버스·트럭)면 에어(압축공기)부터 확인 (서초 현장 기준)'],['고리','트렁크 공구함에서 견인고리를 꺼내 범퍼 마개를 연 자리에 끝까지 돌려 끼운다'],['끌기','순찰차를 고장차 앞에 같은 방향으로 대고 견인줄을 잇는다 · 시속 25km 이내로 갓길·안전지대까지 끌어낸다'],['주의','줄의 옆과 연장선에는 서지 않는다'],['고속<br>전용','고속도로·자동차전용도로에서는 운행이 가능한 차는 갓길로 옮기고, 운행할 수 없는 차는 차로를 막아 둔 채 견인차를 기다린다. 급박한 2차사고 위험이면 「심야·고가차량 불응 대응」의 이동조치를 따르고, 탑승자는 먼저 대피시킨다 (현장 기준 — 법령 조문이 아니다)']]}
    }[key];
    if(!has(D.need)) return '';
-   return '<div class="wp-sc '+key+'" aria-label="장면 그림">'+D.pic+'<ol>'+D.step.map(function(x,i){ return '<li style="--i:'+i+'"><em>'+x[0]+'</em><span>'+stE(x[1])+'</span></li>'; }).join('')+'</ol>'
+   return '<div class="wp-sc '+key+'" aria-label="장면 그림">'+wpVbox(WPV.top[key],used,D.pic)+'<ol>'+D.step.map(function(x,i){ return '<li style="--i:'+i+'"><em>'+x[0]+'</em><span>'+stE(x[1])+'</span></li>'; }).join('')+'</ol>'
      +'<button type="button" class="wp-game" data-g="'+D.game+'">🎮 게임에서 보기 — '+D.gl+'</button><small>그림은 연출 — 오늘 도로의 예측이 아닙니다 · 게임은 누를 때만 열립니다</small></div>'; }
+ /* 날씨 팝업 영상 — 칸마다 하나. 같은 팝업에서 같은 영상은 처음 한 칸에만. 못 받으면 예전 그림(위 장면) 또는 글만 */
+ var WPV={top:{ice:'ice',rear:'night',tow:'twk'},cell:[['🟡 폭염','htw'],['🟠 폭염','htw'],['🔴 폭염','htw'],['① 사전 — 3가지','hvy'],['⑤ 침수 도로 공통','fle'],['② 결빙 예방','ice'],['③ 폭설 시 선조치','hil'],['⑦ 밖에 서는 사람','cwd'],['⑤ 악천후·야간','fgs'],['① 라바콘','dog'],['현장 네 걸음','twk'],['왜 중요한가','tww']]};
+ function wpVkey(b,x){ if(/^cd/.test(b.k)) return 'cdw'; if(x.kind==='fld') return 'fld'; if((x.pre||'').indexOf('⑥ 눈·빙판길 감속')===0) return b.k==='heavy'?'rnh':b.k==='rain'?'rns':b.k==='fog'?'fgh':b.k==='snow'?'snw':'ice'; for(var i=0;i<WPV.cell.length;i++) if((x.pre||'').indexOf(WPV.cell[i][0])===0) return WPV.cell[i][1]; return ''; }
+ function wpVbox(k,used,fb){ if(!k||!T3V[k]||used[k]) return fb||''; used[k]=1; return '<div class="wp-vd">'+(fb?'<div class="wp-fb">'+fb+'</div>':'')+'<div class="wp-vl" data-tv="'+k+'" role="img" aria-label="근무 요령 영상"></div></div>'; }
+ function wpVon(o){ var L=[].slice.call(o.querySelectorAll('.wp-vl')), sh=o.querySelector('.wp-sh'), on=function(e){ if(e.__on) return; e.__on=1; var V=T3V[e.getAttribute('data-tv')], bx=e.parentNode, im=new Image();
+    im.onload=function(){ if(!e.isConnected) return; e.innerHTML=t3v(e.getAttribute('data-tv')); bx.classList.add('on'); if(window.t3vScan) window.t3vScan(); }; im.onerror=function(){ bx.classList.add('no'); e.remove(); };   /* 첫 그림도 못 받으면(오프라인) 예전 그림 그대로 · 칸은 글만 */
+    im.src='dm/tv-'+(V.s||e.getAttribute('data-tv'))+'-p-v'+(V.v||1)+'.webp'; };
+   if(!('IntersectionObserver' in window)){ L.forEach(on); return; } var io=new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting){ io.unobserve(x.target); on(x.target); } }); },{root:sh,rootMargin:'240px 0px'}); L.forEach(function(e){ io.observe(e); }); }
  function wpNightCfg(){ try{ if(['tb_wxnight_on','shift_myteam','shift_system'].some(function(k){ return localStorage.getItem(k)!=null; })) return true;   /* 앱이 첫 실행 때 써 넣는 기본 기준일(SHIFT_SEED_4X2)은 정한 것이 아니다 */
    var ad=localStorage.getItem('shift_anchor_date'), ai=localStorage.getItem('shift_anchor_idx'), S0=(typeof SHIFT_SEED_4X2==='object')?SHIFT_SEED_4X2:{date:'2026-06-01',idx:2}; return ad!=null&&(ad!==S0.date||String(ai)!==String(S0.idx)); }catch(e){ __tbq(e,1462); return false; } }
  function wpNight(now){ try{ if(localStorage.getItem('tb_wxnight_off')==='1'||wpMem.noff) return null;
@@ -25549,28 +25607,35 @@ window.tbClassCopy=function(btn){
      r.querySelector('button').addEventListener('click',function(){ try{ if(localStorage.getItem('tb_wxnight_off')==='1'||!wpNightCfg()){ localStorage.removeItem('tb_wxnight_off'); localStorage.setItem('tb_wxnight_on','1'); wpMem.noff=false; } else { localStorage.setItem('tb_wxnight_off','1'); wpMem.noff=true; } }catch(e){ __tbq(e,1462); } wpSet(); }); }
    var popOff=false; try{ popOff=localStorage.getItem('tb_wxpop_off')==='1'; }catch(e){} var cfg=wpNightCfg(), on=!popOff&&!off&&cfg, b=r.querySelector('button'); b.disabled=popOff; b.textContent=popOff?'위 팝업이 꺼져 있음':off?'꺼짐 — 켜기':cfg?'켜짐 — 끄기':'근무표 정하기 전 — 켜기'; b.setAttribute('aria-pressed',on?'true':'false'); r.classList.toggle('off',!on); }
  function wpDay(){ var d=new Date(); return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); }
- function wpShow(B){ var old=document.getElementById('tb_wxpop'); if(old) old.remove(); var o=document.createElement('div'); o.id='tb_wxpop'; o.className='wp-ov'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); var onlyN=B.every(function(b){ return b.k==='night'; }); o.setAttribute('aria-label',onlyN?'오늘 야간근무 — 먼저 겪어 보기':'오늘 날씨 — 근무 지침');
-  o.innerHTML='<div class="wp-sh"><div class="wp-hd"><b>'+(onlyN?'🌙 오늘 야간근무 — 먼저 겪어 보기':'🌦️ 오늘 날씨 — 근무 지침')+'</b><small>'+(onlyN?'근무표 기준 · 근무마다 한 번':'홈 날씨 줄과 같은 판단 · 앞으로 12시간 예보'+(B.some(function(b){ return /^fl/.test(b.k); })?'(침수는 24시간)':''))+'</small></div>'+B.map(function(b,i){ var sc=wpScene(b), fold=!!sc&&b.k==="night"; return '<div class="wp-b k-'+b.k+'"><div class="wp-bh"><span aria-hidden="true">'+b.ic+'</span><b>'+stE(b.h)+'</b></div>'+sc+(b.n?'<div class="wp-n">'+stE(b.n)+'</div>':'')+(fold?'<details class="wp-more"><summary>지침 원문 펴기</summary>':'')+b.s.map(function(x,k){ return '<div class="wp-s"><div class="wp-st">'+stE(x.t)+'</div><div class="wp-sx">'+x.h+'</div><button type="button" class="wp-go" data-b="'+i+'" data-k="'+k+'">'+(x.go||'그 칸 열기 ›')+'</button></div>'; }).join('')+(fold?'</details>':'')+(b.k==='night'&&!onlyN?'<button type="button" class="wp-noff">야간 장면 끄기</button>':'')+'</div>'; }).join('')
+ function wpShow(B){ var used={}, old=document.getElementById('tb_wxpop'); if(old) old.remove(); var o=document.createElement('div'); o.id='tb_wxpop'; o.className='wp-ov'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); var onlyN=B.every(function(b){ return b.k==='night'; }); var cw=B[0]&&B[0].hd?B[0]:null; o.setAttribute('aria-label',onlyN?'오늘 야간근무 — 먼저 겪어 보기':cw?cw.hd.slice(3):'오늘 날씨 — 근무 지침');
+  o.innerHTML='<div class="wp-sh"><div class="wp-hd'+(cw?' '+cw.k:'')+'"><b>'+(onlyN?'🌙 오늘 야간근무 — 먼저 겪어 보기':cw?cw.hd:'🌦️ 오늘 날씨 — 근무 지침')+'</b><small>'+(cw?cw.hs:onlyN?'근무표 기준 · 근무마다 한 번':'홈 날씨 줄과 같은 판단 · 앞으로 12시간 예보'+(B.some(function(b){ return /^fl/.test(b.k); })?'(침수는 24시간)':''))+'</small></div>'+B.map(function(b,i){ var sc=wpScene(b,used), fold=!!sc&&b.k==="night"; return '<div class="wp-b k-'+b.k+'"><div class="wp-bh"><span aria-hidden="true">'+b.ic+'</span><b>'+stE(b.h)+'</b></div>'+(b.hd?tbCwChip(+b.k.slice(2)):'')+sc+(b.n?'<div class="wp-n">'+stE(b.n)+'</div>':'')+(fold?'<details class="wp-more"><summary>지침 원문 펴기</summary>':'')+b.s.map(function(x,k){ return '<div class="wp-s"><div class="wp-st">'+stE(x.t)+'</div>'+wpVbox(wpVkey(b,x),used)+'<div class="wp-sx">'+x.h+'</div><button type="button" class="wp-go" data-b="'+i+'" data-k="'+k+'">'+(x.go||'그 칸 열기 ›')+'</button></div>'; }).join('')+(fold?'</details>':'')+(b.hd?tbCwAsk(b.wr):'')+(b.k==='night'&&!onlyN?'<button type="button" class="wp-noff">야간 장면 끄기</button>':'')+'</div>'; }).join('')
    +'<div class="wp-ft"><button type="button" class="wp-ok">확인</button><button type="button" class="wp-off">이 팝업 끄기</button></div><div class="wp-src">'+(onlyN?'지침 글은 그 화면의 칸 본문입니다. 같은 근무에는 다시 띄우지 않습니다.':B.some(function(b){ return b.k==='night'; })?'지침 글은 그 화면의 칸 본문입니다. 같은 날 같은 날씨, 같은 근무로는 다시 띄우지 않습니다.':'지침 글은 계절대비 · 2차사고 철칙 화면의 그 칸 본문입니다. 같은 날 같은 날씨로는 다시 띄우지 않습니다.')+'</div></div>';
   var esc=function(e){ if(e.key==='Escape') close(); }, close=function(){ document.removeEventListener('keydown',esc); o.remove(); };   /* Esc 로도 닫힌다 */
   o.addEventListener('click',function(e){ if(e.target===o) close(); });
   o.querySelector('.wp-ok').addEventListener('click',close);
   [].forEach.call(o.querySelectorAll('.wp-s [id]'),function(x){ x.removeAttribute('id'); });
   [].forEach.call(o.querySelectorAll('.wp-game'),function(g){ g.addEventListener('click',function(){ window.open('https://340patrolman.github.io/traffic-game/?show='+g.getAttribute('data-g'),'_blank','noopener'); }); });
+  [].forEach.call(o.querySelectorAll('.wp-kma'),function(g){ g.addEventListener('click',function(){ window.open('https://www.weather.go.kr/w/index.do','_blank','noopener'); }); });
+  [].forEach.call(o.querySelectorAll('[data-cw]'),function(g){ g.addEventListener('click',function(){ tbCwPick(+g.getAttribute('data-cw'),true); var c=tbCwPop(null,null,wpTxt), L=B.map(function(b){ return /^cd/.test(b.k)?c:b; }).filter(Boolean); if(c) wpSeen([c]); document.removeEventListener('keydown',esc); if(L.length) wpShow(L); else { close(); try{ toast('한파 단계에 해당하지 않아 닫았습니다'); }catch(e){} } }); });
   [].forEach.call(o.querySelectorAll('.wp-noff'),function(g){ g.addEventListener('click',function(){ var c=g.parentNode; wpNightOff(); c.parentNode.removeChild(c); }); });
   o.querySelector('.wp-off').addEventListener('click',function(){ if(onlyN){ close(); wpNightOff(); return; } wpMem.off=true; try{ localStorage.setItem('tb_wxpop_off','1'); }catch(e){ __tbq(e,1438); } close(); wpSet(); try{ toast('날씨 근무 지침 팝업을 껐습니다 — ⚙️ 설정 › 근무 · 알림에서 다시 켭니다'); }catch(e){} });
   [].forEach.call(o.querySelectorAll('.wp-go'),function(btn){ btn.addEventListener('click',function(){ var x=B[+btn.getAttribute('data-b')].s[+btn.getAttribute('data-k')]; close(); if(x.kind==='fld'){ tbFldOpen(); return; } try{ hdGo((x.pid==='sop_dogma'||x.pid==='acc_hub')?'acci':'sop',x.pid); }catch(e){ __tbq(e,1438); } setTimeout(function(){ var t=wpTxt(x.pid,x.kind,x.pre), pg=document.getElementById('page-'+x.pid); if(!pg) return; var el=x.kind==='step'?[].filter.call(pg.querySelectorAll('.report-step'),function(r){ var h=r.querySelector('h5'); return h&&(h.textContent||'').trim().indexOf(x.pre)===0; })[0]:[].filter.call(pg.querySelectorAll('.excuse-card'),function(r){ var h=r.querySelector(':scope>.card-title'); return h&&(h.textContent||'').trim().indexOf(x.pre)===0; })[0]; var q=el; while(q&&q!==pg){ if(q.tagName==='DETAILS') q.open=true; if(q.classList) q.classList.remove('ccol'); q=q.parentNode; } if(el) sxHit(el); },350); }); });
   document.addEventListener('keydown',esc);
-  document.body.appendChild(o); o.querySelector('.wp-sh').scrollTop=0; }   /* 초점은 옮기지 않는다 — 입력 중인 칸·자판을 빼앗지 않는다 */
+  document.body.appendChild(o); wpVon(o); o.querySelector('.wp-sh').scrollTop=0; }   /* 초점은 옮기지 않는다 — 입력 중인 칸·자판을 빼앗지 않는다 */
  var wpMem={seen:'',off:false,night:'',noff:false};   /* 저장이 실패해도 이 세션 동안은 다시 안 뜨게 */
  function wpBlocked(){ var vis=function(m){ return !!m&&m.getClientRects().length>0&&getComputedStyle(m).display!=='none'&&getComputedStyle(m).visibility!=='hidden'; }; if([].some.call(document.querySelectorAll('[id$="_modal"]'),vis)) return true; if(vis(document.getElementById('tb_wxfx'))||vis(document.getElementById('tb_wx16'))||vis(document.getElementById('tb_tip'))||document.querySelector('.tip-ov,.tv-ov')) return true; var ts=document.getElementById('toast'); if(ts&&ts.classList.contains('show')) return true; var a=document.activeElement; if(a&&(/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)||a.isContentEditable)) return true; var h=document.getElementById('page-home_dash'); if(!h||!h.offsetHeight) return true; try{ if(typeof window.tbTipIn==='function'&&window.tbTipIn()) return true; }catch(e){} return false; }   /* 다른 창 · 입력 중 · 홈이 아닐 때 · 현장 주소로 바로 들어온 날은 비켜 간다 */
  /* v26.53 — 형님 「홈 복귀 시 날씨 팝업이 다시 떠」: 그날 띄운 것보다 나쁘거나 처음 보는 종류일 때만 다시 띄운다. 누그러진 것(폭우 → 비, 강추위 → 영하, 폭염 단계 내림)과 되돌아온 것은 조용히 지나간다.
     갈래마다 센 정도: 폭염 33 < 35 < 38 · 비 < 폭우 · 눈 < 폭설 · 영하 < 강추위 · 안개. 문턱값은 홈 날씨 판단 그대로 */
- var WP_LV={hot33:['h',1],hot35:['h',2],hot38:['h',3],rain:['r',1],heavy:['r',2],snow:['s',1],snowx:['s',2],ice:['c',1],cold:['c',2],fog:['f',1],cd1:['d',1],cd2:['d',2],fl1:['w',1],fl2:['w',2],fl3:['w',3],fl4:['w',4]};
- function wpTok(b){ return b.k==='snow'&&/폭설/.test(b.h)?'snowx':b.k; }
+ var WP_LV={hot33:['h',1],hot35:['h',2],hot38:['h',3],rain:['r',1],heavy:['r',2],snow:['s',1],snowx:['s',2],ice:['c',1],cold:['c',2],fog:['f',1],kw1:['d',1],kp1:['d',2],kw2:['d',3],kp2:['d',4],fl1:['w',1],fl2:['w',2],fl3:['w',3],fl4:['w',4]};
+ function wpTok(b){ if(/^cd/.test(b.k)) return (b.pk?'kp':'kw')+b.k.slice(2);   /* 셈한 수준(kw)과 직접 고른 특보(kp)를 따로 센다 */
+  return b.k==='snow'&&/폭설/.test(b.h)?'snowx':b.k; }
  function wpNew(B,have){ var top={}; have.forEach(function(k){ var v=WP_LV[k]; if(v) top[v[0]]=Math.max(top[v[0]]||0,v[1]); }); return B.map(wpTok).filter(function(k){ var v=WP_LV[k]||[k,1]; return v[1]>(top[v[0]]||0); }); }
+ function wpSeen(B){ var day=wpDay(), raw=wpMem.seen; try{ raw=raw||localStorage.getItem('tb_wxpop_seen')||''; }catch(e){} var h=raw.split('|')[0]===day?(raw.split('|')[1]||'').split(',').filter(Boolean):[], key=day+'|'+h.concat(B.map(wpTok).filter(function(k){ return h.indexOf(k)<0; })).join(','); wpMem.seen=key; try{ localStorage.setItem('tb_wxpop_seen',key); }catch(e){ __tbq(e,1438); } }
+ /* 계절대비 카드에서 특보를 직접 고르면 그 자리에서 팝업으로(팝업을 꺼 두었으면 안 띄운다) */
+ function wpCold(){ try{ if(wpMem.off||localStorage.getItem('tb_wxpop_off')==='1') return false; }catch(e){} var c=tbCwPop(null,null,wpTxt); if(!c) return false; wpSeen([c]); wpShow([c]); return true; }
  function wpCheck(force,now){ try{ var off=wpMem.off; try{ off=off||localStorage.getItem('tb_wxpop_off')==='1'; }catch(e){} if(!force){ if(off||localStorage.getItem('entry_gate_ok')!=='1') return false; if(document.hidden||document.getElementById('tb_wxpop')||wpBlocked()) return false; }
-   var B=wpPick()||[], N=wpNight(now); if(!B.length&&!N) return false; var day=wpDay(), raw=''; try{ raw=localStorage.getItem('tb_wxpop_seen')||''; }catch(e){} if(wpMem.seen&&wpMem.seen.split('|')[0]===day) raw=wpMem.seen; var have=raw.split('|')[0]===day?(raw.split('|')[1]||'').split(',').filter(Boolean):[], fresh=wpNew(B,have);
+   var B=wpPick()||[], N=wpNight(now); if(!B.some(function(b){ return !!b.hd; })&&tbCwWarn(new Date())){ var _c=tbCwPop(null,null,wpTxt); if(_c) B.unshift(_c); }   /* 날씨를 껐거나 못 받았어도 직접 고른 특보는 뜬다 */
+   if(!B.length&&!N) return false; var day=wpDay(), raw=''; try{ raw=localStorage.getItem('tb_wxpop_seen')||''; }catch(e){} if(wpMem.seen&&wpMem.seen.split('|')[0]===day) raw=wpMem.seen; var have=raw.split('|')[0]===day?(raw.split('|')[1]||'').split(',').filter(Boolean):[], fresh=wpNew(B,have);
    var wxOn=B.length&&(force||fresh.length), nOn=N&&(force||N.isNew); if(!wxOn&&!nOn) return false; var L=wxOn?B.slice():[];
    if(wxOn){ var key=day+'|'+have.concat(B.map(wpTok).filter(function(k){ return have.indexOf(k)<0; })).join(','); wpMem.seen=key; try{ localStorage.setItem('tb_wxpop_seen',key); }catch(e){ __tbq(e,1438); } }
    if(nOn){ L.push(N.card); wpMem.night=N.sid+'|'+N.topic; try{ localStorage.setItem('tb_wxnight_seen',wpMem.night); }catch(e){ __tbq(e,1462); } }
@@ -25579,7 +25644,7 @@ window.tbClassCopy=function(btn){
   if(!r) return; if(!r.__b){ r.__b=1;
    r.querySelector('button').addEventListener('click',function(){ try{ if(localStorage.getItem('tb_wxpop_off')==='1'){ localStorage.removeItem('tb_wxpop_off'); wpMem.off=false; } else { localStorage.setItem('tb_wxpop_off','1'); wpMem.off=true; } }catch(e){ __tbq(e,1438); } wpSet(); }); }
   var b=r.querySelector('button'); b.textContent=off?'꺼짐 — 켜기':'켜짐 — 끄기'; b.setAttribute('aria-pressed',off?'false':'true'); r.classList.toggle('off',off); wpSetN(); }
- try{ window.tbWxPop={pick:wpPick,check:wpCheck,blocked:wpBlocked,night:wpNight,reset:function(){ wpMem.seen=''; wpMem.off=false; wpMem.night=''; wpMem.noff=false; }}; setTimeout(function(){ wpCheck(false); },5000); setInterval(function(){ wpCheck(false); },60000); if(typeof onPage==='function'){ onPage('home_dash',function(){ setTimeout(function(){ wpCheck(false); },800); }); onPage('settings',function(){ setTimeout(wpSet,50); }); } }catch(e){ __tbq(e,1438); }
+ try{ window.tbWxPop={cold:wpCold,show:wpShow,pick:wpPick,check:wpCheck,blocked:wpBlocked,night:wpNight,reset:function(){ wpMem.seen=''; wpMem.off=false; wpMem.night=''; wpMem.noff=false; }}; setTimeout(function(){ wpCheck(false); },5000); setInterval(function(){ wpCheck(false); },60000); if(typeof onPage==='function'){ onPage('home_dash',function(){ setTimeout(function(){ wpCheck(false); },800); }); onPage('settings',function(){ setTimeout(wpSet,50); }); } }catch(e){ __tbq(e,1438); }
  /* 독립 검수 v25.36 — 그림 글 여덟 곳을 본문 말 그대로로 바로잡음 */
  /* v25.46 — 자주 단속하는 20항목: 칸마다 단속 카드(형님 2026-11-25 「위반사항이 뭐고 단속방법을 이미지와 모션으로 · 측정 기계로만 하는 특수한 것은 빼고」).
     ⑬ 속도위반(측정 장비) · ⑰ 짙은 선팅(투과율 측정) 은 넣지 않는다. 글은 모두 그 칸 본문 문장 그대로 — 없으면 그 칸은 안 그린다 */
