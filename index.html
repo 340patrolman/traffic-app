@@ -24832,7 +24832,7 @@ window.tbClassCopy=function(btn){
      'Q2.':['faq2',[['🧍','대피'],['🚗','가차로'],['🔺','라바콘'],['⚠️','삼각대'],['🚛','견인'],['📞','통보'],['📝','보고서']],'사람부터 안전지대로 · 노상물 청소가 필요하면 시설공단 통보'],
      'Q3.':['faq3',[['⚖️','대법원'],['🏛️','공소청'],['🎭','예술의전당'],['🌳','서리풀공원']],'대법원·공소청 인근은 사전 동선 확인 필수'],
      'Q5.':['faq5',[['🗣️','부상자 진술'],['🔺','라바콘'],['📸','사진 다각도 채증']],'의식이 흐릿하면 진술 강요 금지 → 119 우선'],
-     'Q6.':['faq6',[['🔺','50m'],['🔺','100m'],['🔺','150m']],'6개 · 다차로 차단 시 추가 4개 · 야광 50% 이상']};
+     'Q6.':['faq6',[['🔺','50m'],['🔺','100m'],['🔺','150m']],'한 대 15개쯤 · 2개 차로는 뒤 순찰차 것까지 · 야광 50% 이상']};
    [].forEach.call(pg.querySelectorAll('details'),function(d){ var sm=d.querySelector(':scope>summary'); if(!sm) return; var t=(sm.textContent||'').trim(); Object.keys(F).forEach(function(k){ if(t.indexOf(k)===0) tbAdd(d,F[k][0],F[k][1],F[k][2]); }); }); }
  function lhExam(){ var pg=document.getElementById('page-exam'); if(!pg||pg.querySelector('.lh-trap')) return; var list=document.getElementById('exam_list'), q=document.getElementById('exam_q'), wb=pg.querySelector('.warn-box');
    if(!list||!q||!wb||list.children.length<30||typeof window.renderExam!=='function') return;
